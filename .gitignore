@@ -1,0 +1,11 @@
+node_modules/
+station/profile.json
+station/config.json
+station/state.json
+station/.chrome-profile/
+station/logs/
+data/import/
+.DS_Store
+*.key
+*.key.txt
+station/konten.json

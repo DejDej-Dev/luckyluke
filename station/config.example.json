@@ -1,0 +1,7 @@
+{
+  "imap": {
+    "host": "imap.gmail.com",
+    "user": "deine-gewinnspiel-adresse@gmail.com",
+    "pass": "GOOGLE-APP-PASSWORT (16 Zeichen, siehe README)"
+  }
+}

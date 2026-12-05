@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lucky Luke</title>
+<meta name="description" content="Gewinnspiele finden, vorausfüllen und Captchas gesammelt lösen.">
+<meta name="theme-color" content="#060b12">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <div class="orbit" aria-hidden="true">
+        <svg viewBox="0 0 100 100" fill="none">
+          <circle class="r1" cx="50" cy="50" r="47" stroke="#35d6ff" stroke-width="1.5" stroke-dasharray="46 14 6 14" opacity=".9"/>
+          <circle class="r2" cx="50" cy="50" r="39" stroke="#7a8cff" stroke-width="3" stroke-dasharray="2 9" opacity=".8"/>
+          <circle class="r3" cx="50" cy="50" r="31" stroke="#35d6ff" stroke-width="1" stroke-dasharray="70 30 20 75" opacity=".7"/>
+        </svg>
+        <b id="orbitN">–</b>
+      </div>
+      <div>
+        <h1>Lucky Luke</h1>
+        <p class="boot" id="boot"></p>
+      </div>
+    </div>
+    <div class="sys" id="sys">
+      <div><span class="dot" id="stDot"></span><span id="stText">Verbinde…</span></div>
+      <div id="dataInfo">–</div>
+    </div>
+  </header>
+
+  <div class="note" id="note" hidden></div>
+
+  <nav class="tabs" id="tabs" role="tablist"></nav>
+
+  <!-- LEITSTAND -->
+  <section data-v="leit" class="stack">
+    <div class="tiles" id="tiles"></div>
+    <div class="panel"><i class="scan"></i>
+      <p class="eyebrow">Steuerung</p>
+      <div class="ctl" id="ctl"></div>
+      <p class="sub small" id="ctlHint"></p>
+    </div>
+    <div class="grid2">
+      <div class="panel"><i class="scan"></i>
+        <p class="eyebrow">Fristen-Radar · nächste 21 Tage</p>
+        <div class="radar" id="radar"><div class="axis"><span>heute</span><span>+7</span><span>+14</span><span>+21</span></div></div>
+      </div>
+      <div class="panel"><i class="scan"></i>
+        <p class="eyebrow">Protokoll</p>
+        <ol class="log" id="log"></ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAPTCHA-RUNDE -->
+  <section data-v="captcha" class="stack">
+    <div class="panel"><i class="scan"></i>
+      <p class="eyebrow">Captcha-Runde · alles an einem Ort</p>
+      <p class="sub">Die Station füllt jedes Formular in ihrem Chrome-Fenster aus. Hier siehst du, wo du gebraucht wirst. Klick <b>Zeigen</b>, dann holt die Station den richtigen Tab nach vorne. Löse das Captcha und sende ab. Die Danke-Meldung erkennt die Station selbst und schliesst den Tab. Tastatur: <kbd>N</kbd> nächster · <kbd>D</kbd> erledigt · <kbd>S</kbd> überspringen</p>
+      <div class="ctl" id="capCtl"></div>
+    </div>
+    <div id="capList" class="stack"></div>
+    <details class="panel"><summary class="eyebrow">Warum nicht direkt hier in der Seite?</summary>
+      <p class="sub">Fast alle Veranstalter verbieten das Einbetten ihrer Formulare in fremde Seiten (X-Frame-Options/CSP), und Captchas funktionieren nur auf der eigenen Domain des Veranstalters. Deshalb laufen die Formulare im Station-Fenster. Dort sind sie bereits ausgefüllt, und die Seite hier steuert sie.</p>
+    </details>
+  </section>
+
+  <!-- LISTE -->
+  <section data-v="liste" class="stack">
+    <div class="bar">
+      <div class="chips" id="chips"></div>
+      <input id="q" type="search" placeholder="Suchen: Preis, Veranstalter, Ort" aria-label="Suchen">
+      <select id="kat" aria-label="Kategorie"><option value="">Alle Kategorien</option></select>
+      <select id="land" aria-label="Teilnahme aus der Schweiz">
+        <option value="ch">Schweiz möglich</option>
+        <option value="">Alle Länder</option>
+      </select>
+      <select id="sort" aria-label="Sortierung">
+        <option value="frist">Nach Frist</option>
+        <option value="wert">Nach Wert</option>
+        <option value="neu">Neueste zuerst</option>
+      </select>
+    </div>
+    <div class="bulk" id="bulk"></div>
+    <div class="list" id="list"></div>
+    <button class="btn" id="more" hidden>Mehr anzeigen</button>
+  </section>
+
+  <!-- GUTSCHEINE -->
+  <section data-v="gutscheine" class="stack">
+    <div class="panel"><i class="scan"></i><p class="eyebrow">Gutscheine · online gefundene Rabatte</p><div class="cards" id="coupons"></div></div>
+  </section>
+
+  <!-- PROFIL -->
+  <section data-v="profil" class="stack">
+    <div class="panel"><i class="scan"></i>
+      <p class="eyebrow">Profil · diese Daten trägt die Station ein</p>
+      <p class="sub small">Gespeichert nur auf deinem Mac (station/profile.json), nie auf GitHub.</p>
+      <form id="pform" class="pform"></form>
+    </div>
+    <div class="panel"><i class="scan"></i>
+      <p class="eyebrow">Einstellungen</p>
+      <form id="sform" class="pform"></form>
+    </div>
+    <div class="panel"><i class="scan"></i>
+      <p class="eyebrow">Koppeln mit der GitHub-Seite</p>
+      <p class="sub small" id="pairInfo">Damit du die Station auch über die GitHub-Seite steuern kannst: Öffne diese Seite auf dem Mac über http://127.0.0.1:4777 und klicke auf «Koppeln».</p>
+      <div class="ctl" id="pairCtl"></div>
+    </div>
+  </section>
+
+  <footer class="sub small" id="foot"></footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

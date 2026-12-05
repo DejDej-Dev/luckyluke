@@ -1,0 +1,19 @@
+{
+  "name": "luckyluke",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Lucky Luke – Gewinnspiele finden, vorausfüllen, Captchas gesammelt lösen",
+  "scripts": {
+    "scrape": "node scraper/run.js",
+    "station": "node station/server.js",
+    "import": "node scraper/import-legacy.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {},
+  "optionalDependencies": {
+    "playwright-core": "^1.49.0",
+    "imapflow": "^1.0.170",
+    "mailparser": "^3.7.1"
+  }
+}

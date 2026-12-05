@@ -1,0 +1,197 @@
+{
+ "updated": "2026-12-05",
+ "gutscheine": [
+  {
+   "id": "baby-walz-newsletter",
+   "anbieter": "baby-walz",
+   "bedingungen": "10 Tage gültig; viele Marken ausgeschlossen, etwa Bugaboo, Stokke, Nuna.",
+   "einloesung": "Newsletter-Anmeldung nötig; persönlicher Code kommt per Mail.",
+   "geprueft": "Händlerseite",
+   "geprueft_am": "2026-12-05",
+   "kategorie": "Baby & Kind",
+   "titel": "CHF 10 ab CHF 49 bei Newsletter-Anmeldung",
+   "url": "https://www.baby-walz.ch/newsletter/",
+   "wert_chf": 10
+  },
+  {
+   "id": "babyone-newsletter",
+   "anbieter": "BabyOne",
+   "bedingungen": "30 Tage ab Erhalt gültig.",
+   "einloesung": "Newsletter-Anmeldung nötig; laut Seite in der Filiale einzulösen.",
+   "geprueft": "Händlerseite",
+   "geprueft_am": "2026-12-05",
+   "kategorie": "Baby & Kind",
+   "titel": "CHF 10 ab CHF 30 bei Newsletter-Anmeldung",
+   "url": "https://www.babyone.ch/",
+   "wert_chf": 10
+  },
+  {
+   "id": "babyone-welcome-box",
+   "anbieter": "BabyOne",
+   "bedingungen": "Für Schwangere; weitere Bedingungen nicht genannt.",
+   "einloesung": "Registrierung für die BabyOne-Card nötig.",
+   "geprueft": "Händlerseite",
+   "geprueft_am": "2026-12-05",
+   "kategorie": "Baby & Kind",
+   "titel": "Welcome Box für werdende Eltern",
+   "url": "https://www.babyone.ch/"
+  },
+  {
+   "id": "fielmann-newsletter",
+   "anbieter": "Fielmann",
+   "bedingungen": "Mindestbestellwert CHF 50, 4 Wochen gültig.",
+   "einloesung": "Newsletter-Anmeldung nötig; nur online.",
+   "geprueft": "Händlerseite",
+   "geprueft_am": "2026-12-05",
+   "kategorie": "Brillen",
+   "titel": "10 % auf Korrektionsbrille online",
+   "url": "https://www.fielmann.ch/"
+  },
+  {
+   "id": "fust-newsletter",
+   "anbieter": "Fust",
+   "einloesung": "Newsletter-Anmeldung nötig.",
+   "geprueft": "Händlerseite",
+   "geprueft_am": "2026-12-05",
+   "kategorie": "Technik",
+   "titel": "CHF 10 bei Newsletter-Anmeldung",
+   "url": "https://www.fust.ch/newsletter",
+   "wert_chf": 10
+  },
+  {
+   "id": "home24-newsletter",
+   "anbieter": "home24",
+   "bedingungen": "6 Wochen gültig, nicht kombinierbar.",
+   "einloesung": "Newsletter-Anmeldung nötig; persönlichen Code im Warenkorb eingeben.",
+   "geprueft": "Händlerseite",
+   "geprueft_am": "2026-12-05",
+   "kategorie": "Möbel & Wohnen",
+   "titel": "5 % bei Newsletter-Anmeldung",
+   "url": "https://www.home24.ch/"
+  },
+  {
+   "id": "ikea-family-click-collect",
+   "anbieter": "IKEA",
+   "bedingungen": "Servicegebühr entfällt an IKEA-Abholstellen.",
+   "einloesung": "Kostenlose IKEA-Family-Mitgliedschaft nötig, kein Code.",
+   "geprueft": "Händlerseite",
+   "geprueft_am": "2026-12-05",
+   "kategorie": "Möbel & Wohnen",
+   "titel": "Gratis Click & Collect für IKEA Family",
+   "url": "https://www.ikea.com/ch/de/ikea-family/"
+  },
+  {
+   "id": "jysk-newsletter",
+   "anbieter": "JYSK",
+   "bedingungen": "Mindesteinkauf CHF 100.",
+   "einloesung": "Newsletter-Anmeldung nötig; laut Seite in allen Filialen einlösbar.",
+   "geprueft": "Händlerseite",
+   "geprueft_am": "2026-12-05",
+   "kategorie": "Möbel & Wohnen",
+   "titel": "CHF 30 ab CHF 100 bei Newsletter-Anmeldung",
+   "url": "https://jysk.ch/",
+   "wert_chf": 30
+  },
+  {
+   "id": "manor-newsletter",
+   "anbieter": "Manor",
+   "bedingungen": "14 Tage gültig; Multimedia, Elektro und Outlet ausgeschlossen. Der Seitentitel nennt abweichend CHF 20.",
+   "einloesung": "Newsletter-Anmeldung nötig.",
+   "geprueft": "Händlerseite",
+   "geprueft_am": "2026-12-05",
+   "kategorie": "Detailhandel",
+   "titel": "20 % auf Non-Food bei Newsletter-Anmeldung",
+   "url": "https://www.manor.ch/de/u/newsletter"
+  },
+  {
+   "id": "micasa-newsletter",
+   "anbieter": "Micasa",
+   "einloesung": "Newsletter-Anmeldung nötig.",
+   "geprueft": "Händlerseite",
+   "geprueft_am": "2026-12-05",
+   "kategorie": "Möbel & Wohnen",
+   "titel": "CHF 10 bei Newsletter-Abo",
+   "url": "https://www.micasa.ch/de/cp/newsletter",
+   "wert_chf": 10
+  },
+  {
+   "id": "misterspex-newsletter",
+   "anbieter": "Mister Spex",
+   "einloesung": "Newsletter-Anmeldung nötig.",
+   "geprueft": "Händlerseite",
+   "geprueft_am": "2026-12-05",
+   "kategorie": "Brillen",
+   "titel": "10 % bei Newsletter-Anmeldung",
+   "url": "https://www.misterspex.ch/"
+  },
+  {
+   "id": "pfister-member-dezember",
+   "anbieter": "Pfister",
+   "bedingungen": "20 % auf Sessel, Betten, Tischleuchten; 25 % auf Esszimmerstühle; 30 % auf Flexlux. Diverse Marken ausgeschlossen.",
+   "einloesung": "Kostenlose mypfister-Mitgliedschaft nötig, kein Code.",
+   "geprueft": "Händlerseite",
+   "geprueft_am": "2026-12-05",
+   "gueltig_bis": "2026-12-14",
+   "kategorie": "Möbel & Wohnen",
+   "titel": "20 bis 30 % für mypfister Member",
+   "url": "https://www.pfister.ch/de/rotstift"
+  },
+  {
+   "id": "pfister-newsletter",
+   "anbieter": "Pfister",
+   "bedingungen": "Mindesteinkauf CHF 50.",
+   "einloesung": "Newsletter-Anmeldung nötig.",
+   "geprueft": "Händlerseite",
+   "geprueft_am": "2026-12-05",
+   "kategorie": "Möbel & Wohnen",
+   "titel": "CHF 10 ab CHF 50 bei Newsletter-Anmeldung",
+   "url": "https://www.pfister.ch/de/rotstift",
+   "wert_chf": 10
+  },
+  {
+   "id": "pkz-insider",
+   "anbieter": "PKZ",
+   "einloesung": "Registrierung für das Treueprogramm nötig.",
+   "geprueft": "Händlerseite",
+   "geprueft_am": "2026-12-05",
+   "kategorie": "Mode",
+   "titel": "10 % Willkommensrabatt im Insider-Programm",
+   "url": "https://www.pkz.ch/de/newsletter"
+  },
+  {
+   "id": "pkz-newsletter",
+   "anbieter": "PKZ",
+   "bedingungen": "30 Tage gültig, einer pro Kunde.",
+   "einloesung": "Newsletter-Anmeldung nötig.",
+   "geprueft": "Händlerseite",
+   "geprueft_am": "2026-12-05",
+   "kategorie": "Mode",
+   "titel": "CHF 15 ab CHF 100 bei Newsletter-Anmeldung",
+   "url": "https://www.pkz.ch/de/newsletter",
+   "wert_chf": 15
+  },
+  {
+   "id": "tchibo-gratisversand",
+   "anbieter": "Tchibo",
+   "bedingungen": "Banner nennt nur «bis Sonntag»; Enddatum angenommen.",
+   "einloesung": "Kein Code, gilt laut Banner automatisch.",
+   "geprueft": "Händlerseite",
+   "geprueft_am": "2026-12-05",
+   "gueltig_bis": "2026-12-06",
+   "kategorie": "Detailhandel",
+   "titel": "Gratis Versand ohne Mindestbestellwert",
+   "url": "https://www.tchibo.ch/"
+  },
+  {
+   "id": "xxxlutz-newsletter",
+   "anbieter": "XXXLutz",
+   "bedingungen": "3 Monate gültig, nicht kombinierbar; Aktionsartikel, Elektrogeräte und viele Marken ausgeschlossen.",
+   "einloesung": "Newsletter-Anmeldung nötig; in Filialen und online einlösbar.",
+   "geprueft": "Händlerseite",
+   "geprueft_am": "2026-12-05",
+   "kategorie": "Möbel & Wohnen",
+   "titel": "10 % bei Newsletter-Anmeldung",
+   "url": "https://www.xxxlutz.ch/c/newsaktion"
+  }
+ ]
+}

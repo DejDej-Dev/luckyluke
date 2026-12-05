@@ -1,0 +1,13 @@
+{
+  "anrede": "Herr",
+  "vorname": "Max",
+  "nachname": "Muster",
+  "email": "gewinnspiele@example.com",
+  "telefon": "",
+  "strasse": "Musterstrasse",
+  "hausnr": "1",
+  "plz": "8000",
+  "ort": "Zürich",
+  "land": "Schweiz",
+  "geburtsdatum": "01.01.1990"
+}
