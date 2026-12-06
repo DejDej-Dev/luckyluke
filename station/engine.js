@@ -173,10 +173,20 @@ export class Engine {
     if (!j?.page) return;
     const page = j.page;
     if (!before) before = await successMatches(page).catch(() => []);
+    // Nur zählen, wenn im Tab wirklich etwas passiert ist (Klick/Taste von dir oder Navigation)
+    let navigated = false;
+    const onNav = (fr) => { if (fr === page.mainFrame()) navigated = true; };
+    page.on("framenavigated", onNav);
+    const arm = () => Promise.all(page.frames().map((f) => f.evaluate(() => { if (window.__llArmed) return; window.__llArmed = true; const t = () => { window.__llTouched = true; }; ["pointerdown", "keydown", "submit"].forEach((e) => document.addEventListener(e, t, true)); }).catch(() => {})));
+    await arm();
     const iv = setInterval(async () => {
       if (page.isClosed()) return clearInterval(iv);
+      await arm();
+      const touched = navigated || (await Promise.all(page.frames().map((f) => f.evaluate(() => !!window.__llTouched).catch(() => false)))).some(Boolean);
+      if (!touched) return;
       const ok = await checkSuccess(page, before).catch(() => null);
       if (ok) {
+        page.off("framenavigated", onNav);
         clearInterval(iv);
         this.update(id, { status: ok === "mail" ? "bestätigen" : "abgesendet", needsYou: false, msg: "Von dir abgesendet – Danke-Meldung erkannt" });
         if (this.store.settings().closeDone) setTimeout(() => page.close().catch(() => {}), 2500);
