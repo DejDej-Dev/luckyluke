@@ -231,12 +231,20 @@ const personalCount = (frames) => frames.reduce((n, r) => n + r.fields.filter((f
  * Füllt das Formular aus. Liefert { filled, unknown[], captcha, ready, notes[] }.
  */
 /** Mail-Teilnahme: Adresse und Kennwort aus dem Seitentext ziehen. */
-export function mailEntry(text) {
+export function mailEntry(text, titel = "") {
   const t = (text || "").replace(/\s+/g, " ");
   const to = t.match(/[\w.+-]*(gewinn|verlos|contest|aktion|redaktion|leser|info)[\w.+-]*@[\w-]+(\.[\w-]+)+/i)?.[0] || t.match(/[\w.+-]+@[\w-]+(\.[\w-]+)+/)?.[0];
   if (!to) return null;
-  const kw = t.match(/(?:kennwort|stichwort|betreff)[:\s]*[„"«»“']([^„"«»“”']{2,90})[“”"»«']/i)?.[1] || t.match(/(?:kennwort|stichwort|betreff)[:\s]+([^.,;]{2,60}?)(?=\s+(?:Die|Der|Das|Einsendeschluss|Teilnahmeschluss|Teilnahme|Viel|Wir|Bitte|Unter)\b|[.,;]|$)/i)?.[1];
-  return { to: to.replace(/\.$/, ""), betreff: (kw || "Gewinnspiel").trim() };
+  const cands = [
+    ...[...t.matchAll(/(?:kennwort|stichwort|betreff)[:\s]*[„"«»“']([^„"«»“”']{2,90})[“”"»«']/gi)].map((m) => m[1]),
+    ...[...t.matchAll(/(?:kennwort|stichwort|betreff)[:\s]+([^.,;„"«“]{2,60}?)(?=\s+(?:Die|Der|Das|Einsendeschluss|Teilnahmeschluss|Teilnahme|Viel|Wir|Bitte|Unter)\b|[.,;]|$)/gi)].map((m) => m[1]),
+  ].map((k) => k.trim()).filter(Boolean);
+  // Seiten listen oft mehrere Gewinnspiele: das Stichwort nehmen, das am besten zum Titel passt
+  const words = (titel.toLowerCase().match(/[a-zäöüé0-9]{3,}/g) || []).filter((w) => !/gewinnspiel|verlosung|magazin/.test(w));
+  const score = (k) => words.filter((w) => k.toLowerCase().includes(w)).length;
+  const best = cands.length ? cands.reduce((a, b) => (score(b) > score(a) ? b : a)) : null;
+  const sicher = !best || cands.length === 1 || score(best) > 0;
+  return { to: to.replace(/\.$/, ""), betreff: best || "Gewinnspiel", sicher };
 }
 
 /** Warum gibt es kein Formular? Liefert einen kurzen Grund. */
@@ -263,7 +271,7 @@ async function scrollThrough(page) {
   } catch {}
 }
 
-export async function fillForm(page, profile, { answers = {} } = {}) {
+export async function fillForm(page, profile, { answers = {}, titel = "" } = {}) {
   const notes = [];
   let scan = await scanAll(page);
   const findKw = (txt) => (txt || "").replace(/\s+/g, " ").match(/(?:kennwort|stichwort|lösungswort|losungswort|codewort)[^„"«“']{0,25}[„"«“']([^„"«»“”']{2,60})[“”"»']/i)?.[1];
@@ -286,7 +294,7 @@ export async function fillForm(page, profile, { answers = {} } = {}) {
   if (personalCount(scan.frames) === 0) {
     const all = scan.frames.map((f) => f.text).join(" ");
     const reason = noFormReason(all);
-    const mail = reason === "Teilnahme per E-Mail" ? mailEntry(all) : null;
+    const mail = reason === "Teilnahme per E-Mail" ? mailEntry(all, titel) : null;
     return { filled: 0, unknown: [reason], captcha: scan.captcha, ready: false, notes, noForm: true, reason, mail };
   }
 
@@ -379,12 +387,23 @@ export async function submitForm(page) {
 }
 
 /** Prüft Seite und Frames auf Erfolgsmeldung. */
-export async function checkSuccess(page) {
+/** Alle Danke-/Erfolgs-Stellen auf der Seite (mit etwas Kontext), als Vergleichsbasis. */
+export async function successMatches(page) {
+  const out = [];
+  const re = new RegExp(SUCCESS.source, "gi");
   for (const frame of page.frames()) {
     try {
-      const t = await frame.evaluate(() => (document.body?.innerText || "").slice(0, 6000));
-      if (SUCCESS.test(t)) return NEEDS_MAIL.test(t) ? "mail" : "ok";
+      const t = (await frame.evaluate(() => (document.body?.innerText || "").slice(0, 20000))).replace(/\s+/g, " ");
+      for (const m of t.matchAll(re)) out.push(t.slice(Math.max(0, m.index - 30), m.index + m[0].length + 30).toLowerCase());
     } catch {}
   }
-  return null;
+  return out;
+}
+
+/** Erfolg = eine Danke-Meldung, die in der Vergleichsbasis noch nicht da war. */
+export async function checkSuccess(page, baseline = []) {
+  const base = new Set(baseline);
+  const fresh = (await successMatches(page)).filter((m) => !base.has(m));
+  if (!fresh.length) return null;
+  return NEEDS_MAIL.test(fresh.join(" ")) ? "mail" : "ok";
 }

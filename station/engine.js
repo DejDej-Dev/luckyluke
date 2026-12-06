@@ -3,7 +3,7 @@
 import path from "node:path";
 import fs from "node:fs/promises";
 import { fileURLToPath } from "node:url";
-import { dismissCookies, fillForm, submitForm, checkSuccess } from "./filler.js";
+import { dismissCookies, fillForm, submitForm, checkSuccess, successMatches } from "./filler.js";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const PROFILE_DIR = path.join(HERE, ".chrome-profile");
@@ -125,8 +125,8 @@ export class Engine {
     await page.waitForTimeout(2200);
     const ck = await dismissCookies(page).catch(() => null);
     if (ck) await page.waitForTimeout(800);
-    const before = await checkSuccess(page);
-    const r = await fillForm(page, profile, { answers: c.antworten || {} });
+    const r = await fillForm(page, profile, { answers: c.antworten || {}, titel: c.titel });
+    const before = await successMatches(page); // Vergleichsbasis nach dem Ausfüllen
     const s = this.store.settings();
     const manual = /selbst absenden/i.test(c.hinweis || "");
     if (r.noForm) {
@@ -138,7 +138,7 @@ export class Engine {
       if (r.mail) {
         const body = [`Hallo`, ``, `gerne nehme ich am Gewinnspiel «${c.titel}» teil.`, ``, `${profile.anrede || ""} ${profile.vorname} ${profile.nachname}`.trim(), `${profile.strasse} ${profile.hausnummer || ""}`.trim(), `${profile.plz} ${profile.ort}`, profile.land || "", `Tel. ${profile.telefon || ""}`, ``, `Freundliche Grüsse`, `${profile.vorname} ${profile.nachname}`].join("\n");
         const mailto = `mailto:${r.mail.to}?subject=${encodeURIComponent(r.mail.betreff)}&body=${encodeURIComponent(body)}`;
-        this.update(id, { status: "du bist dran", needsYou: true, mailto, msg: `Teilnahme per E-Mail an ${r.mail.to} (Betreff «${r.mail.betreff}») – Mail ist vorbereitet, nur noch senden` });
+        this.update(id, { status: "du bist dran", needsYou: true, mailto, msg: `Teilnahme per E-Mail an ${r.mail.to} (Betreff «${r.mail.betreff}»${r.mail.sicher ? "" : " – Stichwort bitte prüfen"}) – Mail ist vorbereitet, nur noch senden` });
         this.watch(id, before);
         return;
       }
@@ -148,11 +148,10 @@ export class Engine {
     }
     if (r.ready && s.autoSubmit && !manual) {
       this.update(id, { msg: `${r.filled} Felder ausgefüllt, sende ab` });
-      const urlBefore = page.url();
       if (await submitForm(page)) {
         await page.waitForTimeout(4500);
-        const ok = await checkSuccess(page);
-        if (ok && (!before || page.url() !== urlBefore)) {
+        const ok = await checkSuccess(page, before);
+        if (ok) {
           this.update(id, { status: ok === "mail" ? "bestätigen" : "abgesendet", needsYou: false, msg: ok === "mail" ? "Abgesendet – Bestätigungsmail folgt" : "Abgesendet, Danke-Meldung erkannt" });
           if (s.closeDone) setTimeout(() => page.close().catch(() => {}), 1500);
           return;
@@ -169,15 +168,15 @@ export class Engine {
   }
 
   /** Beobachtet einen offenen Tab, bis eine Danke-Meldung kommt. */
-  watch(id, before = null) {
+  async watch(id, before = null) {
     const j = this.jobs.get(id);
     if (!j?.page) return;
     const page = j.page;
-    const startUrl = page.url();
+    if (!before) before = await successMatches(page).catch(() => []);
     const iv = setInterval(async () => {
       if (page.isClosed()) return clearInterval(iv);
-      const ok = await checkSuccess(page).catch(() => null);
-      if (ok && (!before || page.url() !== startUrl)) {
+      const ok = await checkSuccess(page, before).catch(() => null);
+      if (ok) {
         clearInterval(iv);
         this.update(id, { status: ok === "mail" ? "bestätigen" : "abgesendet", needsYou: false, msg: "Von dir abgesendet – Danke-Meldung erkannt" });
         if (this.store.settings().closeDone) setTimeout(() => page.close().catch(() => {}), 2500);
