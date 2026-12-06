@@ -55,7 +55,7 @@ export class Engine {
       queue: this.queue.length,
       running: this.running,
       browser: !!this.ctx,
-      jobs: [...this.jobs.values()].map(({ page, ...j }) => ({ ...j, open: !!page })).sort((a, b) => (b.needsYou - a.needsYou) || a.since.localeCompare(b.since)),
+      jobs: [...this.jobs.values()].map(({ page, _iv, ...j }) => ({ ...j, open: !!page })).sort((a, b) => (b.needsYou - a.needsYou) || a.since.localeCompare(b.since)),
     };
   }
 
@@ -94,8 +94,8 @@ export class Engine {
     const j = this.jobs.get(id);
     if (!j) return;
     Object.assign(j, patch, { changed: new Date().toISOString() });
-    const map = { "abgesendet": "abgesendet", "bestätigen": "bestaetigen", "fehler": "fehler", "kein formular": "fehler" };
-    if (map[patch.status]) this.store.setEntry(id, { status: map[patch.status], note: patch.msg }, patch.status !== "fehler" && patch.status !== "kein formular");
+    const map = { "prüfen": "abgesendet", "abgesendet": "abgesendet", "bestätigen": "bestaetigen", "fehler": "fehler", "kein formular": "fehler" };
+    if (map[patch.status]) this.store.setEntry(id, { status: map[patch.status], note: patch.msg }, !["fehler", "kein formular"].includes(patch.status));
   }
 
   async work(id) {
@@ -192,6 +192,14 @@ export class Engine {
     if (!j) return;
     clearInterval(j._iv);
     j.page = null;
+    // Ganzes Fenster zu / Station beendet ≠ «erledigt» – nur ein einzeln geschlossener Tab zählt
+    setTimeout(() => this._closedTab(id), 400);
+  }
+
+  _closedTab(id) {
+    const j = this.jobs.get(id);
+    if (!j) return;
+    if (this.closing || !this.ctx) { this.pump(); return; }
     if (j.needsYou) {
       // Regel aus v1: Tab vom Nutzer geschlossen = erledigt
       this.update(id, { status: "abgesendet", needsYou: false, msg: "Tab geschlossen – als erledigt markiert" });
@@ -247,6 +255,7 @@ export class Engine {
   }
 
   async close() {
+    this.closing = true;
     if (this.ctx) await this.ctx.close().catch(() => {});
   }
 }

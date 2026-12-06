@@ -1,7 +1,7 @@
 // Ausfüll-Logik: Cookie-Banner, Formular finden, Felder zuordnen, Captcha erkennen, absenden, Erfolg prüfen.
 
 const REJECT_COOKIES = /^(alle ablehnen|ablehnen|nur notwendige|nur erforderliche|nur essenzielle|notwendige cookies|nur technisch notwendige|reject all|reject|decline|deny|refuser|tout refuser|necessary only|only necessary|weiter ohne einwilligung|ohne zustimmung fortfahren)/i;
-const ACCEPT_COOKIES = /^(alle akzeptieren|akzeptieren|alle zulassen|zustimmen|einverstanden|accept all|accept|agree|allow all|tout accepter|accepter|ok|verstanden|alles klar)/i;
+const ACCEPT_COOKIES = /^(einwilligen|alle akzeptieren|akzeptieren|alle zulassen|zustimmen|einverstanden|accept all|accept|agree|allow all|tout accepter|accepter|ok|verstanden|alles klar)/i;
 const CMP_REJECT = [
   "#onetrust-reject-all-handler", "#CybotCookiebotDialogBodyButtonDecline", ".cmpboxbtnno", "[data-testid=uc-deny-all-button]",
   "#didomi-notice-disagree-button", ".cc-deny", "#cookiescript_reject", ".fc-cta-do-not-consent", "button[data-cookiefirst-action=reject]",
@@ -92,7 +92,8 @@ function scanFields() {
       id, tag: el.tagName.toLowerCase(), type, name: el.name || "", desc,
       required: el.required || el.getAttribute("aria-required") === "true" || /\*/.test(labelOf(el)),
       value: el.value || "", checked: !!el.checked,
-      hiddenish: el.tabIndex === -1 && type !== "checkbox" && type !== "radio" && /hp|honey|trap|bot/i.test(el.name + el.id + el.className),
+      hiddenish: (el.tabIndex === -1 && type !== "checkbox" && type !== "radio" && /hp|honey|trap|bot/i.test(el.name + el.id + el.className))
+        || (() => { const fm = el.closest("form,[id*=comment i],[class*=comment i],[id*=respond i]"); if (!fm) return false; const sig = (fm.id + " " + fm.className + " " + (fm.getAttribute("action") || "") + " " + (fm.getAttribute("role") || "")).toLowerCase(); return /comment|kommentar|respond|disqus|search|suche|login|signin|anmelden|newsletter-?(form|signup|box)/.test(sig) || fm.querySelector("textarea[name*=comment i],textarea[id*=comment i]") != null; })(),
     };
     f.own = [el.name, el.id, el.getAttribute("placeholder"), el.getAttribute("aria-label"), el.tagName === "SELECT" && el.options[0] ? el.options[0].text : ""].filter(Boolean).join(" ").toLowerCase().replace(/[_\-\[\]]/g, " ");
     if (el.tagName === "SELECT") f.options = [...el.options].map((o) => ({ v: o.value, t: o.text.trim() })).slice(0, 400);
@@ -138,6 +139,23 @@ function pickOption(options, key, p) {
     || (key === "geb_monat" ? options.filter((o) => o.v)[Number(val) - 1 + (options[0]?.v ? 0 : 0)] : null);
 }
 
+const ENTER2 = /(hier|jetzt)\b[^.]{0,40}(am |beim )?(gewinnspiel|verlosung|wettbewerb)?[^.]{0,10}teil(nehmen|nahme)|zum (gewinnspiel|teilnahme)formular|zur verlosung|zum gewinnspiel\b|teilnahmeformular/i;
+
+/** Link zum eigentlichen Formular finden, wenn der Linktext nur «hier» ist. */
+async function followEntryLink(page) {
+  const href = await page.evaluate(() => {
+    const re = /(am|beim|zum) (gewinnspiel|wettbewerb|verlosung)[^.]{0,20}teil|gewinnspielformular|teilnahmeformular|hier (können sie|kannst du)[^.]{0,30}teilnehmen/i;
+    for (const a of document.querySelectorAll("a[href]")) {
+      const ctx = (a.innerText + " " + (a.parentElement?.innerText || "")).slice(0, 300);
+      if (re.test(ctx) && /^https?:/.test(a.href) && a.href.split("#")[0] !== location.href.split("#")[0] && a.offsetParent) return a.href;
+    }
+    return null;
+  }).catch(() => null);
+  if (!href) return false;
+  await page.goto(href, { waitUntil: "domcontentloaded", timeout: 30000 }).catch(() => {});
+  return true;
+}
+
 async function clickByText(frame, re, { roles = ["button", "link"], timeout = 1500 } = {}) {
   for (const role of roles) {
     const loc = frame.getByRole(role, { name: re });
@@ -152,14 +170,37 @@ async function clickByText(frame, re, { roles = ["button", "link"], timeout = 15
   return false;
 }
 
+const PAYWALL = /contentpass|pur-?abo|\/abo\b|\/plan\/|checkout|subscribe|abonnieren/i;
+const PAYWALL_TEXT = /ablehnen (&|und) abo|pur[- ]?abo|werbefrei (lesen|nutzen)|contentpass|ohne werbung für|mit werbung (lesen|weiter)/i;
+
+async function acceptCookies(page) {
+  for (const frame of page.frames()) if (await clickByText(frame, ACCEPT_COOKIES, { roles: ["button", "link"] })) return true;
+  return false;
+}
+
 export async function dismissCookies(page) {
-  for (const frame of page.frames()) {
+  const start = page.url();
+  // «Pay or Okay»-Banner (Pur-Abo): Ablehnen führt zu einem Abo → nie ablehnen, sondern akzeptieren (Regel: niemals Kosten)
+  const texts = await Promise.all(page.frames().map((f) => f.evaluate(() => (document.body?.innerText || "").slice(0, 6000)).catch(() => "")));
+  if (PAYWALL_TEXT.test(texts.join(" "))) { if (await acceptCookies(page)) return "akzeptiert (Pur-Abo-Banner)"; }
+  let res = null;
+  outer: for (const frame of page.frames()) {
     for (const sel of CMP_REJECT) {
       const el = frame.locator(sel).first();
-      if (await el.isVisible().catch(() => false)) { try { await el.click({ timeout: 1500 }); return "abgelehnt"; } catch {} }
+      if (await el.isVisible().catch(() => false)) { try { await el.click({ timeout: 1500 }); res = "abgelehnt"; break outer; } catch {} }
     }
   }
-  for (const frame of page.frames()) if (await clickByText(frame, REJECT_COOKIES, { roles: ["button", "link"] })) return "abgelehnt";
+  if (!res) for (const frame of page.frames()) if (await clickByText(frame, REJECT_COOKIES, { roles: ["button", "link"] })) { res = "abgelehnt"; break; }
+  if (res) {
+    await page.waitForTimeout(1500);
+    if (PAYWALL.test(page.url()) && !PAYWALL.test(start)) {
+      // Ablehnen hat auf eine Abo-Seite geführt → zurück und akzeptieren
+      await page.goto(start, { waitUntil: "domcontentloaded", timeout: 30000 }).catch(() => {});
+      await page.waitForTimeout(2000);
+      return (await acceptCookies(page)) ? "akzeptiert (Ablehnen führte zu Abo)" : "abo-falle";
+    }
+    return res;
+  }
   // Cookie-Wand ohne Ablehnen: akzeptieren (Regel aus v1: Teilnahme nicht behindern)
   for (const frame of page.frames()) {
     const banner = frame.locator("[id*=cookie i],[class*=cookie i],[id*=consent i],[class*=consent i],[id*=cmp i]").first();
@@ -184,7 +225,7 @@ async function scanAll(page) {
   return { frames: res, captcha: captchaFrame || res.some((r) => r.captcha) };
 }
 
-const personalCount = (frames) => frames.reduce((n, r) => n + r.fields.filter((f) => /e-?mail|vorname|nachname|first|last|name/.test(f.desc) || f.type === "email").length, 0);
+const personalCount = (frames) => frames.reduce((n, r) => n + r.fields.filter((f) => !f.hiddenish && f.type !== "hidden" && (/e-?mail|vorname|nachname|first|last|name/.test(f.desc) || f.type === "email")).length, 0);
 
 /**
  * Füllt das Formular aus. Liefert { filled, unknown[], captcha, ready, notes[] }.
@@ -194,15 +235,15 @@ export function mailEntry(text) {
   const t = (text || "").replace(/\s+/g, " ");
   const to = t.match(/[\w.+-]*(gewinn|verlos|contest|aktion|redaktion|leser|info)[\w.+-]*@[\w-]+(\.[\w-]+)+/i)?.[0] || t.match(/[\w.+-]+@[\w-]+(\.[\w-]+)+/)?.[0];
   if (!to) return null;
-  const kw = t.match(/(?:kennwort|stichwort|betreff)[:\s]*[„"«»“']([^„"«»“”']{2,90})[“”"»«']/i)?.[1] || t.match(/(?:kennwort|stichwort|betreff)[:\s]+([^.,;]{2,60})/i)?.[1];
+  const kw = t.match(/(?:kennwort|stichwort|betreff)[:\s]*[„"«»“']([^„"«»“”']{2,90})[“”"»«']/i)?.[1] || t.match(/(?:kennwort|stichwort|betreff)[:\s]+([^.,;]{2,60}?)(?=\s+(?:Die|Der|Das|Einsendeschluss|Teilnahmeschluss|Teilnahme|Viel|Wir|Bitte|Unter)\b|[.,;]|$)/i)?.[1];
   return { to: to.replace(/\.$/, ""), betreff: (kw || "Gewinnspiel").trim() };
 }
 
 /** Warum gibt es kein Formular? Liefert einen kurzen Grund. */
 export function noFormReason(text) {
   const t = (text || "").toLowerCase();
-  if (/einloggen|anmelden,? um|login|log in|melde dich an|mit (deinem|ihrem) konto|registrier(e|en) dich/.test(t)) return "Login nötig";
-  if (/(e-?mail|mail)[^.]{0,80}(kennwort|stichwort|betreff)|(e-?mail|mail) (an|mit dem betreff)|schick(e|t) (uns )?(eine|ein) (mail|e-mail)|schreib(e|t) (uns )?(eine|ein) (mail|e-mail)|betreff[:\s]/.test(t)) return "Teilnahme per E-Mail";
+  if (/(einloggen|anmelden|melde dich an|log ?in|registrier\w*)[^.]{0,40}(um (an|am|teilzunehmen|mitzumachen)|zur teilnahme|zum mitmachen)|(teilnahme|teilnehmen|mitmachen)[^.]{0,40}(nur|bitte|zuerst)[^.]{0,30}(einloggen|anmelden|log ?in|registrier)|nur für (registrierte|eingeloggte|mitglieder)|jetzt einloggen und (mitmachen|teilnehmen)/.test(t)) return "Login nötig";
+  if (/(e-?mail|mail)[\s\S]{0,160}(kennwort|stichwort|betreff)[:\s]|(e-?mail|mail) (an|mit dem betreff)|schick(e|t) (uns )?(eine|ein) (mail|e-mail)|schreib(e|t) (uns )?(eine|ein) (mail|e-mail)|betreff[:\s]/.test(t)) return "Teilnahme per E-Mail";
   if (/(instagram|facebook|tiktok)[^.]{0,60}(kommentier|like|folge|markier)/.test(t)) return "Social-Media-Gewinnspiel";
   if (/(anrufen|ruf(en sie)? an|telefonisch|hotline|0137|sms mit)/.test(t)) return "Teilnahme per Telefon/SMS";
   if (/wartung|maintenance|nicht verfügbar|not available/.test(t)) return "Seite nicht verfügbar";
@@ -217,25 +258,30 @@ async function scrollThrough(page) {
       for (let y = 0; y < Math.min(h, 12000); y += 700) { window.scrollTo(0, y); await new Promise((r) => setTimeout(r, 120)); }
       window.scrollTo(0, 0);
     });
-    await page.waitForTimeout(700);
+    await page.waitForLoadState("networkidle", { timeout: 4000 }).catch(() => {});
+    await page.waitForTimeout(1200);
   } catch {}
 }
 
 export async function fillForm(page, profile, { answers = {} } = {}) {
   const notes = [];
   let scan = await scanAll(page);
-  if (personalCount(scan.frames) === 0) { await scrollThrough(page); scan = await scanAll(page); }
+  const findKw = (txt) => (txt || "").replace(/\s+/g, " ").match(/(?:kennwort|stichwort|lösungswort|losungswort|codewort)[^„"«“']{0,25}[„"«“']([^„"«»“”']{2,60})[“”"»']/i)?.[1];
+  let kw = findKw(scan.frames.map((f) => f.text).join(" "));
+  await scrollThrough(page); scan = await scanAll(page); // lädt Formulare in «lazy» iframes
   // Kein Formular sichtbar? Einstiegsknopf suchen (max. 2 Schritte)
   for (let hop = 0; hop < 2 && personalCount(scan.frames) === 0; hop++) {
     let clicked = false;
     for (const frame of page.frames()) {
-      if (await clickByText(frame, ENTER)) { clicked = true; break; }
+      if (await clickByText(frame, ENTER) || await clickByText(frame, ENTER2)) { clicked = true; break; }
     }
+    if (!clicked) clicked = await followEntryLink(page);
     if (!clicked) break;
     notes.push("Einstieg geklickt");
     await page.waitForTimeout(2500);
     await dismissCookies(page).catch(() => {});
     scan = await scanAll(page);
+    kw = kw || findKw(scan.frames.map((f) => f.text).join(" "));
   }
   if (personalCount(scan.frames) === 0) {
     const all = scan.frames.map((f) => f.text).join(" ");
@@ -270,7 +316,16 @@ export async function fillForm(page, profile, { answers = {} } = {}) {
           else if (group.some((g) => g.required)) unknown.push("Frage: " + (f.desc.slice(0, 80) || f.name));
           continue;
         }
-        if (key === "check") { if (!f.checked) await loc.check({ force: true, timeout: 2000 }); filled++; continue; }
+        if (key === "check") {
+          if (!f.checked) {
+            try { await loc.check({ force: true, timeout: 2000 }); }
+            catch { // eigene Checkbox-Optik: Label anklicken
+              const ok = await loc.evaluate((el) => { const l = el.id && document.querySelector(`label[for="${CSS.escape(el.id)}"]`) || el.closest("label"); if (l) { l.click(); } else el.click(); return el.checked; }).catch(() => false);
+              if (!ok) throw new Error("checkbox");
+            }
+          }
+          filled++; continue;
+        }
         if (key === "unknown-check") continue;
         if (f.tag === "select") {
           const prefilled = f.value && f.options?.find((o) => o.v === f.value && o.v && !/bitte|wählen|select|choose|--/i.test(o.t));
@@ -285,6 +340,9 @@ export async function fillForm(page, profile, { answers = {} } = {}) {
         if (val) {
           await loc.fill(String(val), { timeout: 3000 });
           filled++;
+        } else if (kw && /stichwort|kennwort|lösungswort|losungswort|codewort/.test(f.desc)) {
+          await loc.fill(kw, { timeout: 3000 });
+          filled++; notes.push("Stichwort «" + kw + "» eingetragen");
         } else if (answers[f.name]) {
           await loc.fill(String(answers[f.name]), { timeout: 3000 });
           filled++;

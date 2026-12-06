@@ -119,9 +119,11 @@ function gitPull() {
 const MIME = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".json": "application/json; charset=utf-8", ".svg": "image/svg+xml", ".png": "image/png", ".ico": "image/x-icon", ".webmanifest": "application/manifest+json" };
 
 function send(res, code, body, headers = {}) {
+  if (res.headersSent) { try { res.end(); } catch {} return; }
   const isObj = typeof body === "object" && !Buffer.isBuffer(body);
+  const out = isObj ? JSON.stringify(body) : body;
   res.writeHead(code, { "Content-Type": isObj ? "application/json; charset=utf-8" : "text/plain; charset=utf-8", "Cache-Control": "no-store", ...headers });
-  res.end(isObj ? JSON.stringify(body) : body);
+  res.end(out);
 }
 const body = (req) => new Promise((ok) => { let b = ""; req.on("data", (c) => { b += c; if (b.length > 1e6) req.destroy(); }); req.on("end", () => { try { ok(b ? JSON.parse(b) : {}); } catch { ok({}); } }); });
 
@@ -219,3 +221,5 @@ server.listen(PORT, "127.0.0.1", () => {
 const shutdown = async () => { log("Station wird beendet"); await engine.close(); process.exit(0); };
 process.on("SIGINT", shutdown);
 process.on("SIGTERM", shutdown);
+process.on("uncaughtException", (e) => log("Unerwarteter Fehler (Station läuft weiter): " + (e?.message || e)));
+process.on("unhandledRejection", (e) => log("Unerwarteter Fehler (Station läuft weiter): " + (e?.message || e)));
