@@ -1,536 +1,27 @@
 {
- "updated": "2026-12-13T13:24:52.552Z",
+ "updated": "2026-12-14T06:26:20.787Z",
  "stats": {
   "12gewinn.de": {
-   "gefunden": 70,
+   "gefunden": 0,
    "sek": 2
+  },
+  "gewinnspiele-markt.de": {
+   "gefunden": 75,
+   "sek": 12
   },
   "alle-wettbewerbe.ch": {
    "gefunden": 158,
-   "sek": 5
-  },
-  "gewinnspiele-markt.de": {
-   "gefunden": 80,
-   "sek": 10
+   "sek": 13
   },
   "alle-schweizer-wettbewerbe.ch": {
    "gefunden": 141,
-   "sek": 16
+   "sek": 19
   },
-  "neu": 39,
-  "total": 856,
+  "neu": 9,
+  "total": 841,
   "offenNeu": 0
  },
  "contests": [
-  {
-   "id": "in-muenchen-nussknacker",
-   "titel": "IN München: Tickets «Der Nussknacker»",
-   "veranstalter": "IN München",
-   "url": "https://www.in-muenchen.de/verlosungen/der-nussknacker-am-26-12-im-prinzregententheater.html",
-   "quelle": "Lucky Luke v1",
-   "frist": "2026-12-10",
-   "kategorie": "Erlebnis",
-   "land": "DE",
-   "ch": "ok",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": null,
-   "preis": null,
-   "hinweis": null,
-   "gefunden": "2026-12-05",
-   "aktualisiert": "2026-12-06"
-  },
-  {
-   "id": "welcome-parkhotel-euskirchen-gewinnspiel-mit-kurztrip-fur-zwei",
-   "titel": "Welcome Parkhotel Euskirchen: Gewinnspiel mit Kurztrip für zwei",
-   "veranstalter": "welcome-hotels.com",
-   "url": "https://www.welcome-hotels.com/gewinnspiel-2/",
-   "detail": "https://www.12gewinn.de/gewinnspiel/70478-welcome-parkhotel-euskirchen-gewinnspiel-mit-kurztrip-fur-zwei",
-   "via": null,
-   "quelle": "12gewinn.de",
-   "frist": "2026-12-10",
-   "kategorie": "Auto",
-   "land": "nur DE",
-   "ch": "nein",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": true,
-   "kosten": false,
-   "wert": 330,
-   "preis": "1x Gutschein für 1 Übernachtung für 2 Personen in der Executive Suite im Welcome Parkhotel… – Veranstalter: Welcome Parkhotel Euskirchen – bis 10.12.2026. Welcome Parkhotel Euskirchen: Gewinnspiel mit Kurztrip… | 12Gewin",
-   "hinweis": null,
-   "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-06"
-  },
-  {
-   "id": "gl-technics-instagram-gewinnspiel",
-   "titel": "GL TECHNICS - Instagram Gewinnspiel",
-   "veranstalter": "instagram.com",
-   "url": "https://www.instagram.com/p/DgHeX9xjIbE/",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-10",
-   "kategorie": "Sonstiges",
-   "land": "nur DE",
-   "ch": "nein",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": null,
-   "preis": "GL TECHNICS - Instagram Gewinnspiel Bei diesem Instagram-Gewinnspiel von GL TECHNICS zur bevorstehenden Weihnachtszeit geht es um eine Feuerschale . Dazu bitte die Anweisungen im Posting befolgen. Hinweis: Das Mindestalt",
-   "hinweis": null,
-   "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-08"
-  },
-  {
-   "id": "event-magazin-luna-findet-ihren-zauber-gewinnspiel",
-   "titel": "Event-Magazin - »Luna findet ihren Zauber« Gewinnspiel",
-   "veranstalter": "promi-eventfotos.de",
-   "url": "https://promi-eventfotos.de/2026/11/falsches-spiel-im-herrenhaus-ein-weihnachtskrimi-ab-sofort-im-handel/",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-10",
-   "kategorie": "Erlebnis",
-   "land": "DE",
-   "ch": "unklar",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": null,
-   "preis": "Event-Magazin - »Luna findet ihren Zauber« Gewinnspiel Passend zur Vorstellung des Kinderbuches »Luna findet ihren Zauber« von Katie Knutton läuft beim Event-Magazin ein kostenloses Gewinnspiel, bei dem jetzt 3 Bücher »L",
-   "hinweis": null,
-   "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-08"
-  },
-  {
-   "id": "event-magazin-slam-dance-gewinnspiel",
-   "titel": "Event-Magazin - »Slam Dance« Gewinnspiel",
-   "veranstalter": "promi-eventfotos.de",
-   "url": "https://promi-eventfotos.de/2026/11/slam-dance-blu-ray-release-date-19-11-2026/",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-10",
-   "kategorie": "Erlebnis",
-   "land": "DE",
-   "ch": "unklar",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": null,
-   "preis": "Event-Magazin - »Slam Dance« Gewinnspiel Zum Blu-ray-Release von »Slam Dance« läuft beim Event-Magazin ein kostenloses Gewinnspiel, bei dem jetzt 3 Blu-rays »Slam Dance« verlost werden. Zur Teilnahme bitte eine E-Mail mi",
-   "hinweis": null,
-   "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-08"
-  },
-  {
-   "id": "55plus-magazin-die-insel-der-unsichtbaren-tiere-gewinnspiel",
-   "titel": "55PLUS-magazin - »Die Insel der unsichtbaren Tiere« Gewinnspiel",
-   "veranstalter": "55plus-magazin.net",
-   "url": "https://www.55plus-magazin.net/php/gesellschaftsspiel_1x_die_insel_der_unsichtbaren_tiere,13525,25853.html",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-10",
-   "kategorie": "Sonstiges",
-   "land": "DE",
-   "ch": "unklar",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": true,
-   "kosten": false,
-   "wert": null,
-   "preis": "55PLUS-magazin - »Die Insel der unsichtbaren Tiere« Gewinnspiel Zur Vorstellung des Gesellschaftsspiels »Die Insel der unsichtbaren Tiere« von Arno Steinwender und Markus Slawitscheck läuft dieses kostenlose Gewinnspiel ",
-   "hinweis": null,
-   "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-07"
-  },
-  {
-   "id": "event-magazin-new-york-gewinnspiel",
-   "titel": "Event-Magazin - »New York« Gewinnspiel",
-   "veranstalter": "promi-eventfotos.de",
-   "url": "https://promi-eventfotos.de/2026/11/lonely-planet-reisefuehrer-entdecke-new-york/",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-10",
-   "kategorie": "Erlebnis",
-   "land": "DE",
-   "ch": "unklar",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": null,
-   "preis": "Event-Magazin - »New York« Gewinnspiel Um den Lonely Planet Reiseführer »New York« dreht sich dieses kostenlose Gewinnspiel beim Event-Magazin . Dabei werden 3 Bücher »Lonely Planet Reiseführer New York« verlost. Zur Tei",
-   "hinweis": null,
-   "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-07"
-  },
-  {
-   "id": "event-magazin-the-lock-up-gewinnspiel",
-   "titel": "Event-Magazin - »The Lock Up« Gewinnspiel",
-   "veranstalter": "promi-eventfotos.de",
-   "url": "https://promi-eventfotos.de/2026/11/the-lock-up-blu-ray-release-date-19-11-2026/",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-10",
-   "kategorie": "Erlebnis",
-   "land": "DE",
-   "ch": "unklar",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": null,
-   "preis": "Event-Magazin - »The Lock Up« Gewinnspiel Zum Heimkinostart von »The Lock Up« läuft beim Event-Magazin ein kostenloses Gewinnspiel, bei dem jetzt 3 Blu-rays »The Lock Up« verlost werden. Zur Teilnahme bitte eine E-Mail m",
-   "hinweis": null,
-   "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-07"
-  },
-  {
-   "id": "55plus-magazin-morderisches-gspur-tod-zwischen-stamperl-und-strudel-ge",
-   "titel": "55PLUS-magazin - »Mörderisches Gspür. Tod zwischen Stamperl und Strudel« Gewinnspiel",
-   "veranstalter": "55plus-magazin.net",
-   "url": "https://www.55plus-magazin.net/php/gewinnspiel_3x_moerderisches_gspuer,13525,25850.html",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-10",
-   "kategorie": "Sonstiges",
-   "land": "DE",
-   "ch": "unklar",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": true,
-   "kosten": false,
-   "wert": null,
-   "preis": "55PLUS-magazin - »Mörderisches Gspür. Tod zwischen Stamperl und Strudel« Gewinnspiel Um das Buch »Mörderisches Gspür. Tod zwischen Stamperl und Strudel« von Angela Szivatz dreht sich dieses kostenlose Gewinnspiel beim 55",
-   "hinweis": null,
-   "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-07"
-  },
-  {
-   "id": "event-magazin-magic-island-die-verlorene-welt-gewinnspiel",
-   "titel": "Event-Magazin - »Magic Island - Die verlorene Welt« Gewinnspiel",
-   "veranstalter": "promi-eventfotos.de",
-   "url": "https://promi-eventfotos.de/2026/11/magic-island-die-verlorene-welt-magic-island-bd-4-ab-sofort-im-handel/",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-10",
-   "kategorie": "Erlebnis",
-   "land": "DE",
-   "ch": "unklar",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": null,
-   "preis": "Event-Magazin - »Magic Island - Die verlorene Welt« Gewinnspiel Um das Buch »Magic Island - Die verlorene Welt« von Andreas Suchanek dreht sich dieses kostenlose Gewinnspiel beim Event-Magazin . Dabei werden 3 Bücher »Ma",
-   "hinweis": null,
-   "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-06"
-  },
-  {
-   "id": "morgenpost-gewinnspiel-3-2-tickets-fur-holiday-on-ice-mirage-in-hambur",
-   "titel": "Morgenpost-Gewinnspiel: 3× 2 Tickets für Holiday on Ice MIRAGE in Hamburg",
-   "veranstalter": "mopo.de",
-   "url": "https://www.mopo.de/advertorial/holiday-on-ice-mirage-3-2-tickets-zu-gewinnen/5115926",
-   "detail": "https://www.12gewinn.de/gewinnspiel/70494-morgenpost-gewinnspiel-3x-2-tickets-fur-holiday-on-ice-mirage-in-hamburg",
-   "via": null,
-   "quelle": "12gewinn.de",
-   "frist": "2026-12-10",
-   "kategorie": "Erlebnis",
-   "land": "nur DE",
-   "ch": "nein",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": 600,
-   "preis": "3x 2 Tickets für Holiday on Ice MIRAGE in der Barclays Arena Hamburg, Show nach Wahl, beste… – Veranstalter: Morgenpost Verlag – bis 10.12.2026. Morgenpost-Gewinnspiel: 3× 2 Tickets für Holiday on Ice… | 12Gewinn Direkt ",
-   "hinweis": null,
-   "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-06"
-  },
-  {
-   "id": "55plus-magazin-ringana-gewinnspiel",
-   "titel": "55PLUS-magazin - RINGANA Gewinnspiel",
-   "veranstalter": "55plus-magazin.net",
-   "url": "https://www.55plus-magazin.net/php/gewinnspiel_1x_ringana_body_care_x_mas_set,13525,25859.html",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-10",
-   "kategorie": "Sonstiges",
-   "land": "DE",
-   "ch": "unklar",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": true,
-   "kosten": false,
-   "wert": 55,
-   "preis": "55PLUS-magazin - RINGANA Gewinnspiel Aktuell läuft ein kostenloses Gewinnspiel in Kooperation mit RINGANA beim 55PLUS-magazin . Dabei kann man ein FRESH body care x-mas set von RINGANA im Wert von etwa 55 Euro gewinnen. ",
-   "hinweis": null,
-   "gefunden": "2026-12-07",
-   "aktualisiert": "2026-12-10"
-  },
-  {
-   "id": "veganworld-verlost-schokoladiges-vivani-genussset",
-   "titel": "VeganWorld verlost schokoladiges VIVANI Genussset",
-   "veranstalter": "veganworld.de",
-   "url": "https://veganworld.de/adventsverlosung-ein-schokoladiges-genussset-von-vivani/",
-   "detail": "https://www.12gewinn.de/gewinnspiel/70632-veganworld-verlost-schokoladiges-vivani-genussset",
-   "via": null,
-   "quelle": "12gewinn.de",
-   "frist": "2026-12-10",
-   "kategorie": "Auto",
-   "land": "nur DE",
-   "ch": "nein",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": 115458,
-   "preis": "1x VIVANI Schokoladiges Genussset mit sechs Bioschokoladen-Produkten (Espresso Pistacchio Dark 75… – Veranstalter: VeganWorld – bis 10.12.2026. VeganWorld verlost schokoladiges VIVANI Genussset | 12Gewinn Direkt zum Inha",
-   "hinweis": null,
-   "gefunden": "2026-12-07",
-   "aktualisiert": "2026-12-07"
-  },
-  {
-   "id": "event-magazin-asterix-und-das-konigreich-nubien-gewinnspiel",
-   "titel": "Event-Magazin - »Asterix und das Königreich Nubien« Gewinnspiel",
-   "veranstalter": "promi-eventfotos.de",
-   "url": "https://promi-eventfotos.de/2026/11/asterix-und-das-koenigreich-nubien-kinostart-3-12-2026/",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-10",
-   "kategorie": "Erlebnis",
-   "land": "DE",
-   "ch": "unklar",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": null,
-   "preis": "Event-Magazin - »Asterix und das Königreich Nubien« Gewinnspiel Passend zum Kinostart von »Asterix und das Königreich Nubien« am 3. Dezember 2026 läuft beim Event-Magazin ein kostenloses Gewinnspiel, bei dem jetzt 1x 2 K",
-   "hinweis": null,
-   "gefunden": "2026-12-08",
-   "aktualisiert": "2026-12-10"
-  },
-  {
-   "id": "event-magazin-die-kraft-der-glut-gewinnspiel",
-   "titel": "Event-Magazin - »Die Kraft der Glut« Gewinnspiel",
-   "veranstalter": "promi-eventfotos.de",
-   "url": "https://promi-eventfotos.de/2026/11/die-kraft-der-glut/",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-10",
-   "kategorie": "Erlebnis",
-   "land": "DE",
-   "ch": "unklar",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": null,
-   "preis": "Event-Magazin - »Die Kraft der Glut« Gewinnspiel Passend zur Vorstellung des Buches »Die Kraft der Glut« von Bettina Licht und Elia Schneeweiss läuft beim Event-Magazin ein kostenloses Gewinnspiel, bei dem jetzt ein Buch",
-   "hinweis": null,
-   "gefunden": "2026-12-08",
-   "aktualisiert": "2026-12-10"
-  },
-  {
-   "id": "bluray-disc-de-dutton-ranch-staffel-1-gewinnspiel",
-   "titel": "bluray-disc.de - »Dutton Ranch - Staffel 1« Gewinnspiel",
-   "veranstalter": "bluray-disc.de",
-   "url": "https://bluray-disc.de/gewinnspiele/125620-paramount_home_entertainment_verlost_3_x_dutton_ranch_staffel_1_auf_bluray_disc",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-10",
-   "kategorie": "Sonstiges",
-   "land": "DE",
-   "ch": "unklar",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": null,
-   "preis": "bluray-disc.de - »Dutton Ranch - Staffel 1« Gewinnspiel Die erste Staffel »Dutton Ranch« gibt es jetzt auch auf Blu-ray! Passend zur Vorstellung läuft ein kostenloses Gewinnspiel bei bluray-disc.de , bei dem ein 3 Blu-ra",
-   "hinweis": null,
-   "gefunden": "2026-12-08",
-   "aktualisiert": "2026-12-10"
-  },
-  {
-   "id": "55plus-magazin-ringana-gewinnspiel-55plus-magaz",
-   "titel": "55PLUS-magazin - RINGANA Gewinnspiel",
-   "veranstalter": "55plus-magazin.net",
-   "url": "https://www.55plus-magazin.net/php/gewinnspiel_1x_ringana_bright_eyes_x_mas_set,13525,25858.html",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-10",
-   "kategorie": "Sonstiges",
-   "land": "DE",
-   "ch": "unklar",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": true,
-   "kosten": false,
-   "wert": 60,
-   "preis": "55PLUS-magazin - RINGANA Gewinnspiel Bei diesem kostenlosen Gewinnspiel vom 55PLUS-magazin kann man gerade ein RINGANA bright eyes x-mas set im Wert von etwa 60 Euro gewinnen. Zur Teilnahme am Gewinnspiel bitte das Gewin",
-   "hinweis": null,
-   "gefunden": "2026-12-08",
-   "aktualisiert": "2026-12-10"
-  },
-  {
-   "id": "familie-de-asterix-und-das-konigreich-nubien-gewinnspiel",
-   "titel": "Familie.de - »Asterix und das Königreich Nubien« Gewinnspiel",
-   "veranstalter": "familie.de",
-   "url": "https://www.familie.de/familienleben/asterix-ist-zurueck-und-eines-dieser-seltenen-fansets-koennte-bald-euch-gehoeren--01M8V3JMRYV5Z5ES91ZFFEF2GQ",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-10",
-   "kategorie": "Baby & Kinder",
-   "land": "nur DE",
-   "ch": "nein",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": null,
-   "preis": "Familie.de - »Asterix und das Königreich Nubien« Gewinnspiel Zum aktuellen Kinofilm »Asterix und das Königreich Nubien« läuft dieses kostenlose Gewinnspiel von Familie.de . Verlost werden dabei 3 Fansets zum Film »Asteri",
-   "hinweis": null,
-   "gefunden": "2026-12-08",
-   "aktualisiert": "2026-12-10"
-  },
-  {
-   "id": "nutella-deutschland-instagram-gewinnspiel",
-   "titel": "nutella Deutschland - Instagram Gewinnspiel",
-   "veranstalter": "instagram.com",
-   "url": "https://www.instagram.com/p/DgpDpmJj3K7/",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-10",
-   "kategorie": "Sonstiges",
-   "land": "nur DE",
-   "ch": "nein",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": null,
-   "preis": "nutella Deutschland - Instagram Gewinnspiel Auf der Instagram-Seite von nutella Deutschland läuft aktuell ein kostenloses Gewinnspiel! Dabei werden gerade 150 nutella xmas Pullis und 20 nutella xmas Taschen verlost. Zur ",
-   "hinweis": null,
-   "gefunden": "2026-12-08",
-   "aktualisiert": "2026-12-10"
-  },
-  {
-   "id": "mdr-sputnik-verlost-konzerttickets-fur-oswald",
-   "titel": "MDR SPUTNIK verlost Konzerttickets für Oswald",
-   "veranstalter": "mdr.de",
-   "url": "https://www.mdr.de/sputnik/events/sputnikkonzerte/konzert-support-ria,exklusives-konzert-oswald-100.html",
-   "detail": "https://www.12gewinn.de/gewinnspiel/70869-mdr-sputnik-verlost-konzerttickets-fur-oswald",
-   "via": null,
-   "quelle": "12gewinn.de",
-   "frist": "2026-12-10",
-   "kategorie": "Erlebnis",
-   "land": "DACH",
-   "ch": "ok",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": 6630,
-   "preis": "85x 2 Plätze auf der Gästeliste für das SPUTNIK Konzert mit Oswald im MDR-Funkhaus Halle mit… – Veranstalter: MDR – bis 10.12.2026. MDR SPUTNIK verlost Konzerttickets für Oswald | 12Gewinn Direkt zum Inhalt Menü ☰ Neue G",
-   "hinweis": null,
-   "gefunden": "2026-12-09",
-   "aktualisiert": "2026-12-09"
-  },
-  {
-   "id": "only-e-de-sherlock-holmes-folge-75-der-fall-oscar-brodski-gewinnspiel",
-   "titel": "ONLY-E.DE - »Sherlock Holmes - Folge 75: Der Fall Oscar Brodski« Gewinnspiel",
-   "veranstalter": "only-entertainment.de",
-   "url": "https://www.only-entertainment.de/gewinnspiel/titania-medien-sherlock-holmes-folge-75.html",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-10",
-   "kategorie": "Sonstiges",
-   "land": "nur DE",
-   "ch": "nein",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": null,
-   "preis": "ONLY-E.DE - »Sherlock Holmes - Folge 75: Der Fall Oscar Brodski« Gewinnspiel Bei ONLY-E.DE läuft passend zur Vorstellung der neuen Hörspiel-CD »Sherlock Holmes - Folge 75: Der Fall Oscar Brodski« ein kostenloses Gewinnsp",
-   "hinweis": null,
-   "gefunden": "2026-12-09",
-   "aktualisiert": "2026-12-10"
-  },
-  {
-   "id": "rolling-stone-rolling-stones-gewinnspiel",
-   "titel": "ROLLING STONE - Rolling Stones Gewinnspiel",
-   "veranstalter": "rollingstone.de",
-   "url": "https://www.rollingstone.de/rolling-stones-foreign-tongues-loose-lips-gewinnspiel-3220769/",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-10",
-   "kategorie": "Sonstiges",
-   "land": "DE",
-   "ch": "unklar",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": null,
-   "preis": "ROLLING STONE - Rolling Stones Gewinnspiel Passend zur Veröffentlichung der Deluxe-Edition des Albums \"Foreign Tongues, Loose Lips\" der Rolling Stones läuft bei ROLLING STONE ein kostenloses Gewinnspiel, bei dem 2 Vinyl ",
-   "hinweis": null,
-   "gefunden": "2026-12-09",
-   "aktualisiert": "2026-12-10"
-  },
-  {
-   "id": "wasgau-app-gewinnspiel-10-50-einkaufsgutscheine-gewinnen",
-   "titel": "WASGAU App-Gewinnspiel: 10 × 50 € Einkaufsgutscheine gewinnen",
-   "veranstalter": "wasgau.de",
-   "url": "https://www.wasgau.de/app-gewinnspiel-advent/",
-   "detail": "https://www.12gewinn.de/gewinnspiel/71077-wasgau-app-gewinnspiel-10-x-50-einkaufsgutscheine-gewinnen",
-   "via": null,
-   "quelle": "12gewinn.de",
-   "frist": "2026-12-10",
-   "kategorie": "Gutscheine",
-   "land": "nur DE",
-   "ch": "nein",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": true,
-   "kosten": false,
-   "wert": 500,
-   "preis": "10x WASGAU Einkaufsgutschein über 50 € für einen Frischemarkt – Veranstalter: WASGAU – bis 10.12.2026. WASGAU App-Gewinnspiel: 10 × 50 € Einkaufsgutscheine | 12Gewinn Direkt zum Inhalt Menü ☰ Neue Gewinnspiele TOP-Gewinn",
-   "hinweis": null,
-   "gefunden": "2026-12-10",
-   "aktualisiert": "2026-12-10"
-  },
-  {
-   "id": "gewinnspiel-bei-schnappen-at-2-freikarten-fur-ein-wienerlied-konzert",
-   "titel": "Gewinnspiel bei SCHNAPPEN.AT: 2 Freikarten für ein Wienerlied-Konzert",
-   "veranstalter": "schnappen.at",
-   "url": "https://schnappen.at/oesterreich/index.php/gewinnspiel/1918-wienerlied",
-   "detail": "https://www.12gewinn.de/gewinnspiel/71095-gewinnspiel-bei-schnappen-at-2-freikarten-fur-ein-wienerlied-konzert",
-   "via": null,
-   "quelle": "12gewinn.de",
-   "frist": "2026-12-10",
-   "kategorie": "Erlebnis",
-   "land": "DE",
-   "ch": "unklar",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": 40,
-   "preis": "1x 1 x 2 Freikarten für das Konzert \"Wienerlied – Der musikalische Adventkalender\" am 20.12.2026 im… – Veranstalter: SCHNAPPEN.AT – bis 10.12.2026. Gewinnspiel bei SCHNAPPEN.AT: 2 Freikarten für ein… | 12Gewinn Direkt zu",
-   "hinweis": null,
-   "gefunden": "2026-12-10",
-   "aktualisiert": "2026-12-10"
-  },
   {
    "id": "blick-oh-la-la-2-neue-tests-neues-chaos-gewinnspiel",
    "titel": "BLICK - »Oh La La 2 - Neue Tests, Neues Chaos« Gewinnspiel",
@@ -2635,7 +2126,7 @@
    "preis": "La Sportiva Daunenjacke gewinnen Ein idealer Wettbewerb zur aktuellen Wetterlage in den Alpen. Bergzeit verlost aktuell 2 x eine La Sportiva Lumina 200 Daunenjacke im Wert von rund CHF 500.-. Viel Glück. ✓ Zum gratis Wet",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "4p-ein-bus-voller-leben-gewinnspiel",
@@ -2805,7 +2296,7 @@
    "preis": "COSMOPOLITAN - Tchibo Gewinnspiel Für festliche Stimmung sorgt die neue Kollektion von Tchibo! Anlässlich der Vorstellung bei COSMOPOLITAN gibt es auch ein kostenloses Gewinnspiel, bei dem ein Tchibo Gutschein im Wert vo",
    "hinweis": null,
    "gefunden": "2026-12-09",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "gofeminin-ein-bus-voller-leben-gewinnspiel",
@@ -2826,7 +2317,7 @@
    "preis": "gofeminin - »Ein Bus voller Leben« Gewinnspiel Passend zum Kinostart des spanischen Dramas »Ein Bus voller Leben« läuft dieses kostenlose Gewinnspiel bei gofeminin . Dabei kann man jetzt einen von 5 Präsentkörben Sommerb",
    "hinweis": null,
    "gefunden": "2026-12-09",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "yara-adventskalender-2026-rapsdunger-paket-im-dritten-advent-gewinnen",
@@ -2891,7 +2382,7 @@
    "preis": "Autozeitung - Tchibo Gewinnspiel Für festliche Stimmung sorgt die neue Kollektion von Tchibo! Anlässlich der Vorstellung bei der Autozeitung gibt es auch ein kostenloses Gewinnspiel, bei dem ein Tchibo Gutschein im Wert ",
    "hinweis": null,
    "gefunden": "2026-12-10",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "schwabischer-verlag-gewinnspiel-europa-park-wochenende-mit-bundesligak",
@@ -2934,7 +2425,7 @@
    "preis": "Astrowoche - Tchibo Gewinnspiel Für festliche Stimmung sorgt die neue Kollektion von Tchibo! Anlässlich der Vorstellung bei Astrowoche gibt es auch ein kostenloses Gewinnspiel, bei dem ein Tchibo Gutschein im Wert von 10",
    "hinweis": null,
    "gefunden": "2026-12-11",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "die-harke-gewinnspiel-land-erleben-kochbuch-sets-gewinnen",
@@ -3021,7 +2512,7 @@
    "preis": "Spielfilm.de - »Deathstalker« Gewinnspiel »Deathstalker« gibt es jetzt auch fürs Heimkino! Bei Spielfilm.de läuft passend dazu ein kostenloses Gewinnspiel, bei dem 2 Blu-rays »Deathstalker« verlost werden. Zur Teilnahme ",
    "hinweis": null,
    "gefunden": "2026-12-13",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "swiss-cycling-bmc-bike",
@@ -3084,7 +2575,7 @@
    "preis": "Kenwood kMix Küchenmaschine gewinnen Diese Küchenmaschine wartet auf dich! Kenwood verlost im Moment die kMix Küchenmaschine Swiss Edition wahlweise in Sleek Black oder Bold Red im Wert von rund CHF 300.-. Viel Glück. ✓ ",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "radio-primavera-weihnachtsbaum-gewinnspiel-mit-gutscheinen",
@@ -3127,7 +2618,7 @@
    "preis": "mucke und mehr - »Toy Story 5« Gewinnspiel Das Pixar-Animations-Abenteuer »Toy Story 5« gibt es jetzt auch fürs Heimkino! Passend dazu gibt es bei mucke und mehr ein kostenloses Gewinnspiel, bei dem 2 DVDs »Toy Story 5« ",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "falstaff-instagram-gewinnspiel",
@@ -3298,7 +2789,7 @@
    "preis": "Event-Magazin - »One Night Only« Gewinnspiel Passend zum Blu-ray-Release von »One Night Only« läuft beim Event-Magazin ein kostenloses Gewinnspiel, bei dem jetzt 3 Blu-rays »One Night Only« verlost werden. Zur Teilnahme ",
    "hinweis": null,
    "gefunden": "2026-12-10",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "nippon-tackle-weihnachtsverlosung-angelruten-set-und-14-weitere-preise",
@@ -3341,7 +2832,7 @@
    "preis": "Gala.de - LeGer by Lena Gercke Gewinnspiel Zur Vorstellung des Rosé-Prosecco von Doppio Passo und LeGer by Lena Gercke läuft ein kostenloses Gewinnspiel auf Gala.de . Dabei haben Sie die Chance, eine von 3 Flaschen des l",
    "hinweis": null,
    "gefunden": "2026-12-11",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "stradivarius-verlost-eine-reise-nach-new-york-fur-zwei-personen",
@@ -3384,7 +2875,7 @@
    "preis": "mucke und mehr - »Match« Gewinnspiel Anlässlich des Heimkinostarts des Horrorfilm »Match« läuft bei mucke und mehr ein kostenloses Gewinnspiel, bei dem eine DVD und eine Blu-ray »Match« verlost werden. Bitte füllen Sie d",
    "hinweis": null,
    "gefunden": "2026-12-12",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "mucke-und-mehr-sharp-corner-todliche-obsession-gewinnspiel",
@@ -3405,7 +2896,7 @@
    "preis": "mucke und mehr - »Sharp Corner - Tödliche Obsession« Gewinnspiel Den Psychothriller-Drama-Mix »Sharp Corner - Tödliche Obsession« gibt es jetzt auch fürs Heimkino! Passend dazu gibt es bei mucke und mehr ein kostenloses ",
    "hinweis": null,
    "gefunden": "2026-12-12",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "brigitte-leger-by-lena-gercke-gewinnspiel",
@@ -3426,14 +2917,13 @@
    "preis": "BRIGITTE - LeGer by Lena Gercke Gewinnspiel Bei BRIGITTE läuft zur Vorstellung des limitierten Rosé-Prosecco von Doppio Passo und LeGer by Lena Gercke ein kostenloses Gewinnspiel, bei dem 3 Flaschen des Rosé-Prosecco ver",
    "hinweis": null,
    "gefunden": "2026-12-13",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "daddyhero-de-der-kater-mit-hut-gewinnspiel",
    "titel": "DADDYHERO.de - »Der Kater mit Hut« Gewinnspiel",
    "veranstalter": "daddyhero.de",
    "url": "https://www.daddyhero.de/der-kater-mit-hut-gewinnspiel/",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-15",
@@ -3448,7 +2938,7 @@
    "preis": "DADDYHERO.de - »Der Kater mit Hut« Gewinnspiel Seit 10. Dezembr 2026 läuft »Der Kater mit Hut« im Kino! Bei DADDYHERO.d e gibt es passend dazu ein kostenloses Gewinnspiel, bei dem ein Fanpaket zum Film »Der Kater mit Hut",
    "hinweis": null,
    "gefunden": "2026-12-13",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "ndr-1-niedersachsen-verlost-tickets-fur-feuerwerk-der-turnkunst",
@@ -3495,6 +2985,28 @@
    "aktualisiert": "2026-12-13"
   },
   {
+   "id": "national-geographic-stonehenge-uralte-geheimnisse-neue-entdeckungen-ge",
+   "titel": "NATIONAL GEOGRAPHIC - »Stonehenge: Uralte Geheimnisse, neue Entdeckungen« Gewinnspiel",
+   "veranstalter": "nationalgeographic.de",
+   "url": "https://nationalgeographic.de/geschichte-und-kultur/2026/12/wie-stonehenge-erbaut-wurde-eine-scrollstory-mit-gewinnspiel/",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2026-12-15",
+   "kategorie": "Erlebnis",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "NATIONAL GEOGRAPHIC - »Stonehenge: Uralte Geheimnisse, neue Entdeckungen« Gewinnspiel Passend zur Ausstellung »Stonehenge: Uralte Geheimnisse, neue Entdeckungen« in der Archäologischen Staatssammlung München werden bei N",
+   "hinweis": null,
+   "gefunden": "2026-12-14",
+   "aktualisiert": "2026-12-14"
+  },
+  {
    "id": "wellness-raclette",
    "titel": "Wellness + Raclette",
    "veranstalter": "coop-pronto.ch",
@@ -3514,7 +3026,7 @@
    "preis": "Wellness + Raclette gewinnen Bei der aktuellen Verlosung von Coop Pronto hast du die Chance, 5 x einen Gutschein für eine Wellnessübernachtung mit Raclette im Wert von jeweils CHF 390.- zu gewinnen. ✓ Zum gratis Wettbewe",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "geniesserinnen-de-onkel-warfsmann-und-das-meer-gewinnspiel",
@@ -3556,7 +3068,7 @@
    "preis": "Cityguide Rhein-Neckar - Peter and the Test Tube Babies Gewinnspiel Wer Peter and the Test Tube Babies am 23. Dezember 2026 live in Frankfurt am Main erleben möchte, sollte einen Blick auf dieses kostenlose Gewinnspiel b",
    "hinweis": null,
    "gefunden": "2026-12-10",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "wochenblatt-gewinnspiel-gluhwein-pakete-und-tickets-beim-weihnachtsmar",
@@ -3621,7 +3133,7 @@
    "preis": "Appel Feinkost - Instagram Gewinnspiel Passend zur Weihnachtszeit läuft bei Appel Feinkost ein Gewinnspiel auf Instagram, bei dem ein Philips Raclette-Grill inklusive der 5 neu gestalteten Appel Heringsfilets-Dosen verlo",
    "hinweis": null,
    "gefunden": "2026-12-11",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "studierendenwerk-giessen-verlost-kinotickets-fur-dune-part-three",
@@ -3815,7 +3327,7 @@
    "preis": null,
    "hinweis": null,
    "gefunden": "2026-12-05",
-   "aktualisiert": "2026-12-13",
+   "aktualisiert": "2026-12-14",
    "detail": "https://www.alle-schweizer-wettbewerbe.ch/gewinne-rindsfilet-wellington/"
   },
   {
@@ -3860,7 +3372,7 @@
    "preis": "5x 2 Kinotickets für den Film „Nur geträumt\" (Paket für zwei Personen) mit geschätztem Wert von… – Veranstalter: Petra – bis 17.12.2026. Petra verlost Kinogutscheine für „Nur geträumt\" und JEAN… | 12Gewinn Direkt zum Inh",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-06"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "schrot-korn-tollwood-festival-gewinnspiel",
@@ -3902,7 +3414,7 @@
    "preis": "9monate.de - »The Miracle Club« Gewinnspiel Zum Kinostart der Komödie »The Miracle Club« läuft gerade dieses kostenlose Gewinnspiel bei 9monate.de . Dabei werden 10x 2 Kinotickets für »The Miracle Club« verlost. Nachdem ",
    "hinweis": null,
    "gefunden": "2026-12-09",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "freie-presse-verlost-funf-minnie-mouse-puppen-von-disney-darlings",
@@ -3945,7 +3457,7 @@
    "preis": "Freie Presse - »Nur Geträumt« Gewinnspiel »Nur Geträumt« startet am 17. Dezember 2026 im Kino! Passend dazu gibt es dieses kostenlose Gewinnspiel bei der Freien Presse , bei dem 2x 2 Kinotickets für »Nur Geträumt« verlos",
    "hinweis": null,
    "gefunden": "2026-12-10",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "geniesserinnen-de-shitfluencer-gewinnspiel",
@@ -3966,7 +3478,7 @@
    "preis": "geniesserinnen.de - »Shitfluencer« Gewinnspiel Passend zur Vorstellung des Buches »Shitfluencer« von Philipp Jessen geht es bei diesem kostenlosen Gewinnspiel bei geniesserinnen.de gerade um ein Buch »Shitfluencer« . Zur",
    "hinweis": null,
    "gefunden": "2026-12-10",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "bild-der-frau-the-miracle-club-gewinnspiel",
@@ -3987,7 +3499,7 @@
    "preis": "Bild der Frau - »The Miracle Club« Gewinnspiel Zum Kinostart der Komödie »The Miracle Club« läuft gerade dieses kostenlose Gewinnspiel bei Bild der Frau . Dabei werden 10x 2 Kinotickets für »The Miracle Club« verlost. Na",
    "hinweis": null,
    "gefunden": "2026-12-10",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "aorus-gewinnspiel-gaming-pc-mit-oled-monitor",
@@ -4030,7 +3542,7 @@
    "preis": "GWH - Räume zum Leben - Instagram Gewinnspiel Bei GWH - Räume zum Leben läuft aktuell ein kostenloses Gewinnspiel auf Instagram! Dabei wird eine PlayStation 5 verlost. Zur Teilnahme bitte die Anweisungen im Gewinnspielpo",
    "hinweis": null,
    "gefunden": "2026-12-10",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "ferrero-gewinnspiel-home24-gutscheine-und-pralinen-gewinnen",
@@ -4074,7 +3586,7 @@
    "preis": "futurezone - »The Miracle Club« Gewinnspiel Zum Kinostart der Komödie »The Miracle Club« läuft gerade dieses kostenlose Gewinnspiel bei futurezone . Dabei werden 10x 2 Kinotickets für »The Miracle Club« verlost. Nachdem ",
    "hinweis": null,
    "gefunden": "2026-12-11",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "gluckstaler-weihnachtsgewinnspiel-der-delbrucker-marketinggemeinschaft",
@@ -4161,7 +3673,7 @@
    "preis": "BLICK - »Nur Geträumt« Gewinnspiel Zum Kinostart von »Nur Geträumt« geht es bei diesem kostenlosen Gewinnspiel beim sächsischen Anzeigenblatt BLICK gerade um 2x 2 Kinotickets für »Nur Geträumt« . Nachdem Sie das Aufdecks",
    "hinweis": null,
    "gefunden": "2026-12-12",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "geniesserinnen-de-satisfyer-pro-2-gen-4-gewinnspiel",
@@ -4182,7 +3694,7 @@
    "preis": "geniesserinnen.de - Satisfyer Pro 2 Gen 4 Gewinnspiel Um den Satisfyer Pro 2 Gen 4 dreht sich dieses kostenlose Gewinnspiel bei geniesserinnen.de , bei dem jetzt 2 Satisfyer Pro 2 Gen 4 verlost werden. Zur Teilnahme genü",
    "hinweis": null,
    "gefunden": "2026-12-12",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "seatree-abenteuerpark-verlost-freikarten-fur-den-kletterpark",
@@ -4225,7 +3737,7 @@
    "preis": "HAMBURG MAGAZIN - »Papayas große Reise« Gewinnspiel Passend zum Kinostart von »Papayas große Reise« am 3. Dezember 2026 läuft dieses kostenlose Gewinnspiel beim HAMBURG MAGAZIN , bei dem 2 Stoff-Sets verlost werden. Die ",
    "hinweis": null,
    "gefunden": "2026-12-12",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "pcmasters-de-gewinnspiel-msi-forge-tastatur-und-maus-gewinnen",
@@ -4270,6 +3782,28 @@
    "hinweis": null,
    "gefunden": "2026-12-13",
    "aktualisiert": "2026-12-13"
+  },
+  {
+   "id": "klack-the-miracle-club-gewinnspiel",
+   "titel": "KLACK - »The Miracle Club« Gewinnspiel",
+   "veranstalter": "funke.fun",
+   "url": "https://www.funke.fun/gewinnspiele/klack/detail-16",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2026-12-17",
+   "kategorie": "Sonstiges",
+   "land": "nur DE",
+   "ch": "nein",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "KLACK - »The Miracle Club« Gewinnspiel Zum Kinostart der Komödie »The Miracle Club« läuft gerade dieses kostenlose Gewinnspiel bei KLACK . Dabei werden 10x 2 Kinotickets für »The Miracle Club« verlost. Nachdem Sie das Dr",
+   "hinweis": null,
+   "gefunden": "2026-12-14",
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "adventskalender-santis",
@@ -4465,7 +3999,7 @@
    "preis": "BörgerMotorgeräte GmbH - Instagram Gewinnspiel Dieses kostenlose Gewinnspiel der BörgerMotorgeräte GmbH läuft auf Instagram! Wer dabei die Anweisungen im Gewinnspiel-Posting befolgt, kann eine STIHL Motorsäge MS 271 im W",
    "hinweis": null,
    "gefunden": "2026-12-13",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "arte-verlost-tickets-fur-die-ausstellung-the-body-within-abstraction",
@@ -4554,6 +4088,28 @@
    "hinweis": null,
    "gefunden": "2026-12-13",
    "aktualisiert": "2026-12-13"
+  },
+  {
+   "id": "rcrmagazin-oh-la-la-2-neue-tests-neues-chaos-gewinnspiel",
+   "titel": "RCRmagazin - »Oh la la 2 - Neue Tests, neues Chaos« Gewinnspiel",
+   "veranstalter": "rcrmagazin.de",
+   "url": "https://www.rcrmagazin.de/2026/12/02/oh-la-la-doppeltes-familienchaos-mit-christian-clavier-dvd-gewinnspiel/",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2026-12-18",
+   "kategorie": "Sonstiges",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "RCRmagazin - »Oh la la 2 - Neue Tests, neues Chaos« Gewinnspiel Zum Heimkinostart von »Oh la la 2 - Neue Tests, neues Chaos« läuft beim RCRmagazin ein kostenloses Gewinnspiel, bei dem 3 DVD-Pakete mit beiden »Oh la la«-F",
+   "hinweis": null,
+   "gefunden": "2026-12-14",
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "sudkurier-weihnachtsgewinnspiel-seat-ibiza-gewinnen",
@@ -4682,7 +4238,7 @@
    "preis": "Adventskalender: SayFlowers Jeden Advent werden Blumengeschenke im Wert von mindestens CHF 85.- beim SayFlowers Adventskalender 2026 verlost. Nimm jetzt gratis teil und gewinne ein schönes Geschenk. Zum wöchentlichen Adv",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "gewinnspiel-5-reisegutscheine-a-500-euro-bei-f-a-z-selection",
@@ -4726,7 +4282,7 @@
    "preis": "Adventskalender: GRILL&CHILL Versuche jede Woche dein Glück und gewinne winterliche Grill-Preise beim GRILL&CHILL Adventskalender 2026. Zur wöchentlichen Adventsverlosung Teilnahmeschluss: 20.12.2026 adventskalender wett",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "adventskalender-media-markt",
@@ -4748,7 +4304,7 @@
    "preis": "Adventskalender: Media Markt Jedes Adventswochenende gibt es 1'000 Punkte zu gewinnen, indem du das Advents-Puzzle in der myMediaMarkt App löst. Tipp: Die Teilnahme ist jeweils am Samstag und Sonntag möglich. Jetzt teiln",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "calida-gutscheine",
@@ -4792,7 +4348,7 @@
    "preis": "Vögele Reisen Adventskalender Vögele Reisen hat in diesem Jahr einen wöchentlichen Adventskalender. Gewinnen kannst du jede Woche einen Reisegutschein von Vögele Reisen und die Teilnehme ist jeweils bis zum Sonntagabend ",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "3x-einen-200-euro-wunschgutschein-gewinnen",
@@ -5229,7 +4785,7 @@
    "preis": "Cityguide Rhein-Neckar - Corrupted Blood Records Winter Tour Gewinnspiel Zur Corrupted Blood Records Winter Tour am 27.12.2026 in Frankfurt am Main kann man beim Cityguide Rhein-Neckar an einem kostenlosen Gewinnspiel te",
    "hinweis": null,
    "gefunden": "2026-12-10",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "event-magazin-men-s-health-functional-gymnastics-fur-fortgeschrittene-",
@@ -5250,7 +4806,7 @@
    "preis": "Event-Magazin - »MEN´S HEALTH Functional Gymnastics für Fortgeschrittene« Gewinnspiel Passend zur Vorstellung des Buches »MEN´S HEALTH Functional Gymnastics für Fortgeschrittene« läuft beim Event-Magazin ein kostenloses ",
    "hinweis": null,
    "gefunden": "2026-12-10",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "event-magazin-sherlock-holmes-folge-75-gewinnspiel",
@@ -5271,7 +4827,7 @@
    "preis": "Event-Magazin - »Sherlock Holmes Folge 75« Gewinnspiel Der Hörspielrelease von »Sherlock Holmes Folge 75« bietet Anlass für dieses kostenlose Gewinnspiel beim Event-Magazin , bei dem man mit etwas Glück eine von 3 Hörspi",
    "hinweis": null,
    "gefunden": "2026-12-10",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "adventskalender-von-bauernmarkt-lindchen-weihnachtsbaum-genusskorb-gut",
@@ -5358,7 +4914,7 @@
    "preis": "Cityguide Rhein-Neckar - Rodgau Monotones Gewinnspiel Zum Konzert der Rodgau Monotones am 26.12.2026 in Frankfurt am Main kann man beim Cityguide Rhein-Neckar an einem kostenlosen Gewinnspiel teilnehmen. Verlost werden d",
    "hinweis": null,
    "gefunden": "2026-12-10",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "cityguide-rhein-neckar-the-doors-tribute-band-gewinnspiel",
@@ -5379,7 +4935,7 @@
    "preis": "Cityguide Rhein-Neckar - The Doors Tribute Band Gewinnspiel Wer die The Doors Tribute Band am 28. Dezember 2026 live in Frankfurt am Main erleben möchte, sollte einen Blick auf dieses kostenlose Gewinnspiel beim Cityguid",
    "hinweis": null,
    "gefunden": "2026-12-10",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "almdudler-10k-gewinnspiel-10-000-euro-mit-losungswort-gewinnen",
@@ -5444,7 +5000,7 @@
    "preis": "gesund leben Apotheken - GEHWOL Gewinnspiel Die Vorstellung der GEHWOL Fußpflegeprodukte bietet Anlass für dieses kostenlose Gewinnspiel bei den gesund leben Apotheken . Verlost werden dabei 20 GEHWOL Produktpakete inklu",
    "hinweis": null,
    "gefunden": "2026-12-11",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "muller-x-mas-essentials-gewinnspiel",
@@ -5465,7 +5021,7 @@
    "preis": "MÜLLER - X-mas Essentials Gewinnspiel Passend zum bevorstehenden Weihnachtsfest geht es bei diesem kostenlosen Gewinnspiel vom Drogeriefilialisten MÜLLER gerade um 10 X-mas Essentials Pakete . Bitte füllen Sie dazu das G",
    "hinweis": null,
    "gefunden": "2026-12-11",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "e-breuninger-gewinnspiel-geschenkkarte-uber-250-euro-mit-dr-emi-skin-p",
@@ -5530,7 +5086,7 @@
    "preis": "Event-Magazin - Xucker Gewinnspiel Zusammen mit Xucker geht es bei diesem kostenlosen Gewinnspiel beim Event-Magazin jetzt um 3 Xucker Feine Schokopralinen . Zur Teilnahme genügt eine E-Mail mit Ihrer Adresse und dem ric",
    "hinweis": null,
    "gefunden": "2026-12-12",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "event-magazin-die-krone-des-ewigen-winters-gewinnspiel",
@@ -5551,7 +5107,7 @@
    "preis": "Event-Magazin - »Die Krone des ewigen Winters« Gewinnspiel Um das Buch »Die Krone des ewigen Winters« von Niilo Sevänen dreht sich dieses kostenlose Gewinnspiel beim Event-Magazin . Dabei werden 3 Bücher »Die Krone des e",
    "hinweis": null,
    "gefunden": "2026-12-12",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "freie-presse-wasteman-gewinnspiel",
@@ -5572,7 +5128,7 @@
    "preis": "Freie Presse - »Wasteman« Gewinnspiel »Wasteman« gibt es jetzt auch fürs Heimkino! Passend dazu gibt es dieses kostenlose Gewinnspiel bei der Freien Presse , bei dem eine DVD und eine Blu-ray »Wasteman« verlost werden. B",
    "hinweis": null,
    "gefunden": "2026-12-12",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "rewe-verlost-6-000-produkttests-der-ja-donauwelle",
@@ -5595,6 +5151,28 @@
    "hinweis": null,
    "gefunden": "2026-12-13",
    "aktualisiert": "2026-12-13"
+  },
+  {
+   "id": "edeka-birne-rouge-gewinnspiel",
+   "titel": "EDEKA - Birne Rouge Gewinnspiel",
+   "veranstalter": "edeka.de",
+   "url": "https://www.edeka.de/gewinnspiele/birne-rouge/",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2026-12-20",
+   "kategorie": "Reisen",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "EDEKA - Birne Rouge Gewinnspiel Beim Birne Rouge Gewinnspiel bei EDEKA wird aktuell ein Wellness-Aufenthalt am Bodensee für 2 Personen inklusive zwei Übernachtungen verlost. Zur Teilnahme bitte die Preisfrage beantworten",
+   "hinweis": null,
+   "gefunden": "2026-12-14",
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "worldtempus-christmas-giveaway-2026",
@@ -5744,7 +5322,7 @@
    "preis": "MORITZ - SchwabenNacht Gewinnspiel Zur SchwabenNacht am 8. Januar 2027 im Bürgerhaus Backnang läuft beim Stadtmagazin MORITZ gerade ein kostenloses Gewinnspiel, bei dem 5x 2 Tickets für die SchwabenNacht verlost werden. ",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-09"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "verlosung-thuncity-gutscheine",
@@ -5872,7 +5450,7 @@
    "preis": "braut.de - Tchibo Gewinnspiel Zusammen mit Tchibo läuft dieses kostenlose Gewinnspiel von braut.de . Passend zur Vorstellung der Rarität des Jahres geht es dabei um ein Tchibo Kaffeegenuss-Set , bestehend aus der Rarität",
    "hinweis": null,
    "gefunden": "2026-12-09",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "blick-gewinnspiel-paw-patrol-spiel-fur-nintendo-switch-und-blu-rays-ge",
@@ -6258,7 +5836,7 @@
    "preis": "Täglich Mode/Beauty",
    "hinweis": null,
    "gefunden": "2026-12-05",
-   "aktualisiert": "2026-12-13",
+   "aktualisiert": "2026-12-14",
    "detail": "https://www.alle-schweizer-wettbewerbe.ch/annabelle-adventskalender/"
   },
   {
@@ -6279,7 +5857,7 @@
    "preis": null,
    "hinweis": "Wöchentlich neu; Bedingungen schliessen automatische Teilnahmen aus – selbst absenden",
    "gefunden": "2026-12-05",
-   "aktualisiert": "2026-12-13",
+   "aktualisiert": "2026-12-14",
    "detail": "https://alle-wettbewerbe.ch/adventskalender-beldona/"
   },
   {
@@ -6601,7 +6179,7 @@
    "preis": null,
    "hinweis": null,
    "gefunden": "2026-12-05",
-   "aktualisiert": "2026-12-13",
+   "aktualisiert": "2026-12-14",
    "detail": "https://alle-wettbewerbe.ch/adventskalender-engadin/"
   },
   {
@@ -6803,7 +6381,7 @@
    "preis": null,
    "hinweis": null,
    "gefunden": "2026-12-05",
-   "aktualisiert": "2026-12-13",
+   "aktualisiert": "2026-12-14",
    "detail": "https://www.alle-schweizer-wettbewerbe.ch/seedi-adventskalender/"
   },
   {
@@ -7075,7 +6653,7 @@
    "preis": "Adventskalender: Excellence Hinter den 24 Türchen des Excellence Adventskalenders verbergen sich wechselnde Angebote und Tagespreise wie Reisegutscheine, Gourmet-Pakete oder Flussreisen. Zusätzlich sind alle Teilnehmende",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "sz-adventskalender-2026-der-sachsischen-zeitung-mit-taglichen-gewinnch",
@@ -7119,7 +6697,7 @@
    "preis": "Adventskalender: Lehner Versand Ein bunter Mix aus Verlosungen und Aktionen erwartet dich vom 1. bis zum 24. Dezember im Lehner Versand Adventskalender . Zum Adventskalender Teilnahmeschluss: 24.12.2026 adventskalender w",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "newhome-adventskalender",
@@ -7141,7 +6719,7 @@
    "preis": "newhome Adventskalender Dieses Jahr hat newhome wieder einen digitalen Adventskalender Wettbewerb mit 24 Türli. Gewinne den jeweiligen Tagespreis oder ergattere dir mit etwas Glück den Hauptgewinn, ein iPhone 18 Pro von ",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "aja-adventskalender-2026-turchen-offnen-und-taglich-gewinnen",
@@ -7207,7 +6785,7 @@
    "preis": "Adventskalender: CHRIST Auch dieses Jahr erwarten dich beim CHRIST Uhren & Schmuck Adventskalender attraktiven Gewinne. Ab dem 1. Dezember 2026 öffnet sich jeden Tag ein neues Türchen mit der Chance auf tolle Preise. Zum",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "ravensburger-adventskalender-2026",
@@ -7294,7 +6872,7 @@
    "preis": "St.Galler Kantonalbank Adventskalender Auch der Adventskalender der St.Galler Kantonalbank ist dieses Jahr wieder prall gefüllt mit tollen Preisen . Öffne täglich ein Türchen und gewinne mit ein wenig Glück einen davon. ",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "cityguide-rhein-neckar-queenz-of-piano-gewinnspiel",
@@ -7359,7 +6937,7 @@
    "preis": "Adventskalender: BLS Beim digitalen BLS-Adventskalender öffnet sich vom 1. bis 24. Dezember täglich ein neues Türchen mit Gewinnchancen rund um Mobilität und regionale Ausflüge. Zu gewinnen gibt es unter anderem Wellness",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "adventskalender-vinum",
@@ -7425,7 +7003,7 @@
    "preis": "Adventskalender: Bergzeit Beim Online-Adventskalender von Bergzeit wartet vom 1. bis 24. Dezember täglich ein neues Türchen voller Outdoor-Überraschungen auf Bergsport-Fans. Gewinne hochwertige Outdoor-Ausrüstung für dei",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "christian-uhren-schmuck-adventskalender",
@@ -7447,7 +7025,7 @@
    "preis": "Christian Uhren Schmuck Adventskalender Beim digitalen Online Adventskalender von CHRISTIAN Uhren Schmuck verbirgt sich hinter jedem der 24 Türchen eine Uhr oder ein Schmuckstück im Gesamtwert von CHF 30'000.-. Tipp: Mel",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "adventskalender-graubunden",
@@ -7469,7 +7047,7 @@
    "preis": "Adventskalender: Graubünden Lust, ein Erlebnis im Kanton Graubünden zu gewinnen? Dann öffne im Dezember wieder täglich ein Türchen vom Graubünden Adventskalender . Zum Adventskalender Teilnahmeschluss: 24.12.2026 advents",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "adventskalender-erwin-muller",
@@ -7491,7 +7069,7 @@
    "preis": "Adventskalender: Erwin Müller Sporadisch gibt es beim Erwin Müller Adventskalender auch im Dezember 2026 wieder Einkaufsgutscheine und schöne Dinge für dein Zuhause zu gewinnen. Ob wohl heute ein Gewinn auf dich wartet? ",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "adventskalender-tchibo",
@@ -7513,7 +7091,7 @@
    "preis": "Adventskalender: Tchibo Viel mehr als nur Kaffee: Im Tchibo Online Adventskalender findest du Angebote und sporadisch auch tolle Gewinne. Zum Adventskalender Teilnahmeschluss: 24.12.2026 adventskalender wettbewerbe haush",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "the-chic-advocate-adventskalender",
@@ -7579,7 +7157,7 @@
    "preis": "Adventskalender: falstaff Öffne jeden Tag ein Türchen beim falstaff Adventskalender 2026 und lass‘ dich von den grosszügigen Gewinnen verzaubern. Tipp: Du kannst verpasste Türchen 7 Tage lang nachholen, sie bleiben länge",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "lux-revue-adventskalender",
@@ -7645,7 +7223,7 @@
    "preis": "Adventskalender: Coop Pronto Im Coop Pronto Weihnachtszauber erwarten dich 24 Tage voller Überraschungen! Gewinne ein iPhone 18 Pro, eine Sony PlayStation 5 Pro 2000 GB, eine DJI Mini 5 Pro Fly More Combo, einen Dyson Mu",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "bwegt-adventskalender-taglich-gewinnchance-auf-tickets-und-gutscheine",
@@ -7711,7 +7289,7 @@
    "preis": "PC Tipp Adventskalender Auch in diesem Jahr gibt es bei PC Tipp wieder einen Adventskalender. Während 24 Tagen hast du die Chance, einen von vielen tollen Preisen zum Thema Elektronik und Computer zu gewinnen. Am 1. Deze",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "appenzeller-adventskalender",
@@ -7733,7 +7311,7 @@
    "preis": "Appenzeller Adventskalender Auch in diesem Jahr hast du beim Online Adventskalender von Appenzeller® Käse die Chance, tolle Preise zu gewinnen . Einfach täglich ein Türli aufmachen und mit etwas Glück einen der vielen at",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "sky-adventskalender",
@@ -7930,7 +7508,7 @@
    "preis": "OBI Adventskalender Beim diesjährigen OBI Adventskalender warten vom 1. bis 24. Dezember 2026 jeden Tag feierliche Gewinne auf dich. Jetzt täglich ein Türchen öffnen und gewinnen. Am 1. Dezember geht's los. ✓ Zum Advents",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "toom-adventskalender-2026-gewachshaus-e-bike-und-werkzeuge-gewinnen",
@@ -7974,7 +7552,7 @@
    "preis": "Adventskalender: ITS Coop Travel Bei der ITS Coop Travel Adventsverlosung gibt es diese Woche einen Reisegutschein für deine nächsten Ferien und ein Badeferien-Set zu gewinnen. Jeden Adventssonntag folgt eine weitere Ver",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "mein-schiff-adventskalender-2026-taglich-gewinne-gewinnen",
@@ -8018,7 +7596,7 @@
    "preis": "Adventskalender: Glarnerland Dieser Kalender startet heute: Vom 1. Adventssonntag bis zum 24. Dezember gibt es beim Glarnerland Adventskalender täglich einen attraktiver Preis der lokalen Freizeitanbieter, Gaumenfreudenb",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "brunos-adventskalender",
@@ -8040,7 +7618,7 @@
    "preis": "Brunos Adventskalender Der Brunos Adventskalender ist auch dieses Jahr wieder prall gefüllt. Ab dem 1. Dezember kannst du jeden Tag ein Türchen öffnen und insgesamt 24 attraktive Preise gewinnen . Viel Glück. ✓ Zum Adven",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "ovb-adventskalender-2026-taglich-weihnachtsgeschenke-gewinnen",
@@ -8106,7 +7684,7 @@
    "preis": "Adventskalender: GO-IN Auch dieses Jahr versüsst dir der GO-IN Adventskalender die Weihnachtszeit mit attraktiven Geschenken für Sportbegeisterte. Jeden Tag kannst du Bekleidung und Sportartikel von verschiedensten Sport",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "blick-adventskalender",
@@ -8128,7 +7706,7 @@
    "preis": "Blick Adventskalender Beim Blick Adventskalender kannst du auch dieses Jahr wieder täglich mitmachen und viele tolle Preise gewinnen. Um welche Gewinne es sich in diesem Jahr handelt, erfährst du am jeweiligen Tag, wenn ",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "gutscheinbuch-adventskalender-2026-handtasche-und-mehr-gewinnen",
@@ -8282,7 +7860,7 @@
    "preis": "Adventskalender: Schweizer Wanderwege BREAKING NEWS: Die Verlosungen haben bereits gestartet! 24 Törli reichten dieses Jahr nicht aus – es sind schlicht zu viele Gewinne vorhanden! Klicke dich durch den Schweizer Wanderw",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "i-love-bern-adventskalender",
@@ -8370,7 +7948,7 @@
    "preis": "Adventskalender: Tamina Therme Preise im Gesamtwert von rund CHF 3'000.- warten im Tamina Therme Adventskalender darauf, von dir gewonnen zu werden. Öffne jetzt das heutige Türchen! Zum Adventskalender Teilnahmeschluss: ",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "holidaycheck-adventskalender",
@@ -8392,7 +7970,7 @@
    "preis": "HolidayCheck Adventskalender Jeden Tag die Chance auf eine Traumreise! Da hat selbst unser Weihnachtsmann nicht lange gefackelt und sich vom Nordpol verabschiedet. Begleite ihn jetzt auf seinen Reisen: Öffne täglich ein ",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "rhein-zeitung-adventskalender-vw-id-cross-e-bike-und-kreuzfahrt-gewinn",
@@ -8479,7 +8057,7 @@
    "preis": "Adventskalender: amag Vier Weihnachtsgewinnspiele erwarten dich beim amag Adventskalender 2026 . Spiele täglich mit und gewinne einen der grossartigen Wochenpreise. Zum Adventskalender Teilnahmeschluss: 24.12.2026 advent",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "electrolux-adventskalender",
@@ -8588,7 +8166,7 @@
    "preis": "Adventskalender: Hessnatur Jetzt schon anmelden und keine Gewinnchance verpassen! Der Hessnatur Online-Adventskalender ist im Dezember 2026 mit über 230 Gewinnen im Gesamtwert von mehr als CHF 18'000.- gefüllt. Zum Adven",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "otto-s-adventskalender",
@@ -8610,7 +8188,7 @@
    "preis": "OTTO'S Adventskalender Auch dieses Jahr hast du beim OTTO'S-Adventskalender wieder die Chance, bis Weihnachten täglich ein neues Adventskalendertürchen zu öffnen und Preise im Gesamtwert von CHF 30'000.- zu gewinnen. Ein",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "wintertraume-und-stockli-ski",
@@ -8632,7 +8210,7 @@
    "preis": "Winterträume und Stöckli Ski gewinnen Mach mit beim Weihnachtswettbewerb von Lindt und gewinne 3 x ein Paar Stöckli Ski nach Wahl , inkl. Bindung und Skistöcken, und weitere attraktive Preise wie Lindt Schokolade, ein Ca",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "quickline-adventskalender",
@@ -8654,7 +8232,7 @@
    "preis": "Quickline Adventskalender In diesem Jahr hat der Quickline Adventskalender 24 Türchen mit unglaublichen Preisen. Vom 1. bis 24. Dezember hast du jeden Tag eine neue Gewinnchance , von Technik-Highlights über besondere Er",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "adventskalender-ticketcorner",
@@ -8676,7 +8254,7 @@
    "preis": "Adventskalender: Ticketcorner Was wohl im heutigen Türchen versteckt sein könnte? Im Ticketcorner Adventskalender gibt es bis zum 24. Dezember jeden Tag attraktive Gewinne zu entdecken. Zum Adventskalender Teilnahmeschlu",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "weihnachtswettbewerb-wunscherfullung",
@@ -8720,7 +8298,7 @@
    "preis": "Adventskalender: Thurgau Hinter den täglichen Türchen des Thurgauer Adventskalenders 2026 verbergen sich besondere Erlebnisse – regional, authentisch und mit Herz ausgewählt. Zum Adventskalender Teilnahmeschluss: 24.12.2",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "baselland-tourismus-adventskalender",
@@ -8742,7 +8320,7 @@
    "preis": "Baselland Tourismus Adventskalender Mache mit beim digitalen Adventskalender von Baselland Tourismus und gewinne vom 1. – 24. Dezember 2026 täglich einen tollen Preis. ✓ Zum Adventskalender Teilnahmeschluss ist der 24.12",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "adventskalender-loeb",
@@ -8830,7 +8408,7 @@
    "preis": "Adelboden Lenk & Kandersteg Adventskalender Der Online Adventskalender der Region Adelboden Lenk und Kandersteg öffnet auch in diesem Jahr wieder seine Türchen für dich. Dahinter verbergen sich wundervolle Überraschungen",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "hev-schweiz-adventskalender",
@@ -8852,7 +8430,7 @@
    "preis": "HEV Schweiz Adventskalender Alle Jahre wider heisst es auch beim Hauseigentümerverband Schweiz. Öffne täglich ein neues Türchen beim HEV Schweiz Adventskalender und gewinne einen der insgesamt 24 Preise. Der Kalender sta",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "teufel-adventskalender",
@@ -8918,7 +8496,7 @@
    "preis": "Yamaha Adventskalender Auch im Jahr 2026 ist der digitale Adventskalender von Yamaha wieder prall gefüllt mit attraktiven Preisen. Was es genau zu gewinnen gibt, erfährst du am jeweiligen Tag. Viel Glück. ✓ Zum Adventska",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "vedia-adventskalender",
@@ -8962,7 +8540,7 @@
    "preis": "Zug Tourismus Adventskalender Auch in diesem Jahr ist Zug Tourismus wieder mit einem digitalen Adventskalender dabei. Zu gewinnen gibt es tolle Preise. Was genau, findest du an den entsprechenden Tagen heraus. Am 1. Deze",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "aew-adventskalender",
@@ -8984,7 +8562,7 @@
    "preis": "AEW Adventskalender Im digitalen Adventskalender von AEW wartet jeden Tag ein Gewinn aus dem schönen Kanton Aargau auf dich. Mache täglich mit und wer weiss. Eventuell gewinnst du ja einen der vielen tollen Preise. ✓ Zum",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "interdiscount-adventskalender",
@@ -9050,7 +8628,7 @@
    "preis": "SKV Adventskalender Der Adventskalender vom schweizerischen Kaderverband ist da und mit ihm jede Adventswoche tolle Gewinne . Verlost werden ein Apple iPhone 18 Pro und diverse Gutscheine der Migros, IKEA, Manor, Galaxus",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "games-ch-adventskalender",
@@ -9270,7 +8848,7 @@
    "preis": "graubündenVIVA Adventskalender Auch der Verein graubündenVIVA hat auch dieses Jahr wieder einen tollen Adventskalender Wettbewerb mit 24 Preisen voller Bündner Highlights. Mach täglich mit und finde heraus, was es jeweil",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "alle-schweizer-wettbewerbe-adventskalender",
@@ -9424,7 +9002,7 @@
    "preis": "Wallis Promotion Adventskalender Auch dieses Jahr hast du beim traditionellen Adventskalender von Valais/Wallis Promotion die Chance, während 24 Tagen im Dezember 24 attraktive Preise aus dem Wallis zu gewinnen. Viel Glü",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "adventskalender-twerenbold",
@@ -9446,7 +9024,7 @@
    "preis": "Adventskalender: Twerenbold Was es im Twerenbold Adventskalender 2026 zu gewinnen geben wird, ist noch geheim. Einkaufsgutscheine? Reisegutscheine? Was jedoch klar ist: Es lohnt sich, ab dem 1. Dezember wieder täglich ei",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "tierwelt-adventskalender",
@@ -9600,7 +9178,7 @@
    "preis": "Bernerland Bank Adventskalender Beim diesjährigen Adventskalender Wettbewerb der Bernerland Bank AG werden vom 1. bis 24. Dezember insgesamt 28 Preise mit einem Gesamtwert von mehr als CHF 5'600.- verlost. Am 1. Dezember",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "bellinzona-e-valli-adventskalender",
@@ -9666,7 +9244,7 @@
    "preis": "Liechtenstein Adventskalender Vom 1. bis 24. Dezember kannst du beim digitalen online Adventskalender von Liechtenstein Marketing täglich attraktive Preise und Überraschungen aus dem Fürstentum gewinnen. Pünkltich am 1. ",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "schuler-wein-adventskalender",
@@ -10896,7 +10474,7 @@
    "preis": "COUCH - Aura Gewinnspiel Bei diesem kostenlosen Gewinnspiel vom Magazin COUCH haben Sie gerade die Chance, einen von 2 digitalen Bilderrahmen von Aura zu gewinnen. Bitte loggen Sie sich als registrierter User ein und bea",
    "hinweis": null,
    "gefunden": "2026-12-09",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "genussmaenner-de-indoor-camera-gewinnspiel",
@@ -10917,7 +10495,7 @@
    "preis": "genussmaenner.de - Indoor Camera Gewinnspiel Bei diesem kostenlosen Gewinnspiel von genussmaenner.de können Sie eine Indoor Camera 4K im Wert von etwa 100 Euro gewinnen. Bitte wie gewohnt das Gewinnformular ausfüllen und",
    "hinweis": null,
    "gefunden": "2026-12-09",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "adventskalender-gewinnspiel-der-kreissparkasse-goppingen-warmepumpe-un",
@@ -11071,7 +10649,7 @@
    "preis": "1x 500-Euro-Gutschein von Luxusbetten24, einlösbar auf das gesamte Sortiment – Veranstalter: Schöner Wohnen – bis 24.12.2026. Schöner Wohnen Gewinnspiel: 500-Euro-Gutschein von… | 12Gewinn Direkt zum Inhalt Menü ☰ Neue G",
    "hinweis": null,
    "gefunden": "2026-12-09",
-   "aktualisiert": "2026-12-09"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "lg-adventskalender-2026-gewinnspiel-mit-lg-produkten-und-gutscheinen",
@@ -11598,7 +11176,7 @@
    "preis": "COUCH - tolino vision color Gewinnspiel Bei diesem kostenlosen Gewinnspiel vom Magazin COUCH wird gerade ein eReader \"tolino vision color\" im Wert von etwa 320 Euro verlost. Nachdem Sie sich als registrierter User eingel",
    "hinweis": null,
    "gefunden": "2026-12-10",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "team-deutschland-adventskalender-2026-mit-taglicher-gewinnchance",
@@ -11817,7 +11395,7 @@
    "preis": "COUCH - Luxusbetten24 Gewinnspiel In Kooperation mit Luxusbetten24 läuft ein kostenloses Gewinnspiel beim Magazin COUCH . Verlost wird ein Gutschein von Luxusbetten24 im Wert von 500 Euro . Zur Teilnahme am Gewinnspiel b",
    "hinweis": null,
    "gefunden": "2026-12-11",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "playboy-verlost-10-museumspasse-fur-technik-museen-sinsheim-speyer",
@@ -11839,7 +11417,7 @@
    "preis": "10x 2 Museumspässe der Technik Museen Sinsheim Speyer mit geschätztem Wert von 60,00€. Veranstalter: Playboy, bis 24.12.2026. Playboy verlost 10 Museumspässe für Technik Museen… | 12Gewinn Direkt zum Inhalt Menü ☰ Neue G",
    "hinweis": null,
    "gefunden": "2026-12-11",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "couchstyle-gewinnspiel-fensterroboter-winbot-w2s-pro-omni-von-ecovacs-",
@@ -11947,7 +11525,7 @@
    "preis": "Cityguide Rhein-Neckar - Regina Heiß Gewinnspiel Zur Vorstellung des neuen Albums von Regina Heiß kann man beim Cityguide Rhein-Neckar an einem kostenlosen Gewinnspiel teilnehmen. Verlost werden dabei 2 CDs \"Wonders\" von",
    "hinweis": null,
    "gefunden": "2026-12-12",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "adventskalender-meine-gesundheit",
@@ -11990,7 +11568,7 @@
    "preis": "Cityguide Rhein-Neckar - Wladimir Kaminer Gewinnspiel Zur Show von Wladimir Kaminer am 03.01.2027 in Frankfurt am Main kann man beim Cityguide Rhein-Neckar an einem kostenlosen Gewinnspiel teilnehmen. Verlost werden dabe",
    "hinweis": null,
    "gefunden": "2026-12-12",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "sports-illustrated-deutschland-dfb-fanshop-gewinnspiel",
@@ -12033,7 +11611,7 @@
    "preis": "COUCH - Denon Home 600 Gewinnspiel Zusammen mit Denon geht es bei diesem kostenlosen Gewinnspiel vom Magazin COUCH aktuell um einen Lautsprecher Denon Home 600 im Wert von etwa 699 Euro. Bitte loggen Sie sich als registr",
    "hinweis": null,
    "gefunden": "2026-12-13",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "blick-gewinnspiel-2-dvds-von-das-ende-der-sterne",
@@ -12076,7 +11654,7 @@
    "preis": "SCHÖNER WOHNEN - Schmallenberger Sauerland Gewinnspiel Eine Auszeit verspricht dieses kostenlose Gewinnspiel bei SCHÖNER WOHNEN , bei dem ein Reisegutschein für einen Aufenthalt im Schmallenberger Sauerland im Wert von 5",
    "hinweis": null,
    "gefunden": "2026-12-13",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "merian-podcast-hamburg-wochenende",
@@ -12104,7 +11682,6 @@
    "titel": "COUCH - Lechuza Gewinnspiel",
    "veranstalter": "couchstyle.de",
    "url": "https://www.couchstyle.de/gewinnspiele/win-3x-1-pflanzenpflege-set-von-lechuza-im-wert-von-je-125-1300",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-24",
@@ -12119,7 +11696,7 @@
    "preis": "COUCH - Lechuza Gewinnspiel Um die Pflanzenpflegeprodukte von Lechuza dreht sich dieses kostenlose Gewinnspiel beim Magazin COUCH . Mit etwas Glück können Sie dabei eines von 3 Pflanzenpflege-Sets von Lechuza im Wert von",
    "hinweis": null,
    "gefunden": "2026-12-13",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "vogtlandstreicher-adventskalender-2026-taglich-karten-und-bucher-gewin",
@@ -12144,6 +11721,72 @@
    "aktualisiert": "2026-12-13"
   },
   {
+   "id": "sports-illustrated-deutschland-remington-gewinnspiel",
+   "titel": "Sports Illustrated Deutschland - Remington® Gewinnspiel",
+   "veranstalter": "sportsillustrated.de",
+   "url": "https://www.sportsillustrated.de/gewinnspiele/gewinne-einen-von-3-remingtonr-buzcuttm-hair-beard-haarschneidern",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2026-12-24",
+   "kategorie": "Sonstiges",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": true,
+   "kosten": false,
+   "wert": null,
+   "preis": "Sports Illustrated Deutschland - Remington® Gewinnspiel In Kooperation mit Remington® geht es bei diesem kostenlosen Gewinnspiel bei Sports Illustrated Deutschland jetzt um 3 BuzCut™ Hair & Beard Haarschneider HC8005 von",
+   "hinweis": null,
+   "gefunden": "2026-12-14",
+   "aktualisiert": "2026-12-14"
+  },
+  {
+   "id": "playboy-weihnachtsgewinnspiel-chantre",
+   "titel": "Playboy - Weihnachtsgewinnspiel CHANTRÉ",
+   "veranstalter": "playboy.de",
+   "url": "https://www.playboy.de/stories/jetzt-mitmachen-und-eines-von-drei-sets-von-chantre-gewinnen",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2026-12-24",
+   "kategorie": "Sonstiges",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": true,
+   "kosten": false,
+   "wert": null,
+   "preis": "Playboy - Weihnachtsgewinnspiel CHANTRÉ Das nächste Weihnachtsgewinnspiel vom Playboy läuft in Kooperation mit CHANTRÉ. Mit etwas Glück gewinnen Sie hier eines von 3 Sets von CHANTRÉ . Bitte füllen Sie dazu das Gewinnfor",
+   "hinweis": null,
+   "gefunden": "2026-12-14",
+   "aktualisiert": "2026-12-14"
+  },
+  {
+   "id": "fastenaktion-adventskalender",
+   "titel": "Fastenaktion Adventskalender",
+   "veranstalter": "fastenaktion.ch",
+   "url": "https://fastenaktion.ch/adventskalender/",
+   "detail": "https://www.alle-schweizer-wettbewerbe.ch/fastenaktion-adventskalender/",
+   "via": "https://www.alle-schweizer-wettbewerbe.ch/out/fastenopfer-adventskalender-2026",
+   "quelle": "alle-schweizer-wettbewerbe.ch",
+   "frist": "2026-12-24",
+   "kategorie": "Sonstiges",
+   "land": "CH",
+   "ch": "ok",
+   "taeglich": true,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "Fastenaktion Adventskalender Beim digitalen Adventskalender der Organisation Fastenaktion hast du während den kommenden 24 Tagen spannende Einblicke in die Arbeit von Fastenaktion und die Chance, täglich kleine Rätsel zu",
+   "hinweis": null,
+   "gefunden": "2026-12-14",
+   "aktualisiert": "2026-12-14"
+  },
+  {
    "id": "diebutter-smeg",
    "titel": "8 SMEG-Küchenmaschinen",
    "veranstalter": "DIE BUTTER",
@@ -12161,7 +11804,7 @@
    "preis": null,
    "hinweis": null,
    "gefunden": "2026-12-05",
-   "aktualisiert": "2026-12-13",
+   "aktualisiert": "2026-12-14",
    "detail": "https://alle-wettbewerbe.ch/wettbewerb-kuechenmaschine-2/"
   },
   {
@@ -12184,7 +11827,7 @@
    "preis": "Adventskalender: Stilpalast 25 mal tolle Gewinne für Sie & Ihn: Der Adventskalender von Stilpalast versüsst dir die Wartezeit bis zum Weihnachtsfest mit täglich zauberhaften Preisen wie High-Tech-Gadgets, Beauty-Produkte",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "gaultmillau-adventskalender",
@@ -12206,7 +11849,7 @@
    "preis": "GaultMillau Adventskalender GaultMillau hat auch in diesem Jahr wieder einen Adventskalender mit 25 Türli. Pünklich am 1. Dezember geht's los. Auch dieses Jahr gibt es wieder tolle Wochenenden , Übernachtungen, Aufenthal",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "walder-adventsverlosung",
@@ -12228,7 +11871,7 @@
    "preis": "Walder Adventsverlosung Mach mit bei der grossen Adventsverlosung von Walder Schuhe und gewinne mit ein wenig Glück eine Auszeit für zwei Personen im Romantik Hotel Bären in einer stilvoll eingerichteten Romantik Suite m",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "brisant-adventskalender-gewinnspiel-uberraschungspakete-gewinnen",
@@ -12354,7 +11997,7 @@
    "preis": null,
    "hinweis": "Konto nötig; AGB verbieten automatisierte Anmeldung – selbst absenden",
    "gefunden": "2026-12-05",
-   "aktualisiert": "2026-12-13",
+   "aktualisiert": "2026-12-14",
    "detail": "https://www.alle-schweizer-wettbewerbe.ch/20min-adventskalender/"
   },
   {
@@ -12640,7 +12283,7 @@
    "preis": "Auszeit im Romantik Hotel Bären gewinnen Beim aktuellen Gewinnspiel von shoppingguide.ch wird eine romantische Auszeit im Hotel Bären Dürrenroth mit zwei Nächten für zwei Personen in der Romantik-Suite, plus einem 3-Gang",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "welt-adventskalender-adventsratsel-mit-flusskreuzfahrt-gewinnen",
@@ -12835,7 +12478,7 @@
    "preis": "dm drogeriemarkt - alverde Gewinnspiel Bei dm drogeriemarkt werden in Kooperation mit alverde Naturkosmetik aktuell 100 alverde Pflegepakete verlost. Zur Teilnahme an diesem kostenlosen Gewinnspiel bitte einloggen oder r",
    "hinweis": null,
    "gefunden": "2026-12-11",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "dm-drogeriemarkt-babylove-gewinnspiel",
@@ -12856,14 +12499,13 @@
    "preis": "dm drogeriemarkt - babylove Gewinnspiel Zusammen mit babylove wird bei diesem aktuellen Gewinnspiel beim dm drogeriemarkt jetzt monatlich ein FUXTEC Premium Bollerwagen inklusive Monatsvorrat babylove Premium Windeln ver",
    "hinweis": null,
    "gefunden": "2026-12-13",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "dm-drogeriemarkt-original-kinderhotels-europa-gewinnspiel",
    "titel": "dm drogeriemarkt - ORIGINAL Kinderhotels Europa Gewinnspiel",
    "veranstalter": "dm.de",
    "url": "https://www.dm.de/glueckskind/gewinnspiele-und-produkttests/glueckskind-gewinnspiel-babylove-1889054",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-27",
@@ -12878,7 +12520,7 @@
    "preis": "dm drogeriemarkt - ORIGINAL Kinderhotels Europa Gewinnspiel In Kooperation mit den ORIGINAL Kinderhotels Europa geht es bei diesem kostenlosen Gewinnspiel vom dm drogeriemarkt monatlich um einen Familienaufenthalt in ein",
    "hinweis": null,
    "gefunden": "2026-12-13",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "hitchecker-de-mordach-blutiger-schnee-gewinnspiel",
@@ -13937,7 +13579,7 @@
    "preis": "Denner Weihnachts-Wettbewerb Beim Adventswettbewerb von Denner kannst du ein Apple iPhone 18 Pro im Wert von CHF 1'199.-, 50 x eine Denner Geschenkkarte , Migrol Geschenkkarten im Wert von jeweils CHF 50.- und Eishockey ",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-06"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "gewinne-einen-winter-lang-gratis-heizol",
@@ -13959,7 +13601,7 @@
    "preis": "Gewinne einen Winter lang gratis Heizöl Einen Winter lang gratis Heizen . Genau diesen Preis kannst du beim aktuellen Gewinnspiel von Landi gewinnen. Beantworte eine einfache Frage zum Thema Heizmethode und schon bist du",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "hitchecker-de-amore-mio-niemand-ist-wie-du-gewinnspiel",
@@ -14045,7 +13687,7 @@
    "preis": "Skiticket-Gutscheine gewinnen Egal ob zum Skifahrern, Snowboarden oder ob du sonst einen tollen Tag in den Bergen verbringen möchtest. Carte Blanche verlost aktuell 4 x 2 Skiticket-Gutscheine im Wert von jeweils CHF 100.",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "adventskalender-swiss-casinos",
@@ -14067,7 +13709,7 @@
    "preis": "Adventskalender: Swiss Casinos 31 Tage, 31 Türchen, 31 Chancen auf festliche Überraschungen: Der diesjährige Swiss Casinos Adventskalender verspricht bis zu Silvester täglich Spannung! Zum Adventskalender Teilnahmeschlus",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "verlosung-kinderwagen-tripp-trapp",
@@ -14243,7 +13885,7 @@
    "preis": "Verlosung: Luxusaufenthalt Die Import Parfumerie verlost Luxus- und Wohlfühlmomente im exklusiven Parkhotel Vitznau im Wert von CHF 500.-. Gratis eintragen & gewinnen Teilnahmeschluss: 31.12.2026 wellness reisen partner ",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "tui-reisegutschein",
@@ -14374,7 +14016,7 @@
    "preis": "Wettbewerb: CHF 2'000.- Hotelgutschein Orell Füssli verlost drei Wertgutscheine für die Romantik® Hotels & Restaurants im Gesamtwert von CHF 5'000.-. Nimm teil und gewinne eine unvergessliche winterliche Auszeit im Schwe",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "cube-aletsch",
@@ -14396,7 +14038,7 @@
    "preis": "Wettbewerb: Cube Aletsch Beim familia Wettbewerb wird eine Nacht im Cube Aletsch (Million Stars Hotel) inkl. Zuganreise für zwei Personen verlost. Weiter gibt es leckere Snackpakete zu gewinnen. Jetzt mitmachen & gewinne",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "verlosung-haushaltsgerate",
@@ -14462,7 +14104,7 @@
    "preis": "Gewinnspiel: INTERSPORT Card Gewinne eine CHF 250.- Geschenkkarte von INTERSPORT und gönne dir online oder beim Fachhändler eine neue Sportausrüstung. Jetzt gratis teilnehmen Teilnahmeschluss: 31.12.2026 gutscheine sport",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "verlosung-reka-feriengutschein",
@@ -15139,7 +14781,7 @@
    "preis": "Bergformen - Newsletter Gewinnspiel Wer seinen Lieblingsberg als Modell für zu Hause haben möchte, sollte einen Blick auf dieses kostenlose Gewinnspiel von Bergformen werfen! Dabei wird nämlich ein Berg-Modell nach Wahl ",
    "hinweis": null,
    "gefunden": "2026-12-13",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "dm-alverde-kreuzwortratsel-25-innenschaukeln-gewinnen",
@@ -15246,7 +14888,7 @@
    "preis": "COSMOPOLITAN - Perwoll Gewinnspiel Bei COSMOPOLITAN läuft gerade ein kostenloses Gewinnspiel in Kooperation mit Perwoll, bei dem ein mydays-Gutschein im Wert von 250 Euro inklusive dem Perwoll Renew 7 verlost wird. Bitte",
    "hinweis": null,
    "gefunden": "2026-12-13",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "arte-gewinnspiel-tickets-fur-die-impressionisten-ausstellung-in-potsda",
@@ -15315,6 +14957,28 @@
    "aktualisiert": "2026-12-13"
   },
   {
+   "id": "glamour-nikon-gewinnspiel",
+   "titel": "GLAMOUR - Nikon Gewinnspiel",
+   "veranstalter": "glamour.de",
+   "url": "https://www.glamour.de/artikel/adventskalender-2026-tuerchen-1",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-01",
+   "kategorie": "Sonstiges",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": 1849,
+   "preis": "GLAMOUR - Nikon Gewinnspiel Um die Nikon Z5IIC dreht sich dieses kostenlose Gewinnspiel bei GLAMOUR . Dabei kann man eine Nikon Z5IIC inklusive Vollformat-Zoomobjektiv NIKKOR Z 24-50mm f/4.0-6.3 im Gesamtwert von etwa 1.",
+   "hinweis": null,
+   "gefunden": "2026-12-14",
+   "aktualisiert": "2026-12-14"
+  },
+  {
    "id": "ich-liebe-kase-le-rustique-gewinnspiel",
    "titel": "Ich liebe Käse - Le Rustique Gewinnspiel",
    "veranstalter": "ich-liebe-kaese.de",
@@ -15354,7 +15018,7 @@
    "preis": "Aqua Römer Quelle - Winter-Auszeit Gewinnspiel Bei der Aqua Römer Quelle läuft aktuell des Winter-Auszeit Gewinnspiel. Wer dabei die gestellte Preisfrage beantwortet, das Gewinnformular ausfüllt und absendet sowie die Ne",
    "hinweis": null,
    "gefunden": "2026-12-09",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "auto-bild-club-falken-wildpeak-reifensatz-gewinnen",
@@ -15377,6 +15041,28 @@
    "hinweis": null,
    "gefunden": "2026-12-13",
    "aktualisiert": "2026-12-13"
+  },
+  {
+   "id": "genussmaenner-de-malteserkreuz-aquavit-gewinnspiel",
+   "titel": "genussmaenner.de - Malteserkreuz Aquavit Gewinnspiel",
+   "veranstalter": "genussmaenner.de",
+   "url": "https://genussmaenner.de/aid=93039.phtml",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-03",
+   "kategorie": "Sonstiges",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "genussmaenner.de - Malteserkreuz Aquavit Gewinnspiel Passend zur Vorstellung des Shot \"Malte\" von Malteserkreuz Aquavit bei genussmaenner.de läuft auch ein kostenloses Gewinnspiel, bei dem eine Flasche Malteserkreuz Aqua",
+   "hinweis": null,
+   "gefunden": "2026-12-14",
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "olight-gewinnspiel-reise-zum-hauptsitz-in-china-oder-2-000-us-dollar-b",
@@ -15536,7 +15222,6 @@
    "titel": "Aventon E-Bikes Deutschland - Instagram Gewinnspiel",
    "veranstalter": "instagram.com",
    "url": "https://www.instagram.com/p/Dgc8FarKBhX/",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-05",
@@ -15551,7 +15236,7 @@
    "preis": "Aventon E-Bikes Deutschland - Instagram Gewinnspiel Dieses kostenlose Gewinnspiel von Aventon E-Bikes Deutschland läuft auf Instagram! Wer dabei die Anweisungen im Gewinnspiel-Posting befolgt, kann ein Aventon Current RE",
    "hinweis": null,
    "gefunden": "2026-12-13",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "eltern-de-disney-gewinnspiel",
@@ -15700,14 +15385,13 @@
    "preis": "DER HUND - Weihnachtsgewinnspiel Thule Dieses kostenlose Weihnachtsgewinnspiel beim Magazin DER HUND läuft in Kooperation mit Thule. Dabei geht es um 3 Thule Sets mit Geschirr und Leine. Zur Teilnahme bitte das ausgefüll",
    "hinweis": null,
    "gefunden": "2026-12-13",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "der-hund-weihnachtsgewinnspiel-thomas",
    "titel": "DER HUND - Weihnachtsgewinnspiel THOMAS",
    "veranstalter": "derhund.de",
    "url": "https://www.derhund.de/waunachtsverlosung-thomas/",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-06",
@@ -15722,7 +15406,7 @@
    "preis": "DER HUND - Weihnachtsgewinnspiel THOMAS Auch die Marke Happy Sebo beteiligt sich beim Weihnachtsgewinnspiel vom Magazin DER HUND . Verlost wird hierbei ein THOMAS Pet & Family Pro 4All Staubsauger . Zur Teilnahme am Weih",
    "hinweis": null,
    "gefunden": "2026-12-13",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "gastro-news-adventkalender-afternoon-tea-fur-zwei-gewinnen",
@@ -15809,7 +15493,7 @@
    "preis": "hitchecker.de - Netflix Filme im Dezember Gewinnspiel Das Entertainment-Portal hitchecker.de informiert über Neuigkeiten aus den Bereichen Film, Serien und Streaming. Anlässlich der aktuellen Filmankündigungen im Dezembe",
    "hinweis": null,
    "gefunden": "2026-12-10",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "hitchecker-de-spuren-des-bosen-gewinnspiel",
@@ -15830,7 +15514,7 @@
    "preis": "hitchecker.de - »Spuren des Bösen« Gewinnspiel Passend zum Comeback der Krimireihe »Spuren des Bösen« im ZDF gibt es auch ein kostenloses Gewinnspiel von hitchecker.de , bei dem eine DVD-Box »Spuren des Bösen« mit den er",
    "hinweis": null,
    "gefunden": "2026-12-10",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "5-nachte-im-familotel",
@@ -15873,7 +15557,7 @@
    "preis": "hitchecker.de - Serien der Woche zum Streamen Gewinnspiel Zur Vorstellung der Serien der Woche zum Streamen läuft bei hitchecker.de ein kostenloses Gewinnspiel, bei dem ein Roman »Stolz und Vorurteil« von Jane Austen ver",
    "hinweis": null,
    "gefunden": "2026-12-10",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "hitchecker-de-wapo-berlin-gewinnspiel",
@@ -15894,7 +15578,7 @@
    "preis": "hitchecker.de - »WaPo Berlin« Gewinnspiel Zum Start der fünften Staffel »WaPo Berlin« läuft dieses kostenlose Gewinnspiel bei hitchecker.de . Verlost wird ein Reiseführer »Berlin: Reisen mit Insider-Tipps« aus der Marco-",
    "hinweis": null,
    "gefunden": "2026-12-12",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "gofeminin-wonka-gewinnspiel",
@@ -16001,14 +15685,13 @@
    "preis": "hitchecker.de - »Xeno - Eine Freundschaft. Zwei Welten.« Gewinnspiel Der Heimkinostart von »Xeno - Eine Freundschaft. Zwei Welten.« bietet Anlass für dieses kostenlose Gewinnspiel bei hitchecker.de . Verlost werden dabei",
    "hinweis": null,
    "gefunden": "2026-12-12",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "bild-der-frau-wonka-gewinnspiel",
    "titel": "Bild der Frau - Wonka Gewinnspiel",
    "veranstalter": "funke.fun",
    "url": "https://www.funke.fun/gewinnspiele/bildderfrau/detail-19",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-10",
@@ -16023,7 +15706,7 @@
    "preis": "Bild der Frau - Wonka Gewinnspiel Die Vorstellung der Wonka Süßwarenkreationen von Ferrero bietet Anlass für dieses kostenlose Gewinnspiel bei Bild der Frau . Verlost werden dabei 2 Wonka Produktpakete inklusive Popcornm",
    "hinweis": null,
    "gefunden": "2026-12-13",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "emp-gewinnspiel-2x2-tickets-rock-am-ring-2027",
@@ -16116,7 +15799,6 @@
    "titel": "Autozeitung - tolino vision color Gewinnspiel",
    "veranstalter": "autozeitung.de",
    "url": "https://www.autozeitung.de/gewinnspiele/eine-weihnachtliche-leseauszeit-mit-deinem-tolino",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-12",
@@ -16131,7 +15813,7 @@
    "preis": "Autozeitung - tolino vision color Gewinnspiel Passend zur Vorstellung des eReaders tolino vision color läuft dieses kostenlose Gewinnspiel bei der Autozeitung . Verlost wird ein tolino vision color inklusive Eingabestift",
    "hinweis": null,
    "gefunden": "2026-12-13",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "athesia-medien-gewinnspiel-romantic-suite-im-sudtiroler-hotel-gewinnen",
@@ -17479,7 +17161,7 @@
    "preis": null,
    "hinweis": "Mehrfachteilnahme erlaubt",
    "gefunden": "2026-12-05",
-   "aktualisiert": "2026-12-13",
+   "aktualisiert": "2026-12-14",
    "detail": "https://alle-wettbewerbe.ch/verlosung-globetrotter-reise/"
   },
   {
@@ -17871,7 +17553,7 @@
    "preis": "Adventskalender: mycasino 24 Tage lang exklusive Bonus-Überraschungen: Das ist der mycasino Adventskalender 202 6. Zum Adventskalender Teilnahmeschluss: 24.12.2026 adventskalender wettbewerbe bargeld partner wettbewerbe",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   },
   {
    "id": "hamburg-magazin-mangala-chai-gewinnspiel",
@@ -18491,7 +18173,6 @@
    "titel": "BRF1 - Reisequiz Gewinnspiel",
    "veranstalter": "1.brf.be",
    "url": "https://1.brf.be/aktionen/1233676/",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": null,
@@ -18506,7 +18187,7 @@
    "preis": "BRF1 - Reisequiz Gewinnspiel Jede Woche bietet der Radiosender BRF1 ein neues, aufregendes Reisequiz, das die Hörer zu einem besonderen Ziel entführt. Dieses Mal geht es dabei nach Südtirol! Denn verlost wird ein Aufenth",
    "hinweis": null,
    "gefunden": "2026-12-13",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-14"
   }
  ]
 }
