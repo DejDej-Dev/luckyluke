@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-16T15:23:07.713Z",
+ "updated": "2026-12-16T23:02:32.294Z",
  "stats": {
+  "alle-wettbewerbe.ch": {
+   "gefunden": 0,
+   "sek": 2
+  },
+  "alle-schweizer-wettbewerbe.ch": {
+   "gefunden": 0,
+   "sek": 2
+  },
   "12gewinn.de": {
    "gefunden": 0,
    "sek": 2
   },
-  "alle-wettbewerbe.ch": {
-   "gefunden": 156,
-   "sek": 7
-  },
   "gewinnspiele-markt.de": {
    "gefunden": 80,
-   "sek": 13
+   "sek": 11
   },
-  "alle-schweizer-wettbewerbe.ch": {
-   "gefunden": 141,
-   "sek": 18
-  },
-  "neu": 10,
-  "total": 862,
+  "neu": 8,
+  "total": 870,
   "offenNeu": 0
  },
  "contests": [
@@ -2688,7 +2688,7 @@
    "preis": "3x DVD „Bookish – Staffel 2 – Ein Mord spricht Bände\" mit geschätztem Wert von 15,00€ – Veranstalter: BLICK – bis 17.12.2026. BLICK-Gewinnspiel: drei DVDs von Bookish Staffel 2 | 12Gewinn Direkt zum Inhalt Menü ☰ Neue Ge",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "petra-verlost-kinogutscheine-fur-nur-getraumt-und-jean-len-sets",
@@ -2774,7 +2774,7 @@
    "preis": "5x Disney Darling Minnie Mouse & Figaro, interaktive Babypuppe von Jakks Pacific (ca. 33 cm) mit… – Veranstalter: Freie Presse – bis 17.12.2026. Freie Presse verlost fünf Minnie-Mouse-Puppen von Disney… | 12Gewinn Direkt",
    "hinweis": null,
    "gefunden": "2026-12-10",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "freie-presse-nur-getraumt-gewinnspiel",
@@ -3140,7 +3140,7 @@
    "preis": "KLACK - »The Miracle Club« Gewinnspiel Zum Kinostart der Komödie »The Miracle Club« läuft gerade dieses kostenlose Gewinnspiel bei KLACK . Dabei werden 10x 2 Kinotickets für »The Miracle Club« verlost. Nachdem Sie das Dr",
    "hinweis": null,
    "gefunden": "2026-12-14",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "blick-disney-darlings-gewinnspiel",
@@ -3161,7 +3161,7 @@
    "preis": "BLICK - Disney Darlings Gewinnspiel Anlässlich der Vorstellung der Minnie Mäuse von Disney Darlings geht es bei diesem kostenlosen Gewinnspiel beim sächsischen Anzeigenblatt BLICK gerade um 5 Disney Darlings Minnie Mouse",
    "hinweis": null,
    "gefunden": "2026-12-15",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "erzgebirge-de-bookish-staffel-2-ein-mord-spricht-bande-gewinnspiel",
@@ -3182,7 +3182,7 @@
    "preis": "Erzgebirge.de - »Bookish Staffel 2 - Ein Mord spricht Bände« Gewinnspiel Der Heimkinostart von »Bookish Staffel 2 - Ein Mord spricht Bände« bietet Anlass für dieses kostenlose Gewinnspiel bei Erzgebirge.de . Dabei werden",
    "hinweis": null,
    "gefunden": "2026-12-15",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "erzgebirge-de-nur-getraumt-gewinnspiel",
@@ -3203,7 +3203,7 @@
    "preis": "Erzgebirge.de - »Nur Geträumt« Gewinnspiel Ab 17. Dezember 2026 läuft »Nur Geträumt« im Kino! Bei Erzgebirge.de ist das Anlass für ein kostenloses Gewinnspiel, bei dem jetzt 2x 2 Kinotickets für »Nur Geträumt« verlost we",
    "hinweis": null,
    "gefunden": "2026-12-15",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "fur-sie-nur-getraumt-gewinnspiel",
@@ -3224,7 +3224,7 @@
    "preis": "FÜR SIE - »Nur geträumt« Gewinnspiel Zum Kinostart der Tragikömodie »Nur geträumt« läuft dieses kostenlose Gewinnspiel bei der FÜR SIE . Dabei werden 5x 2 Kinotickets für »Nur geträumt« und 6 Lovers-Sets von JEAN & LEN v",
    "hinweis": null,
    "gefunden": "2026-12-15",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "daily-media-net-disney-weihnachtsgewinnspiel",
@@ -3245,7 +3245,7 @@
    "preis": "Daily-Media.net - Disney Weihnachtsgewinnspiel In Kooperation mit Disney läuft bei Daily-Media.net gerade ein kostenloses Weihnachtsgewinnspiel, bei dem eine Vaiana-Modepuppe , ein Cars Light Car Set \"Sally\" , ein Buzz L",
    "hinweis": null,
    "gefunden": "2026-12-16",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "4p-the-miracle-club-gewinnspiel",
@@ -3266,7 +3266,51 @@
    "preis": "4P - »The Miracle Club« Gewinnspiel Zum Kinostart der Komödie »The Miracle Club« läuft gerade dieses kostenlose Gewinnspiel bei 4P . Dabei werden 10x 2 Kinotickets für »The Miracle Club« verlost. Nachdem Sie das Drehpuzz",
    "hinweis": null,
    "gefunden": "2026-12-16",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
+  },
+  {
+   "id": "erzgebirge-de-disney-darlings-gewinnspiel",
+   "titel": "Erzgebirge.de - Disney Darlings Gewinnspiel",
+   "veranstalter": "erzgebirge.de",
+   "url": "https://www.erzgebirge.de/freizeit/gewinnspiele/gewinne-eine-minnie-mouse-von-disney-darlings-artikel14510974",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2026-12-17",
+   "kategorie": "Sonstiges",
+   "land": "nur DE",
+   "ch": "nein",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "Erzgebirge.de - Disney Darlings Gewinnspiel Passend zur Vorstellung der interaktiven Disney Darlings Puppen läuft bei Erzgebirge.de ein kostenloses Gewinnspiel, bei dem 5 Minnie Maus von Disney Darlings verlost werden. B",
+   "hinweis": null,
+   "gefunden": "2026-12-17",
+   "aktualisiert": "2026-12-17"
+  },
+  {
+   "id": "freie-presse-bookish-staffel-2-ein-mord-spricht-bande-gewinnspiel",
+   "titel": "Freie Presse - »Bookish Staffel 2 - Ein Mord spricht Bände« Gewinnspiel",
+   "veranstalter": "freiepresse.de",
+   "url": "https://www.freiepresse.de/freizeit/gewinne-eine-dvd-von-bookish-staffel-2-ein-mord-spricht-baende-artikel14499391",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2026-12-17",
+   "kategorie": "Sonstiges",
+   "land": "nur DE",
+   "ch": "nein",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "Freie Presse - »Bookish Staffel 2 - Ein Mord spricht Bände« Gewinnspiel »Bookish Staffel 2 - Ein Mord spricht Bände« gibt es jetzt auch fürs Heimkino! Passend dazu gibt es dieses kostenlose Gewinnspiel bei der Freien Pre",
+   "hinweis": null,
+   "gefunden": "2026-12-17",
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "adventskalender-santis",
@@ -3462,7 +3506,7 @@
    "preis": "BörgerMotorgeräte GmbH - Instagram Gewinnspiel Dieses kostenlose Gewinnspiel der BörgerMotorgeräte GmbH läuft auf Instagram! Wer dabei die Anweisungen im Gewinnspiel-Posting befolgt, kann eine STIHL Motorsäge MS 271 im W",
    "hinweis": null,
    "gefunden": "2026-12-13",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "arte-verlost-tickets-fur-die-ausstellung-the-body-within-abstraction",
@@ -3592,7 +3636,7 @@
    "preis": "Eltern.de - »Asterix und das Königreich Nubien« Gewinnspiel Um den aktuellen Kinofilm »Asterix und das Königreich Nubien« dreht sich dieses kostenlose Gewinnspiel bei Eltern.de . Dabei wird ein Fanpaket für die ganze Fam",
    "hinweis": null,
    "gefunden": "2026-12-15",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "beyondpixels-de-disney-darlings-gewinnspiel",
@@ -3613,7 +3657,7 @@
    "preis": "BeyondPixels.de - Disney Darlings Gewinnspiel Zur Vorstellung der Disney Darlings Puppen läuft jetzt bei BeyondPixels.de ein kostenloses Gewinnspiel. Dabei werden 3 Disney Darling Minnie Mouse & Figaro verlost. Zur Teiln",
    "hinweis": null,
    "gefunden": "2026-12-16",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "geniesserinnen-de-emotionen-und-gefuhle-fur-dummies-gewinnspiel",
@@ -3634,7 +3678,7 @@
    "preis": "geniesserinnen.de - »Emotionen und Gefühle für Dummies« Gewinnspiel Passend zur Vorstellung des Buches »Emotionen und Gefühle für Dummies« von Daniela Voigt geht es bei diesem kostenlosen Gewinnspiel bei geniesserinnen.d",
    "hinweis": null,
    "gefunden": "2026-12-16",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "santisbahn-adventskalender",
@@ -3721,7 +3765,7 @@
    "preis": "Maier Sports - Instagram Gewinnspiel Bei Maier Sports läuft gerade ein kostenloses Gewinnspiel auf Instagram. Dabei geht es um 5x 2 Tageskarten für die Skiarena Berwang und 2 Maier Sports Skioutfits . Dazu bitte die Anwe",
    "hinweis": null,
    "gefunden": "2026-12-15",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "at-st-johann-tirol-advent-challenge",
@@ -4158,7 +4202,7 @@
    "preis": "3x Das Buch „Game Point (Clean Point 2)“ von Meg Jones (Piper Verlag) mit geschätztem Wert von… – Veranstalter: Promi Eventfotos – bis 20.12.2026. Promi Eventfotos verlost 3 Romane „Game Point“ von Meg… | 12Gewinn Direkt",
    "hinweis": null,
    "gefunden": "2026-12-08",
-   "aktualisiert": "2026-12-08"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "bei-promi-eventfotos-das-buch-get-back-von-hunter-davies-gewinnen",
@@ -4739,7 +4783,7 @@
    "preis": "EDEKA - Birne Rouge Gewinnspiel Beim Birne Rouge Gewinnspiel bei EDEKA wird aktuell ein Wellness-Aufenthalt am Bodensee für 2 Personen inklusive zwei Übernachtungen verlost. Zur Teilnahme bitte die Preisfrage beantworten",
    "hinweis": null,
    "gefunden": "2026-12-14",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "event-magazin-don-t-let-me-go-gewinnspiel",
@@ -4760,7 +4804,7 @@
    "preis": "Event-Magazin - »Don´t let me go« Gewinnspiel Passend zur Vorstellung des Buches »Don´t let me go« von Kelsie Rae beim Event-Magazin gibt es auch ein kostenloses Gewinnspiel, bei dem jetzt 2 Bücher »Don´t let me go« verl",
    "hinweis": null,
    "gefunden": "2026-12-15",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "schrot-korn-kochbuch-gewinnspiel",
@@ -4789,7 +4833,6 @@
    "titel": "familös - Ledlenser Gewinnspiel",
    "veranstalter": "dietestfamilie.de",
    "url": "https://dietestfamilie.de/adventsgewinnspiel-stirnlampe-und-taschenlampe-von-ledlenser-gewinnen/",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-20",
@@ -4804,7 +4847,51 @@
    "preis": "familös - Ledlenser Gewinnspiel In Kooperation mit Ledlenser geht es bei diesem kostenlose Gewinnspiel bei familös passend zur Adventszeit um eine Ledlenser HF7R Stirnlampe und eine Ledlenser P7R Taschenlampe . Zur Teiln",
    "hinweis": null,
    "gefunden": "2026-12-16",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
+  },
+  {
+   "id": "erzgebirge-de-wasteman-gewinnspiel",
+   "titel": "Erzgebirge.de - »Wasteman« Gewinnspiel",
+   "veranstalter": "erzgebirge.de",
+   "url": "https://www.erzgebirge.de/freizeit/gewinnspiele/gewinne-eine-dvd-oder-eine-blu-ray-von-wasteman-artikel14499274",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2026-12-20",
+   "kategorie": "Sonstiges",
+   "land": "nur DE",
+   "ch": "nein",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "Erzgebirge.de - »Wasteman« Gewinnspiel »Wasteman« gibt es ab 18. Dezember 2026 fürs Heimkino! Bei Erzgebirge.de ist das Anlass für ein kostenloses Gewinnspiel, bei dem jetzt eine DVD und eine Blu-ray »Wasteman« verlost w",
+   "hinweis": null,
+   "gefunden": "2026-12-17",
+   "aktualisiert": "2026-12-17"
+  },
+  {
+   "id": "event-magazin-paw-patrol-der-dino-film-gewinnspiel",
+   "titel": "Event-Magazin - »Paw Patrol: Der Dino Film« Gewinnspiel",
+   "veranstalter": "promi-eventfotos.de",
+   "url": "https://promi-eventfotos.de/2026/12/paw-patrol-der-dino-film-ab-dem-20-11-2026-im-handel/",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2026-12-20",
+   "kategorie": "Erlebnis",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "Event-Magazin - »Paw Patrol: Der Dino Film« Gewinnspiel Passend zum Heimkinostart von »Paw Patrol: Der Dino Film« läuft beim Event-Magazin ein kostenloses Gewinnspiel, bei dem jetzt 2 DVDs »Paw Patrol: Der Dino Film« ver",
+   "hinweis": null,
+   "gefunden": "2026-12-17",
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "worldtempus-christmas-giveaway-2026",
@@ -4940,7 +5027,6 @@
    "titel": "COSMOPOLITAN - Tchibo Gewinnspiel",
    "veranstalter": "cosmopolitan.de",
    "url": "https://www.cosmopolitan.de/gewinnspiele/zeit-fur-gemutlichkeit-mit-tchibo",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-21",
@@ -4955,7 +5041,7 @@
    "preis": "COSMOPOLITAN - Tchibo Gewinnspiel Für einen entspannten Jahreswechsel sorgen die neuen Wellness-Highlights von Tchibo! Anlässlich der Vorstellung bei COSMOPOLITAN gibt es auch ein kostenloses Gewinnspiel, bei dem ein Tch",
    "hinweis": null,
    "gefunden": "2026-12-16",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "moritz-schwabennacht-gewinnspiel",
@@ -4976,7 +5062,7 @@
    "preis": "MORITZ - SchwabenNacht Gewinnspiel Zur SchwabenNacht am 8. Januar 2027 im Bürgerhaus Backnang läuft beim Stadtmagazin MORITZ gerade ein kostenloses Gewinnspiel, bei dem 5x 2 Tickets für die SchwabenNacht verlost werden. ",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "verlosung-thuncity-gutscheine",
@@ -5169,7 +5255,7 @@
    "preis": "Bergwelten-Magazin - Osprey Gewinnspiel Beim Bergwelten-Magazin läuft aktuell ein kostenloses Gewinnspiel in Kooperation mit Osprey, bei dem man den Osprey Farpoint 55 oder den Osprey Fairview 55 gewinnen kann. Zur Teiln",
    "hinweis": null,
    "gefunden": "2026-12-16",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "bisafans-adventskalender-switch-2",
@@ -11136,7 +11222,7 @@
    "preis": "1x Fensterroboter ECOVACS WINBOT W2S PRO OMNI inklusive OMNI-Station im Wert von 599,00€. Veranstalter: Couchstyle, bis 24.12.2026. Couchstyle Gewinnspiel: Fensterroboter WINBOT W2S PRO… | 12Gewinn Direkt zum Inhalt Menü",
    "hinweis": null,
    "gefunden": "2026-12-11",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "couchstyle-verlost-500-euro-reisegutschein-furs-schmallenberger-sauerl",
@@ -11308,7 +11394,7 @@
    "preis": "COUCH - Denon Home 600 Gewinnspiel Zusammen mit Denon geht es bei diesem kostenlosen Gewinnspiel vom Magazin COUCH aktuell um einen Lautsprecher Denon Home 600 im Wert von etwa 699 Euro. Bitte loggen Sie sich als registr",
    "hinweis": null,
    "gefunden": "2026-12-13",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "blick-gewinnspiel-2-dvds-von-das-ende-der-sterne",
@@ -11393,7 +11479,7 @@
    "preis": "COUCH - Lechuza Gewinnspiel Um die Pflanzenpflegeprodukte von Lechuza dreht sich dieses kostenlose Gewinnspiel beim Magazin COUCH . Mit etwas Glück können Sie dabei eines von 3 Pflanzenpflege-Sets von Lechuza im Wert von",
    "hinweis": null,
    "gefunden": "2026-12-13",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "vogtlandstreicher-adventskalender-2026-taglich-karten-und-bucher-gewin",
@@ -11501,7 +11587,7 @@
    "preis": "Cityguide Rhein-Neckar - VON WELT Gewinnspiel VON WELT kommen im Rahmen ihrer \"Adrenalin Tour 2027\" am 13. Januar 2027 nach Frankfurt am Main. Passend dazu kann man beim Cityguide Rhein-Neckar an einem kostenlosen Gewinn",
    "hinweis": null,
    "gefunden": "2026-12-15",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "cityguide-rhein-neckar-unter-dem-himmel-von-marseille-gewinnspiel",
@@ -11522,7 +11608,7 @@
    "preis": "Cityguide Rhein-Neckar - »Unter dem Himmel von Marseille« Gewinnspiel Um den Roman »Unter dem Himmel von Marseille« von Bettina Storks dreht sich dieses kostenlose Gewinnspiel beim Cityguide Rhein-Neckar . Dabei kann man",
    "hinweis": null,
    "gefunden": "2026-12-15",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "adventskalender-puravita",
@@ -11565,7 +11651,7 @@
    "preis": "COUCH - Hisense Gewinnspiel Zusammen mit Hisense geht es bei diesem kostenlosen Gewinnspiel vom Magazin COUCH aktuell um einen Hisense SpeedOven im Wert von etwa 479 Euro. Bitte loggen Sie sich als registrierter User ein",
    "hinweis": null,
    "gefunden": "2026-12-15",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "gala-de-pukka-gewinnspiel",
@@ -11586,7 +11672,7 @@
    "preis": "Gala.de - Pukka Gewinnspiel Winterlichen Genuss verspricht dieses kostenlose Gewinnspiel bei Gala.de . In Kooperation mit Pukka geht es dabei um 5 Pukka Wohlfühl-Sets mit Bio-Baumwollbeutel, zwei Keramiktassen und den Pu",
    "hinweis": null,
    "gefunden": "2026-12-15",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "playboy-weihnachtsgewinnspiel-remington",
@@ -11650,7 +11736,7 @@
    "preis": "Cityguide Rhein-Neckar - Barock Gewinnspiel Wer Barock, eine AC/DC Tribute Show, live erleben möchte, sollte einen Blick auf dieses kostenlose Gewinnspiel beim Cityguide Rhein-Neckar werfen. Dabei geht es nämlich um 2x 2",
    "hinweis": null,
    "gefunden": "2026-12-16",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "cityguide-rhein-neckar-the-black-dahlia-murder-gewinnspiel",
@@ -11671,7 +11757,7 @@
    "preis": "Cityguide Rhein-Neckar - The Black Dahlia Murder Gewinnspiel The Black Dahlia Murder kommen am 14. Januar 2027 nach Frankfurt am Main. Passend dazu kann man beim Cityguide Rhein-Neckar an einem kostenlosen Gewinnspiel te",
    "hinweis": null,
    "gefunden": "2026-12-16",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "couch-revell-gewinnspiel",
@@ -11692,7 +11778,7 @@
    "preis": "COUCH - Revell Gewinnspiel Beim Wohn- und Fashionmagazin COUCH läuft derzeit ein kostenloses Gewinnspiel in Kooperation mit Revell, bei dem 3 Revell DIY-Blumenstrauß-Sets im Wert von jeweils etwa 100 Euro verlost werden.",
    "hinweis": null,
    "gefunden": "2026-12-16",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "playboy-weihnachtsgewinnspiel-revell",
@@ -11713,7 +11799,7 @@
    "preis": "Playboy - Weihnachtsgewinnspiel Revell Auch Revell ist Partner beim Weihnachtsgewinnspiel vom Playboy . Verlost werden hier 2 F-14A Tomcat von Revell Brick System . Zur Teilnahme bitte das Gewinnformular ausfüllen und ab",
    "hinweis": null,
    "gefunden": "2026-12-16",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "schoner-wohnen-henkell-gewinnspiel",
@@ -11758,6 +11844,50 @@
    "hinweis": null,
    "gefunden": "2026-12-16",
    "aktualisiert": "2026-12-16"
+  },
+  {
+   "id": "cityguide-rhein-neckar-herbertz-gewinnspiel",
+   "titel": "Cityguide Rhein-Neckar - Herbertz Gewinnspiel",
+   "veranstalter": "cityguide-rhein-neckar.de",
+   "url": "https://cityguide-rhein-neckar.de/herbertz-japanisches-kochmesser-santoku/",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2026-12-24",
+   "kategorie": "Sonstiges",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "Cityguide Rhein-Neckar - Herbertz Gewinnspiel Zur Vorstellung der Messerneuheiten von Herbertz läuft dieses kostenlose Gewinnspiel beim Cityguide Rhein-Neckar , bei dem ein Herbertz Japanisches Kochmesser Santoku verlost",
+   "hinweis": null,
+   "gefunden": "2026-12-17",
+   "aktualisiert": "2026-12-17"
+  },
+  {
+   "id": "cityguide-rhein-neckar-ravensburger-gewinnspiel",
+   "titel": "Cityguide Rhein-Neckar - Ravensburger Gewinnspiel",
+   "veranstalter": "cityguide-rhein-neckar.de",
+   "url": "https://cityguide-rhein-neckar.de/ravensburger-spiele-carcassonne-labyrinth-2/",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2026-12-24",
+   "kategorie": "Sonstiges",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "Cityguide Rhein-Neckar - Ravensburger Gewinnspiel Passend zur Vorstellung des Spiels »Carcassonne Labyrinth« von Ravensburger geht es bei diesem kostenlosen Gewinnspiel beim Cityguide Rhein-Neckar gerade um ein Spiel »Ca",
+   "hinweis": null,
+   "gefunden": "2026-12-17",
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "diebutter-smeg",
@@ -12472,7 +12602,7 @@
    "preis": "dm drogeriemarkt - babylove Gewinnspiel Zusammen mit babylove wird bei diesem aktuellen Gewinnspiel beim dm drogeriemarkt jetzt monatlich ein FUXTEC Premium Bollerwagen inklusive Monatsvorrat babylove Premium Windeln ver",
    "hinweis": null,
    "gefunden": "2026-12-13",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "dm-drogeriemarkt-original-kinderhotels-europa-gewinnspiel",
@@ -12493,7 +12623,7 @@
    "preis": "dm drogeriemarkt - ORIGINAL Kinderhotels Europa Gewinnspiel In Kooperation mit den ORIGINAL Kinderhotels Europa geht es bei diesem kostenlosen Gewinnspiel vom dm drogeriemarkt monatlich um einen Familienaufenthalt in ein",
    "hinweis": null,
    "gefunden": "2026-12-13",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "dm-drogeriemarkt-hipp-gewinnspiel",
@@ -12514,7 +12644,7 @@
    "preis": "dm drogeriemarkt - HiPP Gewinnspiel In Kooperation mit HiPP geht es bei diesem kostenlosen Gewinnspiel vom dm drogeriemarkt monatlich um 20 HiPP Produktpakete und einen Stokke Tripp Trapp Hochstuhl . Zur Teilnahme an die",
    "hinweis": null,
    "gefunden": "2026-12-15",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "dm-drogeriemarkt-grunspecht-gewinnspiel",
@@ -12535,14 +12665,13 @@
    "preis": "dm drogeriemarkt - GRÜNSPECHT Gewinnspiel Beim dm drogeriemarkt läuft in Kooperation mit GRÜNSPECHT Naturprodukte ein kostenloses Gewinnspiel, bei dem jetzt 20 Wärme-Kuschelhasen verlost werden. Bitte loggen Sie sich als",
    "hinweis": null,
    "gefunden": "2026-12-16",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "dm-drogeriemarkt-pampers-gewinnspiel",
    "titel": "dm drogeriemarkt - Pampers Gewinnspiel",
    "veranstalter": "dm.de",
    "url": "https://www.dm.de/glueckskind/gewinnspiele-und-produkttests/glueckskind-gewinnspiel-pampers-familienbox-164524",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-27",
@@ -12557,7 +12686,7 @@
    "preis": "dm drogeriemarkt - Pampers Gewinnspiel In Kooperation mit Pampers werden bei diesem kostenlosen Gewinnspiel beim dm drogeriemarkt jetzt monatlich 50 Familienboxen mit praktischen Helfern, die den turbulenten Alltag leich",
    "hinweis": null,
    "gefunden": "2026-12-16",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "hitchecker-de-mordach-blutiger-schnee-gewinnspiel",
@@ -14818,7 +14947,7 @@
    "preis": "Bergformen - Newsletter Gewinnspiel Wer seinen Lieblingsberg als Modell für zu Hause haben möchte, sollte einen Blick auf dieses kostenlose Gewinnspiel von Bergformen werfen! Dabei wird nämlich ein Berg-Modell nach Wahl ",
    "hinweis": null,
    "gefunden": "2026-12-13",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "dm-alverde-kreuzwortratsel-25-innenschaukeln-gewinnen",
@@ -14861,7 +14990,7 @@
    "preis": "AVA & MAY - Newsletter Gewinnspiel Mit etwas Glück können Sie beim Newsletter Gewinnspiel von AVA & MAY einen Shop-Gutschein im Wert von 250 Euro gewinnen. Zur Teilnahme bitte den kostenlosen Newsletter abonnieren. Hinwe",
    "hinweis": null,
    "gefunden": "2026-12-15",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "bergzeit-magazin-cmp-gewinnspiel",
@@ -14882,7 +15011,7 @@
    "preis": "Bergzeit Magazin - CMP Gewinnspiel Zusammen mit CMP läuft dieses kostenlose Gewinnspiel beim Bergzeit Magazin , bei dem ein CMP Ski-Outfit im Wert von über 400 Euro verlost wird. Zur Teilnahme bitte für den Bergzeit Club",
    "hinweis": null,
    "gefunden": "2026-12-15",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "notebooksbilliger-de-newsletter-gewinnspiel",
@@ -14903,7 +15032,7 @@
    "preis": "Notebooksbilliger.de - Newsletter Gewinnspiel Wenn Sie sich für den kostenlosen Newsletter bei Notebooksbilliger.de anmelden haben Sie im November die Chance, ein Microsoft Surface Pro 13\" abzustauben! Dazu bitte einfach",
    "hinweis": null,
    "gefunden": "2026-12-16",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "aok-rheinland-hamburg-vom-mut-frei-zu-sein-gewinnspiel",
@@ -14924,14 +15053,13 @@
    "preis": "AOK Rheinland Hamburg - »Vom Mut, frei zu sein« Gewinnspiel Beim aktuellen Gewinnspiel der AOK Rheinland Hamburg werden gerade 3 Bücher »Vom Mut, frei zu sein« von Marie Luise Ritter verlost. Zur Teilnahme bitte die gest",
    "hinweis": null,
    "gefunden": "2026-12-16",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "aok-rheinland-hamburg-vibrationsplatte-gewinnspiel",
    "titel": "AOK Rheinland Hamburg - Vibrationsplatte Gewinnspiel",
    "veranstalter": "bleib-gesund.de",
    "url": "https://bleib-gesund.de/gewinnspiele/gewinnspiel-vibrationsplatte",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-31",
@@ -14946,7 +15074,7 @@
    "preis": "AOK Rheinland Hamburg - Vibrationsplatte Gewinnspiel Bei der AOK Rheinland Hamburg läuft gerade ein kostenloses Gewinnspiel, bei dem eine Vibrationsplatte im Wert von etwa 100 Euro verlost wird. Zur Teilnahme bitte die g",
    "hinweis": null,
    "gefunden": "2026-12-16",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "weekend-und-70-weitere-preise",
@@ -14975,7 +15103,6 @@
    "titel": "Bergzeit Magazin - Kari Traa Gewinnspiel",
    "veranstalter": "bergzeit.de",
    "url": "https://www.bergzeit.de/magazin/kari-traa-achensee-skitour-bergzeit-frischluftkick/",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-31",
@@ -14990,14 +15117,13 @@
    "preis": "Bergzeit Magazin - Kari Traa Gewinnspiel In Kooperation mit Kari Traa geht es bei diesem kostenlosen Gewinnspiel vom Bergzeit Magazin gerade um ein Mädels-Skitouren-Wochenende für 2 Personen am Achensee inklusive zwei Me",
    "hinweis": null,
    "gefunden": "2026-12-16",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "der-feinschmecker-tchibo-gewinnspiel",
    "titel": "DER FEINSCHMECKER - Tchibo Gewinnspiel",
    "veranstalter": "feinschmecker.de",
    "url": "https://www.feinschmecker.de/gewinnspiel/weihnachtsspecial-tchibo",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-31",
@@ -15012,14 +15138,13 @@
    "preis": "DER FEINSCHMECKER - Tchibo Gewinnspiel Zur Vorstellung des Esperto mini in der neuen limitierten Farbedition \"Lovely Red\" läuft dieses kostenlose Gewinnspiel von DER FEINSCHMECKER , bei dem ein Esperto mini inklusive Kaf",
    "hinweis": null,
    "gefunden": "2026-12-16",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "knusperliebe-newsletter-gewinnspiel",
    "titel": "Knusperliebe - Newsletter Gewinnspiel",
    "veranstalter": "knusperliebe.de",
    "url": "https://www.knusperliebe.de/pages/newsletter",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-31",
@@ -15034,7 +15159,7 @@
    "preis": "Knusperliebe - Newsletter Gewinnspiel Wer derzeit den kostenlosen Newsletter von Knusperliebe abonniert, nimmt auch an einem Gewinnspiel teil. Verlost wird dabei ein Gutschein von Knusperliebe im Wert von 150 Euro . Hinw",
    "hinweis": null,
    "gefunden": "2026-12-16",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "eatsmarter-weihnachts-gewinnspiel",
@@ -15119,7 +15244,7 @@
    "preis": "COSMOPOLITAN - Perwoll Gewinnspiel Bei COSMOPOLITAN läuft gerade ein kostenloses Gewinnspiel in Kooperation mit Perwoll, bei dem ein mydays-Gutschein im Wert von 250 Euro inklusive dem Perwoll Renew 7 verlost wird. Bitte",
    "hinweis": null,
    "gefunden": "2026-12-13",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "arte-gewinnspiel-tickets-fur-die-impressionisten-ausstellung-in-potsda",
@@ -15206,7 +15331,7 @@
    "preis": "GLAMOUR - Nikon Gewinnspiel Um die Nikon Z5IIC dreht sich dieses kostenlose Gewinnspiel bei GLAMOUR . Dabei kann man eine Nikon Z5IIC inklusive Vollformat-Zoomobjektiv NIKKOR Z 24-50mm f/4.0-6.3 im Gesamtwert von etwa 1.",
    "hinweis": null,
    "gefunden": "2026-12-14",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "ich-liebe-kase-le-rustique-gewinnspiel",
@@ -15291,14 +15416,13 @@
    "preis": "genussmaenner.de - Malteserkreuz Aquavit Gewinnspiel Passend zur Vorstellung des Shot \"Malte\" von Malteserkreuz Aquavit bei genussmaenner.de läuft auch ein kostenloses Gewinnspiel, bei dem eine Flasche Malteserkreuz Aqua",
    "hinweis": null,
    "gefunden": "2026-12-14",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "gq-magazin-meaco-gewinnspiel",
    "titel": "GQ-Magazin - Meaco Gewinnspiel",
    "veranstalter": "gq-magazin.de",
    "url": "https://www.gq-magazin.de/artikel/alles-im-trockenen-gewinnen-sie-den-smarten-meaco-airdryer-arete",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-03",
@@ -15313,7 +15437,7 @@
    "preis": "GQ-Magazin - Meaco Gewinnspiel In Kooperation mit Meaco geht es bei diesem kostenlosen Gewinnspiel vom GQ-Magazin gerade um einen smarten Airdryer Arete® Two 12L . Dazu füllen Sie einfach das Gewinnformular aus und sende",
    "hinweis": null,
    "gefunden": "2026-12-16",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "olight-gewinnspiel-reise-zum-hauptsitz-in-china-oder-2-000-us-dollar-b",
@@ -15487,7 +15611,7 @@
    "preis": "Aventon E-Bikes Deutschland - Instagram Gewinnspiel Dieses kostenlose Gewinnspiel von Aventon E-Bikes Deutschland läuft auf Instagram! Wer dabei die Anweisungen im Gewinnspiel-Posting befolgt, kann ein Aventon Current RE",
    "hinweis": null,
    "gefunden": "2026-12-13",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "eltern-de-disney-gewinnspiel",
@@ -15636,7 +15760,7 @@
    "preis": "DER HUND - Weihnachtsgewinnspiel Thule Dieses kostenlose Weihnachtsgewinnspiel beim Magazin DER HUND läuft in Kooperation mit Thule. Dabei geht es um 3 Thule Sets mit Geschirr und Leine. Zur Teilnahme bitte das ausgefüll",
    "hinweis": null,
    "gefunden": "2026-12-13",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "der-hund-weihnachtsgewinnspiel-thomas",
@@ -15657,7 +15781,7 @@
    "preis": "DER HUND - Weihnachtsgewinnspiel THOMAS Auch die Marke Happy Sebo beteiligt sich beim Weihnachtsgewinnspiel vom Magazin DER HUND . Verlost wird hierbei ein THOMAS Pet & Family Pro 4All Staubsauger . Zur Teilnahme am Weih",
    "hinweis": null,
    "gefunden": "2026-12-13",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "gastro-news-adventkalender-afternoon-tea-fur-zwei-gewinnen",
@@ -15957,7 +16081,7 @@
    "preis": "Bild der Frau - Wonka Gewinnspiel Die Vorstellung der Wonka Süßwarenkreationen von Ferrero bietet Anlass für dieses kostenlose Gewinnspiel bei Bild der Frau . Verlost werden dabei 2 Wonka Produktpakete inklusive Popcornm",
    "hinweis": null,
    "gefunden": "2026-12-13",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "emp-gewinnspiel-2x2-tickets-rock-am-ring-2027",
@@ -16064,7 +16188,7 @@
    "preis": "hitchecker.de - »Stolz und Vorurteil« Gewinnspiel Der Start der Miniserie »Stolz und Vorurteil« bei Netflix bietet Anlass für dieses kostenlose Gewinnspiel bei hitchecker.de . Verlost wird dabei ein Romanklassiker »Stolz",
    "hinweis": null,
    "gefunden": "2026-12-15",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "autozeitung-tolino-vision-color-gewinnspiel",
@@ -16085,7 +16209,7 @@
    "preis": "Autozeitung - tolino vision color Gewinnspiel Passend zur Vorstellung des eReaders tolino vision color läuft dieses kostenlose Gewinnspiel bei der Autozeitung . Verlost wird ein tolino vision color inklusive Eingabestift",
    "hinweis": null,
    "gefunden": "2026-12-13",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "hitchecker-de-jenseits-der-spree-gewinnspiel",
@@ -16106,7 +16230,7 @@
    "preis": "hitchecker.de - »Jenseits der Spree« Gewinnspiel Zur vorerst letzten Folge »Jenseits der Spree« im ZDF läuft dieses kostenlose Gewinnspiel bei hitchecker.de . Verlost wird eine DVD-Box »Jenseits der Spree - Staffel 5« . ",
    "hinweis": null,
    "gefunden": "2026-12-16",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "athesia-medien-gewinnspiel-romantic-suite-im-sudtiroler-hotel-gewinnen",
@@ -16150,7 +16274,7 @@
    "preis": "1x 1x Sennheiser MOMENTUM True Wireless 5, In-Ear-Kopfhörer, Farbe Denim im Wert von 299,90€. Veranstalter: Lecker, bis 13.01.2027. Lecker Gewinnspiel: Sennheiser Kopfhörer MOMENTUM True… | 12Gewinn Direkt zum Inhalt Men",
    "hinweis": null,
    "gefunden": "2026-12-13",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "cosmopolitan-sennheiser-gewinnspiel",
@@ -16171,7 +16295,7 @@
    "preis": "COSMOPOLITAN - Sennheiser Gewinnspiel Bei COSMOPOLITAN werden aktuell die Kopfhörer MOMENTUM True Wireless 5 von Sennheiser vorgestellt. Passend dazu gibt es auch ein kostenloses Gewinnspiel, bei dem man ein Paar Sennhei",
    "hinweis": null,
    "gefunden": "2026-12-15",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "hitchecker-de-mord-im-revier-ein-ruhrpott-krim-gewinnspiel",
@@ -16192,7 +16316,7 @@
    "preis": "hitchecker.de - »Mord im Revier - Ein Ruhrpott-Krim« Gewinnspiel Um die neue Krimireihe »Mord im Revier - Ein Ruhrpott-Krim« dreht sich dieses kostenlose Gewinnspiel bei hitchecker.de . Verlost wird ein Buch »Ruhrgebiet ",
    "hinweis": null,
    "gefunden": "2026-12-16",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "astrowoche-sennheiser-gewinnspiel",
@@ -16213,7 +16337,29 @@
    "preis": "Astrowoche - Sennheiser Gewinnspiel Bei Astrowoche werden aktuell die Kopfhörer MOMENTUM True Wireless 5 von Sennheiser vorgestellt. Passend dazu gibt es auch ein kostenloses Gewinnspiel, bei dem man ein Paar Sennheiser ",
    "hinweis": null,
    "gefunden": "2026-12-16",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
+  },
+  {
+   "id": "hitchecker-de-susser-die-lugen-nie-klingen-gewinnspiel",
+   "titel": "hitchecker.de - »Süßer die Lügen nie klingen« Gewinnspiel",
+   "veranstalter": "hitchecker.de",
+   "url": "https://www.hitchecker.de/tv-film/neuigkeiten/suesser-die-luegen-nie-klingen-im-zdf-herzkino.html",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-14",
+   "kategorie": "Sonstiges",
+   "land": "nur DE",
+   "ch": "nein",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "hitchecker.de - »Süßer die Lügen nie klingen« Gewinnspiel Zum Film »Süßer die Lügen nie klingen«, der im ZDF-Herzkino gezeigt wurde, läuft dieses kostenlose Gewinnspiel bei hitchecker.de . Verlost wird dabei ein Reisefüh",
+   "hinweis": null,
+   "gefunden": "2026-12-17",
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "muller-lifestyle-gewinnspiel",
@@ -16307,7 +16453,6 @@
    "titel": "Autozeitung - PICK Gewinnspiel",
    "veranstalter": "autozeitung.de",
    "url": "https://www.autozeitung.de/gewinnspiele/mit-pick-genussvolle-adventsmomente-gewinnen",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-15",
@@ -16322,7 +16467,29 @@
    "preis": "Autozeitung - PICK Gewinnspiel Um genussvolle Adventsmomente geht es bei diesem kostenlosen Gewinnspiel bei der Autozeitung . In Kooperation mit PICK werden dabei 4 PICK Genuss-Sets im Wert von jeweils etwa 83 Euro verlo",
    "hinweis": null,
    "gefunden": "2026-12-16",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
+  },
+  {
+   "id": "hitchecker-de-serien-der-woche-im-tv-gewinnspiel",
+   "titel": "hitchecker.de - Serien der Woche im TV Gewinnspiel",
+   "veranstalter": "hitchecker.de",
+   "url": "https://www.hitchecker.de/tv-film/neuigkeiten/serien-der-woche-im-tv-ab-7-dezember-2026.html",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-15",
+   "kategorie": "Technik",
+   "land": "nur DE",
+   "ch": "nein",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "hitchecker.de - Serien der Woche im TV Gewinnspiel Um die Serien der Woche im TV dreht sich dieses kostenlose Gewinnspiel bei hitchecker.de . Dabei wird eine DVD »Der Zürich-Krimi: Borchert und das bedrohte Paradies« ver",
+   "hinweis": null,
+   "gefunden": "2026-12-17",
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "cosmopolitan-weihnachtsgewinnspiel-disney-geschenkpaket-im-wert-von-35",
@@ -17280,7 +17447,7 @@
    "preis": "falstaff CH - Generali Open Gewinnspiel Bei diesem kostenlosen Gewinnspiel der Schweizer Ausgabe des Genussmagazins falstaff wird gerade ein Kurzaufenthalt zu den Generali Open in Kitzbühel für 2 Personen inklusive einer",
    "hinweis": null,
    "gefunden": "2026-12-16",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "gewinnspiel-bei-schauvorbei-3-monsterkiste-von-schmidt-spiele",
@@ -17756,7 +17923,7 @@
    "preis": "AngelSpezi - Shimano Gewinnspiel Bei diesem kostenlosen Gewinnspiel von AngelSpezi haben Sie die Chance auf eine Shimano Beastmaster XC Rolle im Wert von etwa 115 Euro. Wenn Sie an der Verlosung teilnehmen möchten, sollt",
    "hinweis": null,
    "gefunden": "2026-12-16",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "concordia-windelabo",
@@ -18607,7 +18774,7 @@
    "preis": "BRF1 - Reisequiz Gewinnspiel Jede Woche bietet der Radiosender BRF1 ein neues, aufregendes Reisequiz, das die Hörer zu einem besonderen Ziel entführt. Dieses Mal geht es dabei nach Südtirol! Denn verlost wird ein Aufenth",
    "hinweis": null,
    "gefunden": "2026-12-13",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   },
   {
    "id": "ard-sportschau-tor-des-monats-gewinnspiel",
@@ -18628,7 +18795,7 @@
    "preis": "ARD Sportschau - Tor des Monats Gewinnspiel Wählen Sie bei der ARD Sportschau das Tor des Monats und schon können Sie ein Reisemobil im Wert von etwa 50.000 Euro gewinnen. Hinweise: Das Mindestalter für die Teilnahme lie",
    "hinweis": null,
    "gefunden": "2026-12-15",
-   "aktualisiert": "2026-12-16"
+   "aktualisiert": "2026-12-17"
   }
  ]
 }
