@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-18T14:59:40.100Z",
+ "updated": "2026-12-18T20:31:07.964Z",
  "stats": {
   "12gewinn.de": {
    "gefunden": 0,
-   "sek": 1
+   "sek": 2
   },
   "alle-wettbewerbe.ch": {
    "gefunden": 156,
-   "sek": 6
+   "sek": 8
   },
   "gewinnspiele-markt.de": {
-   "gefunden": 71,
-   "sek": 9
+   "gefunden": 75,
+   "sek": 10
   },
   "alle-schweizer-wettbewerbe.ch": {
    "gefunden": 141,
    "sek": 17
   },
-  "neu": 9,
-  "total": 824,
+  "neu": 7,
+  "total": 831,
   "offenNeu": 0
  },
  "contests": [
@@ -2691,7 +2691,7 @@
    "preis": "2x Taschenbuch „Todeswald – Wo niemand dich vermisst“ von Kate Alice Marshall, Piper Verlag mit… – Veranstalter: Promi Eventfotos – bis 20.12.2026. Promi Eventfotos verlost 2 Bücher „Todeswald – Wo niemand… | 12Gewinn Di",
    "hinweis": null,
    "gefunden": "2026-12-08",
-   "aktualisiert": "2026-12-08"
+   "aktualisiert": "2026-12-18"
   },
   {
    "id": "promi-eventfotos-verlost-das-buch-unsterblich-sind-wir-jetzt",
@@ -3338,7 +3338,6 @@
    "titel": "gesundheit.com - Beurer Gewinnspiel",
    "veranstalter": "gesundheit.com",
    "url": "https://www.gesundheit.com/gewinnspiele/beurer-wl-65-zu-gewinnen",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-20",
@@ -3351,6 +3350,28 @@
    "kosten": false,
    "wert": 65,
    "preis": "gesundheit.com - Beurer Gewinnspiel Bei gesundheit.com können Sie aktuell an der Verlosung eines WL 65 Wake up+Charge Lichtweckers von Beurer im Wert von etwa 65 Euro teilnehmen. Dazu bitte zuerst registrieren bzw. einlo",
+   "hinweis": null,
+   "gefunden": "2026-12-18",
+   "aktualisiert": "2026-12-18"
+  },
+  {
+   "id": "erzgebirge-de-practical-magic-2-zauberhafte-schwestern-gewinnspiel",
+   "titel": "Erzgebirge.de - »Practical Magic 2 - Zauberhafte Schwestern« Gewinnspiel",
+   "veranstalter": "erzgebirge.de",
+   "url": "https://www.erzgebirge.de/freizeit/gewinnspiele/gewinne-eine-dvd-practical-magic-2-zauberhafte-schwestern-artikel14499355",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2026-12-20",
+   "kategorie": "Sonstiges",
+   "land": "nur DE",
+   "ch": "nein",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "Erzgebirge.de - »Practical Magic 2 - Zauberhafte Schwestern« Gewinnspiel Ab sofort gibt es »Practical Magic 2 - Zauberhafte Schwestern« fürs Heimkino! Bei Erzgebirge.de ist das Anlass für ein kostenloses Gewinnspiel, bei",
    "hinweis": null,
    "gefunden": "2026-12-18",
    "aktualisiert": "2026-12-18"
@@ -3552,7 +3573,6 @@
    "titel": "Hallo München - München Ticket Gewinnspiel",
    "veranstalter": "hallo-muenchen.de",
    "url": "https://www.hallo-muenchen.de/gewinnspiele/muenchen-ticket-weihnachts-gewinnspiel-wir-schenken-euch-live-momente-im-wert-von-150-94620632.html",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-21",
@@ -10477,6 +10497,28 @@
    "aktualisiert": "2026-12-18"
   },
   {
+   "id": "cityguide-rhein-neckar-lucky-strike-gewinnspiel",
+   "titel": "Cityguide Rhein-Neckar - »Lucky Strike« Gewinnspiel",
+   "veranstalter": "cityguide-rhein-neckar.de",
+   "url": "https://cityguide-rhein-neckar.de/lucky-strike-2/",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2026-12-24",
+   "kategorie": "Sonstiges",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "Cityguide Rhein-Neckar - »Lucky Strike« Gewinnspiel Um den Heimkinostart des Kriegsfilms »Lucky Strike« dreht sich dieses kostenlose Gewinnspiel beim Cityguide Rhein-Neckar . Dabei kann man eine DVD oder eine Blu-ray »Lu",
+   "hinweis": null,
+   "gefunden": "2026-12-18",
+   "aktualisiert": "2026-12-18"
+  },
+  {
    "id": "diebutter-smeg",
    "titel": "8 SMEG-Küchenmaschinen",
    "veranstalter": "DIE BUTTER",
@@ -10634,7 +10676,6 @@
    "titel": "BRIGITTE - Oberjoch Familux Resort Gewinnspiel",
    "veranstalter": "brigitte.de",
    "url": "https://www.brigitte.de/gewinnspiele/mit-familux-resort-oberjoch-gewinnen-14097790.html",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-25",
@@ -11316,6 +11357,28 @@
    "preis": "dm drogeriemarkt - Freche Freunde Kids Gewinnspiel Derzeit läuft beim dm drogeriemarkt ein kostenloses Gewinnspiel mit Freche Freunde Kids, bei dem 20 coocazoo Sporttaschen mit Freche Freunde Kids Snacks verlost werden. ",
    "hinweis": null,
    "gefunden": "2026-12-17",
+   "aktualisiert": "2026-12-18"
+  },
+  {
+   "id": "geniesserinnen-de-lee-gewinnspiel",
+   "titel": "geniesserinnen.de - LEE Gewinnspiel",
+   "veranstalter": "geniesserinnen.de",
+   "url": "https://www.geniesserinnen.de/das-leben-besteht-aus-duft-momenten/",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2026-12-27",
+   "kategorie": "Sonstiges",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "geniesserinnen.de - LEE Gewinnspiel Um die neuen Düfte von LEE dreht sich dieses kostenlose Gewinnspiel bei geniesserinnen.de , bei dem jetzt je ein Duft MORNING ROSE und VANILLA DUSK von LEE verlost werden. Zur Teilnahm",
+   "hinweis": null,
+   "gefunden": "2026-12-18",
    "aktualisiert": "2026-12-18"
   },
   {
@@ -13877,6 +13940,28 @@
    "aktualisiert": "2026-12-17"
   },
   {
+   "id": "mucke-und-mehr-carrie-des-satans-jungste-tochter-gewinnspiel",
+   "titel": "mucke und mehr - »Carrie - Des Satans jüngste Tochter« Gewinnspiel",
+   "veranstalter": "mucke-und-mehr.de",
+   "url": "https://www.mucke-und-mehr.de/film/film-stories/carrie-des-satans-juengste-tochter-2027/",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2026-12-31",
+   "kategorie": "Erlebnis",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "mucke und mehr - »Carrie - Des Satans jüngste Tochter« Gewinnspiel »Carrie - Des Satans jüngste Tochter« läuft am 5. Januar 2027 im Rahmen des Best of Cinema Events noch einmal im Kino. Passend dazu gibt es bei mucke und",
+   "hinweis": null,
+   "gefunden": "2026-12-18",
+   "aktualisiert": "2026-12-18"
+  },
+  {
    "id": "eatsmarter-weihnachts-gewinnspiel",
    "titel": "EatSmarter - Weihnachts-Gewinnspiel",
    "veranstalter": "eatsmarter.de",
@@ -14067,6 +14152,28 @@
    "preis": "genussmaenner.de - Klipsch Gewinnspiel In Kooperation mit Klipsch geht es bei diesem kostenlosen Gewinnspiel von genussmaenner.de gerade um einen Lautsprecherbox \"Nashville\" im Wert von etwa 129 Euro. Zur Teilnahme bitte",
    "hinweis": null,
    "gefunden": "2026-12-17",
+   "aktualisiert": "2026-12-18"
+  },
+  {
+   "id": "mucke-und-mehr-mick-flannery-gewinnspiel",
+   "titel": "mucke und mehr - Mick Flannery Gewinnspiel",
+   "veranstalter": "mucke-und-mehr.de",
+   "url": "https://www.mucke-und-mehr.de/musik/musik-stories/mick-flannery-2026-deluxe/",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-02",
+   "kategorie": "Sonstiges",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "mucke und mehr - Mick Flannery Gewinnspiel Mick Flannery hat eine Deluxe-Edition seines Doppelalbums \"The House Must Win\" veröffentlicht. Passend dazu gibt es bei mucke und mehr ein kostenloses Gewinnspiel, bei dem 2 CDs",
+   "hinweis": null,
+   "gefunden": "2026-12-18",
    "aktualisiert": "2026-12-18"
   },
   {
@@ -14759,7 +14866,6 @@
    "titel": "GLAMOUR - Freixenet Gewinnspiel",
    "veranstalter": "glamour.de",
    "url": "https://www.glamour.de/artikel/adventskalender-2026-tuerchen-8",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-08",
@@ -15033,6 +15139,28 @@
    "aktualisiert": "2026-12-18"
   },
   {
+   "id": "hitchecker-de-steirerkrimi-gewinnspiel",
+   "titel": "hitchecker.de - »Steirerkrimi« Gewinnspiel",
+   "veranstalter": "hitchecker.de",
+   "url": "https://www.hitchecker.de/tv-film/neuigkeiten/steirerbiest-erster-steirerkrimi-ohne-anna-unterberger.html",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-11",
+   "kategorie": "Sonstiges",
+   "land": "DACH",
+   "ch": "ok",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "hitchecker.de - »Steirerkrimi« Gewinnspiel Passend zu den aktuellen News zum »Steirerkrimi« läuft dieses kostenlose Gewinnspiel bei hitchecker.de , bei dem ein Reiseführer »Steiermark: Zwischen Salzkammergut und Dachstei",
+   "hinweis": null,
+   "gefunden": "2026-12-18",
+   "aktualisiert": "2026-12-18"
+  },
+  {
    "id": "autozeitung-tolino-vision-color-gewinnspiel",
    "titel": "Autozeitung - tolino vision color Gewinnspiel",
    "veranstalter": "autozeitung.de",
@@ -15186,7 +15314,6 @@
    "titel": "Autozeitung - Sennheiser Gewinnspiel",
    "veranstalter": "autozeitung.de",
    "url": "https://www.autozeitung.de/gewinnspiele/ein-weihnachtsgeschenk-fur-die-ohren",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-13",
@@ -15415,6 +15542,28 @@
    "preis": "hitchecker.de - Serien der Woche zum Streamen Gewinnspiel Zur Vorstellung der Serien der Woche zum Streamen läuft bei hitchecker.de ein kostenloses Gewinnspiel, bei dem ein Buch »Gebratener Wahnsinn - Das inoffizielle Ko",
    "hinweis": null,
    "gefunden": "2026-12-17",
+   "aktualisiert": "2026-12-18"
+  },
+  {
+   "id": "hitchecker-de-c-b-strike-staffel-7-gewinnspiel",
+   "titel": "hitchecker.de - »C.B. Strike - Staffel 7« Gewinnspiel",
+   "veranstalter": "hitchecker.de",
+   "url": "https://www.hitchecker.de/tv-film/neuigkeiten/cb-strike-start-der-siebten-staffel.html",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-16",
+   "kategorie": "Sonstiges",
+   "land": "nur DE",
+   "ch": "nein",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "hitchecker.de - »C.B. Strike - Staffel 7« Gewinnspiel Zum Start der siebten Staffel »C.B. Strike« bei WOW und Sky läuft dieses kostenlose Gewinnspiel bei hitchecker.de . Dabei wird eine DVD-Box »C.B. Strike« mit den Film",
+   "hinweis": null,
+   "gefunden": "2026-12-18",
    "aktualisiert": "2026-12-18"
   },
   {
@@ -16490,7 +16639,6 @@
    "titel": "Donna Magazin - PERLWEISS Gewinnspiel",
    "veranstalter": "funke.fun",
    "url": "https://www.funke.fun/gewinnspiele/donna/detail-18",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-02-05",
@@ -17728,7 +17876,6 @@
    "titel": "BASIC thinking - MehlMaster Gewinnspiel",
    "veranstalter": "basicthinking.de",
    "url": "https://www.basicthinking.de/blog/2026/12/13/mehldose-die-millionenidee-mehlmaster/",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": null,
@@ -17750,7 +17897,6 @@
    "titel": "HAMBURG MAGAZIN - Boris Jankowski Gewinnspiel",
    "veranstalter": "hamburg-magazin.de",
    "url": "https://www.hamburg-magazin.de/artikel/der-hamburger-kuenstler-boris-jankowski",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": null,
@@ -17772,7 +17918,6 @@
    "titel": "Hardware-Helden.de - Gewinnspiel zum 3. Advent",
    "veranstalter": "hardware-helden.de",
    "url": "https://hardware-helden.de/gewinnspiel-zum-3-advent-2026-mit-preisen-von-be-quiet-und-creative/",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": null,
