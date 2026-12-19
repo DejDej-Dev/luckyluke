@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:07:41.704Z",
+ "updated": "2026-12-19T19:50:01.432Z",
  "stats": {
   "12gewinn.de": {
    "gefunden": 0,
@@ -7,17 +7,17 @@
   },
   "alle-wettbewerbe.ch": {
    "gefunden": 154,
-   "sek": 6
+   "sek": 10
   },
   "gewinnspiele-markt.de": {
    "gefunden": 72,
-   "sek": 11
+   "sek": 12
   },
   "alle-schweizer-wettbewerbe.ch": {
    "gefunden": 141,
    "sek": 17
   },
-  "neu": 10,
+  "neu": 0,
   "total": 820,
   "offenNeu": 0
  },
@@ -2867,7 +2867,6 @@
    "titel": "BILD.de - FRITZ!Box 5690 Pro Gewinnspiel",
    "veranstalter": "bild.de",
    "url": "https://www.bild.de/service/gewinnspiel/fritz-weihnachtsgewinnspiel-ein-frohes-fest-mit-der-fritz-box-5690-pro-6b0fed1b39eb86163fa359d1",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-20",
@@ -2889,7 +2888,6 @@
    "titel": "Feinkost Dittmann - Instagram Gewinnspiel",
    "veranstalter": "instagram.com",
    "url": "https://www.instagram.com/p/Dg7gwn2F81T/",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-20",
@@ -2911,7 +2909,6 @@
    "titel": "gesundheit.com - PAEDIPROTECT Gewinnspiel",
    "veranstalter": "gesundheit.com",
    "url": "https://www.gesundheit.com/gewinnspiele/paediprotect-winter-hautpflegeset-zu-gewinnen",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-20",
@@ -3167,7 +3164,6 @@
    "titel": "Autozeitung - Tchibo Gewinnspiel",
    "veranstalter": "autozeitung.de",
    "url": "https://www.autozeitung.de/gewinnspiele/zeit-fur-gemutlichkeit-mit-tchibo",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-21",
@@ -10138,7 +10134,6 @@
    "titel": "COUCH - PURE Gewinnspiel",
    "veranstalter": "couchstyle.de",
    "url": "https://www.couchstyle.de/gewinnspiele/win-ein-pure-classic-active-im-wert-von-300-1299",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-24",
@@ -11022,7 +11017,6 @@
    "titel": "dm drogeriemarkt - FruchtBar Gewinnspiel",
    "veranstalter": "dm.de",
    "url": "https://www.dm.de/glueckskind/gewinnspiele-und-produkttests/glueckskind-gewinnspiel-fruchtbar-2971074",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-27",
@@ -13645,7 +13639,6 @@
    "titel": "Digitalradio Deutschland e.V. - Newsletter Gewinnspiel",
    "veranstalter": "dabplus.de",
    "url": "https://www.dabplus.de/newsletter/",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-31",
@@ -14415,7 +14408,6 @@
    "titel": "DER HUND - Weihnachtsgewinnspiel Happy Dog",
    "veranstalter": "derhund.de",
    "url": "https://www.derhund.de/waunachtsverlosung-happy-dog/",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-06",
@@ -14630,7 +14622,6 @@
    "titel": "GLAMOUR - Meaco Gewinnspiel",
    "veranstalter": "glamour.de",
    "url": "https://www.glamour.de/artikel/adventskalender-2026-tuerchen-9",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-09",
@@ -14908,7 +14899,6 @@
    "titel": "GQ-Magazin - Nothing Gewinnspiel",
    "veranstalter": "gq-magazin.de",
    "url": "https://www.gq-magazin.de/artikel/adventskalender-2026-tuerchen11",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-11",
