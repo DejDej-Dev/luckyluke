@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-19T19:50:01.432Z",
+ "updated": "2026-12-19T23:00:03.044Z",
  "stats": {
+  "alle-wettbewerbe.ch": {
+   "gefunden": 0,
+   "sek": 2
+  },
+  "alle-schweizer-wettbewerbe.ch": {
+   "gefunden": 0,
+   "sek": 2
+  },
   "12gewinn.de": {
    "gefunden": 0,
    "sek": 2
   },
-  "alle-wettbewerbe.ch": {
-   "gefunden": 154,
-   "sek": 10
-  },
   "gewinnspiele-markt.de": {
    "gefunden": 72,
-   "sek": 12
-  },
-  "alle-schweizer-wettbewerbe.ch": {
-   "gefunden": 141,
-   "sek": 17
+   "sek": 11
   },
   "neu": 0,
   "total": 820,
