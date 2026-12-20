@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-20T04:55:30.824Z",
+ "updated": "2026-12-20T14:31:01.108Z",
  "stats": {
-  "alle-wettbewerbe.ch": {
-   "gefunden": 0,
-   "sek": 2
-  },
-  "alle-schweizer-wettbewerbe.ch": {
-   "gefunden": 0,
-   "sek": 2
-  },
   "12gewinn.de": {
    "gefunden": 0,
    "sek": 2
   },
-  "gewinnspiele-markt.de": {
-   "gefunden": 71,
-   "sek": 11
+  "alle-wettbewerbe.ch": {
+   "gefunden": 154,
+   "sek": 7
   },
-  "neu": 0,
-  "total": 802,
+  "gewinnspiele-markt.de": {
+   "gefunden": 77,
+   "sek": 13
+  },
+  "alle-schweizer-wettbewerbe.ch": {
+   "gefunden": 141,
+   "sek": 19
+  },
+  "neu": 9,
+  "total": 811,
   "offenNeu": 0
  },
  "contests": [
@@ -1328,7 +1328,7 @@
    "preis": "Adventskalender: SayFlowers Jeden Advent werden Blumengeschenke im Wert von mindestens CHF 85.- beim SayFlowers Adventskalender 2026 verlost. Nimm jetzt gratis teil und gewinne ein schönes Geschenk. Zum wöchentlichen Adv",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "gewinnspiel-5-reisegutscheine-a-500-euro-bei-f-a-z-selection",
@@ -1372,7 +1372,7 @@
    "preis": "Adventskalender: GRILL&CHILL Versuche jede Woche dein Glück und gewinne winterliche Grill-Preise beim GRILL&CHILL Adventskalender 2026. Zur wöchentlichen Adventsverlosung Teilnahmeschluss: 20.12.2026 adventskalender wett",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "adventskalender-media-markt",
@@ -1394,7 +1394,7 @@
    "preis": "Adventskalender: Media Markt Jedes Adventswochenende gibt es 1'000 Punkte zu gewinnen, indem du das Advents-Puzzle in der myMediaMarkt App löst. Tipp: Die Teilnahme ist jeweils am Samstag und Sonntag möglich. Jetzt teiln",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "calida-gutscheine",
@@ -1438,7 +1438,7 @@
    "preis": "Vögele Reisen Adventskalender Vögele Reisen hat in diesem Jahr einen wöchentlichen Adventskalender. Gewinnen kannst du jede Woche einen Reisegutschein von Vögele Reisen und die Teilnehme ist jeweils bis zum Sonntagabend ",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "3x-einen-200-euro-wunschgutschein-gewinnen",
@@ -3028,6 +3028,28 @@
    "aktualisiert": "2026-12-20"
   },
   {
+   "id": "buchszene-sommerfrische-in-sudtirol-gewinnspiel",
+   "titel": "buchSZENE - »Sommerfrische in Südtirol« Gewinnspiel",
+   "veranstalter": "buchszene.de",
+   "url": "https://buchszene.de/sommerfrische-in-suedtirol-buchtipp/",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2026-12-22",
+   "kategorie": "Sonstiges",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "buchSZENE - »Sommerfrische in Südtirol« Gewinnspiel Um den Wohlfühlroman »Sommerfrische in Südtirol« von Kerstin Wiedemann dreht sich dieses kostenlose Gewinnspiel bei buchSZENE . Verlost werden dabei 20 Bücher »Sommerfr",
+   "hinweis": null,
+   "gefunden": "2026-12-20",
+   "aktualisiert": "2026-12-20"
+  },
+  {
    "id": "bisafans-adventskalender-switch-2",
    "titel": "Bisafans Adventskalender: Nintendo Switch 2",
    "veranstalter": "Bisafans.de",
@@ -3352,6 +3374,28 @@
    "aktualisiert": "2026-12-16"
   },
   {
+   "id": "bikeexchange-instagram-gewinnspiel",
+   "titel": "BikeExchange - Instagram Gewinnspiel",
+   "veranstalter": "instagram.com",
+   "url": "https://www.instagram.com/p/DgvOelcorzB/",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2026-12-23",
+   "kategorie": "Velo & E-Bike",
+   "land": "DACH",
+   "ch": "ok",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": 1649,
+   "preis": "BikeExchange - Instagram Gewinnspiel Auf dem Instagram-Kanal der Fahrrad-Plattform BikeExchange wird ein KROSS Esker 5.0 Gravel Bike (2026) in Größe M oder L im Wert von 1.649 Euro verlost. Zur Teilnahme ist ein Kommenta",
+   "hinweis": null,
+   "gefunden": "2026-12-20",
+   "aktualisiert": "2026-12-20"
+  },
+  {
    "id": "a-rosa-adventskalender-2026",
    "titel": "A-ROSA Adventskalender: Hotelgutscheine",
    "veranstalter": "A-ROSA",
@@ -3389,7 +3433,7 @@
    "preis": "Täglich Mode/Beauty",
    "hinweis": null,
    "gefunden": "2026-12-05",
-   "aktualisiert": "2026-12-19",
+   "aktualisiert": "2026-12-20",
    "detail": "https://www.alle-schweizer-wettbewerbe.ch/annabelle-adventskalender/"
   },
   {
@@ -3410,7 +3454,7 @@
    "preis": null,
    "hinweis": "Wöchentlich neu; Bedingungen schliessen automatische Teilnahmen aus – selbst absenden",
    "gefunden": "2026-12-05",
-   "aktualisiert": "2026-12-19",
+   "aktualisiert": "2026-12-20",
    "detail": "https://alle-wettbewerbe.ch/adventskalender-beldona/"
   },
   {
@@ -3732,7 +3776,7 @@
    "preis": null,
    "hinweis": null,
    "gefunden": "2026-12-05",
-   "aktualisiert": "2026-12-19",
+   "aktualisiert": "2026-12-20",
    "detail": "https://alle-wettbewerbe.ch/adventskalender-engadin/"
   },
   {
@@ -3934,7 +3978,7 @@
    "preis": null,
    "hinweis": null,
    "gefunden": "2026-12-05",
-   "aktualisiert": "2026-12-19",
+   "aktualisiert": "2026-12-20",
    "detail": "https://www.alle-schweizer-wettbewerbe.ch/seedi-adventskalender/"
   },
   {
@@ -4206,7 +4250,7 @@
    "preis": "Adventskalender: Excellence Hinter den 24 Türchen des Excellence Adventskalenders verbergen sich wechselnde Angebote und Tagespreise wie Reisegutscheine, Gourmet-Pakete oder Flussreisen. Zusätzlich sind alle Teilnehmende",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "sz-adventskalender-2026-der-sachsischen-zeitung-mit-taglichen-gewinnch",
@@ -4250,7 +4294,7 @@
    "preis": "Adventskalender: Lehner Versand Ein bunter Mix aus Verlosungen und Aktionen erwartet dich vom 1. bis zum 24. Dezember im Lehner Versand Adventskalender . Zum Adventskalender Teilnahmeschluss: 24.12.2026 adventskalender w",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "newhome-adventskalender",
@@ -4272,7 +4316,7 @@
    "preis": "newhome Adventskalender Dieses Jahr hat newhome wieder einen digitalen Adventskalender Wettbewerb mit 24 Türli. Gewinne den jeweiligen Tagespreis oder ergattere dir mit etwas Glück den Hauptgewinn, ein iPhone 18 Pro von ",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "aja-adventskalender-2026-turchen-offnen-und-taglich-gewinnen",
@@ -4338,7 +4382,7 @@
    "preis": "Adventskalender: CHRIST Auch dieses Jahr erwarten dich beim CHRIST Uhren & Schmuck Adventskalender attraktiven Gewinne. Ab dem 1. Dezember 2026 öffnet sich jeden Tag ein neues Türchen mit der Chance auf tolle Preise. Zum",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "ravensburger-adventskalender-2026",
@@ -4425,7 +4469,7 @@
    "preis": "St.Galler Kantonalbank Adventskalender Auch der Adventskalender der St.Galler Kantonalbank ist dieses Jahr wieder prall gefüllt mit tollen Preisen . Öffne täglich ein Türchen und gewinne mit ein wenig Glück einen davon. ",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "cityguide-rhein-neckar-queenz-of-piano-gewinnspiel",
@@ -4490,7 +4534,7 @@
    "preis": "Adventskalender: BLS Beim digitalen BLS-Adventskalender öffnet sich vom 1. bis 24. Dezember täglich ein neues Türchen mit Gewinnchancen rund um Mobilität und regionale Ausflüge. Zu gewinnen gibt es unter anderem Wellness",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "adventskalender-vinum",
@@ -4556,7 +4600,7 @@
    "preis": "Adventskalender: Bergzeit Beim Online-Adventskalender von Bergzeit wartet vom 1. bis 24. Dezember täglich ein neues Türchen voller Outdoor-Überraschungen auf Bergsport-Fans. Gewinne hochwertige Outdoor-Ausrüstung für dei",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "christian-uhren-schmuck-adventskalender",
@@ -4578,7 +4622,7 @@
    "preis": "Christian Uhren Schmuck Adventskalender Beim digitalen Online Adventskalender von CHRISTIAN Uhren Schmuck verbirgt sich hinter jedem der 24 Türchen eine Uhr oder ein Schmuckstück im Gesamtwert von CHF 30'000.-. Tipp: Mel",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "adventskalender-graubunden",
@@ -4600,7 +4644,7 @@
    "preis": "Adventskalender: Graubünden Lust, ein Erlebnis im Kanton Graubünden zu gewinnen? Dann öffne im Dezember wieder täglich ein Türchen vom Graubünden Adventskalender . Zum Adventskalender Teilnahmeschluss: 24.12.2026 advents",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "adventskalender-erwin-muller",
@@ -4622,7 +4666,7 @@
    "preis": "Adventskalender: Erwin Müller Sporadisch gibt es beim Erwin Müller Adventskalender auch im Dezember 2026 wieder Einkaufsgutscheine und schöne Dinge für dein Zuhause zu gewinnen. Ob wohl heute ein Gewinn auf dich wartet? ",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "adventskalender-tchibo",
@@ -4644,7 +4688,7 @@
    "preis": "Adventskalender: Tchibo Viel mehr als nur Kaffee: Im Tchibo Online Adventskalender findest du Angebote und sporadisch auch tolle Gewinne. Zum Adventskalender Teilnahmeschluss: 24.12.2026 adventskalender wettbewerbe haush",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "the-chic-advocate-adventskalender",
@@ -4710,7 +4754,7 @@
    "preis": "Adventskalender: falstaff Öffne jeden Tag ein Türchen beim falstaff Adventskalender 2026 und lass‘ dich von den grosszügigen Gewinnen verzaubern. Tipp: Du kannst verpasste Türchen 7 Tage lang nachholen, sie bleiben länge",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "lux-revue-adventskalender",
@@ -4776,7 +4820,7 @@
    "preis": "Adventskalender: Coop Pronto Im Coop Pronto Weihnachtszauber erwarten dich 24 Tage voller Überraschungen! Gewinne ein iPhone 18 Pro, eine Sony PlayStation 5 Pro 2000 GB, eine DJI Mini 5 Pro Fly More Combo, einen Dyson Mu",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "bwegt-adventskalender-taglich-gewinnchance-auf-tickets-und-gutscheine",
@@ -4842,7 +4886,7 @@
    "preis": "PC Tipp Adventskalender Auch in diesem Jahr gibt es bei PC Tipp wieder einen Adventskalender. Während 24 Tagen hast du die Chance, einen von vielen tollen Preisen zum Thema Elektronik und Computer zu gewinnen. Am 1. Deze",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "appenzeller-adventskalender",
@@ -4864,7 +4908,7 @@
    "preis": "Appenzeller Adventskalender Auch in diesem Jahr hast du beim Online Adventskalender von Appenzeller® Käse die Chance, tolle Preise zu gewinnen . Einfach täglich ein Türli aufmachen und mit etwas Glück einen der vielen at",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "sky-adventskalender",
@@ -5061,7 +5105,7 @@
    "preis": "OBI Adventskalender Beim diesjährigen OBI Adventskalender warten vom 1. bis 24. Dezember 2026 jeden Tag feierliche Gewinne auf dich. Jetzt täglich ein Türchen öffnen und gewinnen. Am 1. Dezember geht's los. ✓ Zum Advents",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "toom-adventskalender-2026-gewachshaus-e-bike-und-werkzeuge-gewinnen",
@@ -5105,7 +5149,7 @@
    "preis": "Adventskalender: ITS Coop Travel Bei der ITS Coop Travel Adventsverlosung gibt es diese Woche einen Reisegutschein für deine nächsten Ferien und ein Badeferien-Set zu gewinnen. Jeden Adventssonntag folgt eine weitere Ver",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "mein-schiff-adventskalender-2026-taglich-gewinne-gewinnen",
@@ -5149,7 +5193,7 @@
    "preis": "Adventskalender: Glarnerland Dieser Kalender startet heute: Vom 1. Adventssonntag bis zum 24. Dezember gibt es beim Glarnerland Adventskalender täglich einen attraktiver Preis der lokalen Freizeitanbieter, Gaumenfreudenb",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "brunos-adventskalender",
@@ -5171,7 +5215,7 @@
    "preis": "Brunos Adventskalender Der Brunos Adventskalender ist auch dieses Jahr wieder prall gefüllt. Ab dem 1. Dezember kannst du jeden Tag ein Türchen öffnen und insgesamt 24 attraktive Preise gewinnen . Viel Glück. ✓ Zum Adven",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "ovb-adventskalender-2026-taglich-weihnachtsgeschenke-gewinnen",
@@ -5237,7 +5281,7 @@
    "preis": "Adventskalender: GO-IN Auch dieses Jahr versüsst dir der GO-IN Adventskalender die Weihnachtszeit mit attraktiven Geschenken für Sportbegeisterte. Jeden Tag kannst du Bekleidung und Sportartikel von verschiedensten Sport",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "blick-adventskalender",
@@ -5259,7 +5303,7 @@
    "preis": "Blick Adventskalender Beim Blick Adventskalender kannst du auch dieses Jahr wieder täglich mitmachen und viele tolle Preise gewinnen. Um welche Gewinne es sich in diesem Jahr handelt, erfährst du am jeweiligen Tag, wenn ",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "gutscheinbuch-adventskalender-2026-handtasche-und-mehr-gewinnen",
@@ -5413,7 +5457,7 @@
    "preis": "Adventskalender: Schweizer Wanderwege BREAKING NEWS: Die Verlosungen haben bereits gestartet! 24 Törli reichten dieses Jahr nicht aus – es sind schlicht zu viele Gewinne vorhanden! Klicke dich durch den Schweizer Wanderw",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "i-love-bern-adventskalender",
@@ -5501,7 +5545,7 @@
    "preis": "Adventskalender: Tamina Therme Preise im Gesamtwert von rund CHF 3'000.- warten im Tamina Therme Adventskalender darauf, von dir gewonnen zu werden. Öffne jetzt das heutige Türchen! Zum Adventskalender Teilnahmeschluss: ",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "holidaycheck-adventskalender",
@@ -5523,7 +5567,7 @@
    "preis": "HolidayCheck Adventskalender Jeden Tag die Chance auf eine Traumreise! Da hat selbst unser Weihnachtsmann nicht lange gefackelt und sich vom Nordpol verabschiedet. Begleite ihn jetzt auf seinen Reisen: Öffne täglich ein ",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "rhein-zeitung-adventskalender-vw-id-cross-e-bike-und-kreuzfahrt-gewinn",
@@ -5610,7 +5654,7 @@
    "preis": "Adventskalender: amag Vier Weihnachtsgewinnspiele erwarten dich beim amag Adventskalender 2026 . Spiele täglich mit und gewinne einen der grossartigen Wochenpreise. Zum Adventskalender Teilnahmeschluss: 24.12.2026 advent",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "electrolux-adventskalender",
@@ -5719,7 +5763,7 @@
    "preis": "Adventskalender: Hessnatur Jetzt schon anmelden und keine Gewinnchance verpassen! Der Hessnatur Online-Adventskalender ist im Dezember 2026 mit über 230 Gewinnen im Gesamtwert von mehr als CHF 18'000.- gefüllt. Zum Adven",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "otto-s-adventskalender",
@@ -5741,7 +5785,7 @@
    "preis": "OTTO'S Adventskalender Auch dieses Jahr hast du beim OTTO'S-Adventskalender wieder die Chance, bis Weihnachten täglich ein neues Adventskalendertürchen zu öffnen und Preise im Gesamtwert von CHF 30'000.- zu gewinnen. Ein",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "wintertraume-und-stockli-ski",
@@ -5763,7 +5807,7 @@
    "preis": "Winterträume und Stöckli Ski gewinnen Mach mit beim Weihnachtswettbewerb von Lindt und gewinne 3 x ein Paar Stöckli Ski nach Wahl , inkl. Bindung und Skistöcken, und weitere attraktive Preise wie Lindt Schokolade, ein Ca",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "quickline-adventskalender",
@@ -5785,7 +5829,7 @@
    "preis": "Quickline Adventskalender In diesem Jahr hat der Quickline Adventskalender 24 Türchen mit unglaublichen Preisen. Vom 1. bis 24. Dezember hast du jeden Tag eine neue Gewinnchance , von Technik-Highlights über besondere Er",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "adventskalender-ticketcorner",
@@ -5807,7 +5851,7 @@
    "preis": "Adventskalender: Ticketcorner Was wohl im heutigen Türchen versteckt sein könnte? Im Ticketcorner Adventskalender gibt es bis zum 24. Dezember jeden Tag attraktive Gewinne zu entdecken. Zum Adventskalender Teilnahmeschlu",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "weihnachtswettbewerb-wunscherfullung",
@@ -5851,7 +5895,7 @@
    "preis": "Adventskalender: Thurgau Hinter den täglichen Türchen des Thurgauer Adventskalenders 2026 verbergen sich besondere Erlebnisse – regional, authentisch und mit Herz ausgewählt. Zum Adventskalender Teilnahmeschluss: 24.12.2",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "baselland-tourismus-adventskalender",
@@ -5873,7 +5917,7 @@
    "preis": "Baselland Tourismus Adventskalender Mache mit beim digitalen Adventskalender von Baselland Tourismus und gewinne vom 1. – 24. Dezember 2026 täglich einen tollen Preis. ✓ Zum Adventskalender Teilnahmeschluss ist der 24.12",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "adventskalender-loeb",
@@ -5961,7 +6005,7 @@
    "preis": "Adelboden Lenk & Kandersteg Adventskalender Der Online Adventskalender der Region Adelboden Lenk und Kandersteg öffnet auch in diesem Jahr wieder seine Türchen für dich. Dahinter verbergen sich wundervolle Überraschungen",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "hev-schweiz-adventskalender",
@@ -5983,7 +6027,7 @@
    "preis": "HEV Schweiz Adventskalender Alle Jahre wider heisst es auch beim Hauseigentümerverband Schweiz. Öffne täglich ein neues Türchen beim HEV Schweiz Adventskalender und gewinne einen der insgesamt 24 Preise. Der Kalender sta",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "teufel-adventskalender",
@@ -6049,7 +6093,7 @@
    "preis": "Yamaha Adventskalender Auch im Jahr 2026 ist der digitale Adventskalender von Yamaha wieder prall gefüllt mit attraktiven Preisen. Was es genau zu gewinnen gibt, erfährst du am jeweiligen Tag. Viel Glück. ✓ Zum Adventska",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "vedia-adventskalender",
@@ -6093,7 +6137,7 @@
    "preis": "Zug Tourismus Adventskalender Auch in diesem Jahr ist Zug Tourismus wieder mit einem digitalen Adventskalender dabei. Zu gewinnen gibt es tolle Preise. Was genau, findest du an den entsprechenden Tagen heraus. Am 1. Deze",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "aew-adventskalender",
@@ -6115,7 +6159,7 @@
    "preis": "AEW Adventskalender Im digitalen Adventskalender von AEW wartet jeden Tag ein Gewinn aus dem schönen Kanton Aargau auf dich. Mache täglich mit und wer weiss. Eventuell gewinnst du ja einen der vielen tollen Preise. ✓ Zum",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "interdiscount-adventskalender",
@@ -6181,7 +6225,7 @@
    "preis": "SKV Adventskalender Der Adventskalender vom schweizerischen Kaderverband ist da und mit ihm jede Adventswoche tolle Gewinne . Verlost werden ein Apple iPhone 18 Pro und diverse Gutscheine der Migros, IKEA, Manor, Galaxus",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "games-ch-adventskalender",
@@ -6401,7 +6445,7 @@
    "preis": "graubündenVIVA Adventskalender Auch der Verein graubündenVIVA hat auch dieses Jahr wieder einen tollen Adventskalender Wettbewerb mit 24 Preisen voller Bündner Highlights. Mach täglich mit und finde heraus, was es jeweil",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "alle-schweizer-wettbewerbe-adventskalender",
@@ -6555,7 +6599,7 @@
    "preis": "Wallis Promotion Adventskalender Auch dieses Jahr hast du beim traditionellen Adventskalender von Valais/Wallis Promotion die Chance, während 24 Tagen im Dezember 24 attraktive Preise aus dem Wallis zu gewinnen. Viel Glü",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "adventskalender-twerenbold",
@@ -6577,7 +6621,7 @@
    "preis": "Adventskalender: Twerenbold Was es im Twerenbold Adventskalender 2026 zu gewinnen geben wird, ist noch geheim. Einkaufsgutscheine? Reisegutscheine? Was jedoch klar ist: Es lohnt sich, ab dem 1. Dezember wieder täglich ei",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "tierwelt-adventskalender",
@@ -6731,7 +6775,7 @@
    "preis": "Bernerland Bank Adventskalender Beim diesjährigen Adventskalender Wettbewerb der Bernerland Bank AG werden vom 1. bis 24. Dezember insgesamt 28 Preise mit einem Gesamtwert von mehr als CHF 5'600.- verlost. Am 1. Dezember",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "bellinzona-e-valli-adventskalender",
@@ -6797,7 +6841,7 @@
    "preis": "Liechtenstein Adventskalender Vom 1. bis 24. Dezember kannst du beim digitalen online Adventskalender von Liechtenstein Marketing täglich attraktive Preise und Überraschungen aus dem Fürstentum gewinnen. Pünkltich am 1. ",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "schuler-wein-adventskalender",
@@ -9780,7 +9824,7 @@
    "preis": null,
    "hinweis": null,
    "gefunden": "2026-12-05",
-   "aktualisiert": "2026-12-19",
+   "aktualisiert": "2026-12-20",
    "detail": "https://alle-wettbewerbe.ch/wettbewerb-kuechenmaschine-2/"
   },
   {
@@ -9803,7 +9847,7 @@
    "preis": "Adventskalender: Stilpalast 25 mal tolle Gewinne für Sie & Ihn: Der Adventskalender von Stilpalast versüsst dir die Wartezeit bis zum Weihnachtsfest mit täglich zauberhaften Preisen wie High-Tech-Gadgets, Beauty-Produkte",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "gaultmillau-adventskalender",
@@ -9825,7 +9869,7 @@
    "preis": "GaultMillau Adventskalender GaultMillau hat auch in diesem Jahr wieder einen Adventskalender mit 25 Türli. Pünklich am 1. Dezember geht's los. Auch dieses Jahr gibt es wieder tolle Wochenenden , Übernachtungen, Aufenthal",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "walder-adventsverlosung",
@@ -9847,7 +9891,7 @@
    "preis": "Walder Adventsverlosung Mach mit bei der grossen Adventsverlosung von Walder Schuhe und gewinne mit ein wenig Glück eine Auszeit für zwei Personen im Romantik Hotel Bären in einer stilvoll eingerichteten Romantik Suite m",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "brisant-adventskalender-gewinnspiel-uberraschungspakete-gewinnen",
@@ -9994,7 +10038,7 @@
    "preis": null,
    "hinweis": "Konto nötig; AGB verbieten automatisierte Anmeldung – selbst absenden",
    "gefunden": "2026-12-05",
-   "aktualisiert": "2026-12-19",
+   "aktualisiert": "2026-12-20",
    "detail": "https://www.alle-schweizer-wettbewerbe.ch/20min-adventskalender/"
   },
   {
@@ -10280,7 +10324,7 @@
    "preis": "Auszeit im Romantik Hotel Bären gewinnen Beim aktuellen Gewinnspiel von shoppingguide.ch wird eine romantische Auszeit im Hotel Bären Dürrenroth mit zwei Nächten für zwei Personen in der Romantik-Suite, plus einem 3-Gang",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "welt-adventskalender-adventsratsel-mit-flusskreuzfahrt-gewinnen",
@@ -11534,7 +11578,7 @@
    "preis": null,
    "hinweis": null,
    "gefunden": "2026-12-05",
-   "aktualisiert": "2026-12-19",
+   "aktualisiert": "2026-12-20",
    "detail": "https://alle-wettbewerbe.ch/gewinnspiel-goodyear-reifen/"
   },
   {
@@ -11723,7 +11767,7 @@
    "preis": "Denner Weihnachts-Wettbewerb Beim Adventswettbewerb von Denner kannst du ein Apple iPhone 18 Pro im Wert von CHF 1'199.-, 50 x eine Denner Geschenkkarte , Migrol Geschenkkarten im Wert von jeweils CHF 50.- und Eishockey ",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "gewinne-einen-winter-lang-gratis-heizol",
@@ -11745,7 +11789,7 @@
    "preis": "Gewinne einen Winter lang gratis Heizöl Einen Winter lang gratis Heizen . Genau diesen Preis kannst du beim aktuellen Gewinnspiel von Landi gewinnen. Beantworte eine einfache Frage zum Thema Heizmethode und schon bist du",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "hitchecker-de-amore-mio-niemand-ist-wie-du-gewinnspiel",
@@ -11831,7 +11875,7 @@
    "preis": "Skiticket-Gutscheine gewinnen Egal ob zum Skifahrern, Snowboarden oder ob du sonst einen tollen Tag in den Bergen verbringen möchtest. Carte Blanche verlost aktuell 4 x 2 Skiticket-Gutscheine im Wert von jeweils CHF 100.",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "adventskalender-swiss-casinos",
@@ -11853,7 +11897,7 @@
    "preis": "Adventskalender: Swiss Casinos 31 Tage, 31 Türchen, 31 Chancen auf festliche Überraschungen: Der diesjährige Swiss Casinos Adventskalender verspricht bis zu Silvester täglich Spannung! Zum Adventskalender Teilnahmeschlus",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "verlosung-kinderwagen-tripp-trapp",
@@ -12029,7 +12073,7 @@
    "preis": "Verlosung: Luxusaufenthalt Die Import Parfumerie verlost Luxus- und Wohlfühlmomente im exklusiven Parkhotel Vitznau im Wert von CHF 500.-. Gratis eintragen & gewinnen Teilnahmeschluss: 31.12.2026 wellness reisen partner ",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "tui-reisegutschein",
@@ -12182,7 +12226,7 @@
    "preis": "Wettbewerb: Cube Aletsch Beim familia Wettbewerb wird eine Nacht im Cube Aletsch (Million Stars Hotel) inkl. Zuganreise für zwei Personen verlost. Weiter gibt es leckere Snackpakete zu gewinnen. Jetzt mitmachen & gewinne",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "verlosung-haushaltsgerate",
@@ -12248,7 +12292,7 @@
    "preis": "Gewinnspiel: INTERSPORT Card Gewinne eine CHF 250.- Geschenkkarte von INTERSPORT und gönne dir online oder beim Fachhändler eine neue Sportausrüstung. Jetzt gratis teilnehmen Teilnahmeschluss: 31.12.2026 gutscheine sport",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "verlosung-reka-feriengutschein",
@@ -12270,7 +12314,7 @@
    "preis": "Verlosung: Reka-Feriengutschein Moderne Ferienwohnungen, Spielplätze, Wasserplausch im Hallen- oder Freibad und ganz viele Freizeitmöglichkeiten: Beim Freche Freunde Wettbewerb wird 3x ein CHF 1'000.- Gutschein für Reka-",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "wochenende-im-baumhaus",
@@ -13268,6 +13312,50 @@
    "aktualisiert": "2026-12-20"
   },
   {
+   "id": "alternate-newsletter-gewinnspiel",
+   "titel": "Alternate - Newsletter Gewinnspiel",
+   "veranstalter": "alternate.de",
+   "url": "https://www.alternate.de/Newsletter",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2026-12-31",
+   "kategorie": "Sonstiges",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": true,
+   "kosten": false,
+   "wert": null,
+   "preis": "Alternate - Newsletter Gewinnspiel Bei Alternate läuft ein Newsletter Gewinnspiel, bei dem im Dezember 2026 ein Wacom MovinkPad verlost wird. Dazu bitte einfach den kostenlosen Newsletter abonnieren. Hinweis: Das Mindest",
+   "hinweis": null,
+   "gefunden": "2026-12-20",
+   "aktualisiert": "2026-12-20"
+  },
+  {
+   "id": "comte-kochbucher-gewinnspiel",
+   "titel": "COMTÉ - Kochbücher Gewinnspiel",
+   "veranstalter": "comte.de",
+   "url": "https://comte.de/comte-puzzle-2026/",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2026-12-31",
+   "kategorie": "Velo & E-Bike",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": 3000,
+   "preis": "COMTÉ - Kochbücher Gewinnspiel Wer bei COMTÉ das Puzzle in 60 Sekunden löst hat monatlich die Chance, eines von 3 Kochbüchern zu gewinnen. Am Ende des Jahres wird unter allen Teilnehmenden ein E-Mountainbike im Wert von ",
+   "hinweis": null,
+   "gefunden": "2026-12-20",
+   "aktualisiert": "2026-12-20"
+  },
+  {
    "id": "eatsmarter-weihnachts-gewinnspiel",
    "titel": "EatSmarter - Weihnachts-Gewinnspiel",
    "veranstalter": "eatsmarter.de",
@@ -14164,7 +14252,7 @@
    "preis": "5 Nächte im Familotel gewinnen Das ElternMagazin Fritz+Fränzi verlost aktuell fünf Nächte für deine ganze Familie im Familotel Feldberger Hof. Das All-Inklusive-Programm «Premium» ist im Preis inbegriffen. ✓ Zum gratis W",
    "hinweis": null,
    "gefunden": "2026-12-08",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "hitchecker-de-serien-der-woche-zum-streamen-gewinnspiel",
@@ -14719,6 +14807,28 @@
    "aktualisiert": "2026-12-20"
   },
   {
+   "id": "astrowoche-medisana-gewinnspiel",
+   "titel": "Astrowoche - medisana Gewinnspiel",
+   "veranstalter": "astrowoche.de",
+   "url": "https://www.astrowoche.de/gewinnspiele/4x-medisana-warme-wohlfuhlpaket-gewinnen",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-14",
+   "kategorie": "Sonstiges",
+   "land": "nur DE",
+   "ch": "nein",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "Astrowoche - medisana Gewinnspiel Warme Wohlfühlmomente an kalten Tagen verspricht dieses kostenlose Gewinnspiel bei Astrowoche ! Verlost werden nämlich 4 medisana Wärme-Wohlfühlpakete mit Fußwärmer und Heizkissen. Zur T",
+   "hinweis": null,
+   "gefunden": "2026-12-20",
+   "aktualisiert": "2026-12-20"
+  },
+  {
    "id": "muller-lifestyle-gewinnspiel",
    "titel": "MÜLLER - Lifestyle Gewinnspiel",
    "veranstalter": "mueller.de",
@@ -14866,6 +14976,28 @@
    "preis": "hitchecker.de - »Weekend In Taipei« Gewinnspiel Zur Free-TV-Premiere von »Weekend In Taipei«, der im ZDF-Montagskino gezeigt wurde, läuft dieses kostenlose Gewinnspiel bei hitchecker.de . Verlost wird dabei eine DVD »Wee",
    "hinweis": null,
    "gefunden": "2026-12-17",
+   "aktualisiert": "2026-12-20"
+  },
+  {
+   "id": "aok-bremen-bremerhaven-sv-werder-bremen-gewinnspiel",
+   "titel": "AOK Bremen/Bremerhaven - SV Werder Bremen Gewinnspiel",
+   "veranstalter": "aok.de",
+   "url": "https://www.aok.de/pk/bremen/gewinnspiel-werder-freiburg/",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-15",
+   "kategorie": "Erlebnis",
+   "land": "nur DE",
+   "ch": "nein",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "AOK Bremen/Bremerhaven - SV Werder Bremen Gewinnspiel Die AOK Bremen/Bremerhaven veranstaltet gerade ein kostenloses Gewinnspiel, bei dem 2 Tickets für das Spiel des SV Werder gegen Freiburg am 22. Januar 2027 verlost we",
+   "hinweis": null,
+   "gefunden": "2026-12-20",
    "aktualisiert": "2026-12-20"
   },
   {
@@ -15523,6 +15655,28 @@
    "aktualisiert": "2026-12-13"
   },
   {
+   "id": "cosmopolitan-honor-gewinnspiel",
+   "titel": "COSMOPOLITAN - HONOR Gewinnspiel",
+   "veranstalter": "cosmopolitan.de",
+   "url": "https://www.cosmopolitan.de/gewinnspiele/gewinne-die-premium-smartwatch-honor-watch-6-pro",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-28",
+   "kategorie": "Uhren & Schmuck",
+   "land": "nur DE",
+   "ch": "nein",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": 250,
+   "preis": "COSMOPOLITAN - HONOR Gewinnspiel Anlässlich der Vorstellung der Premium-Smartwatch HONOR Watch 6 Pro bei COSMOPOLITAN gibt es auch ein kostenloses Gewinnspiel. Dabei wird die HONOR Watch 6 Pro im Wert von etwa 250 Euro v",
+   "hinweis": null,
+   "gefunden": "2026-12-20",
+   "aktualisiert": "2026-12-20"
+  },
+  {
    "id": "arte-gewinnspiel-2-tickets-fur-die-portrats-ausstellung-in-berlin",
    "titel": "ARTE-Gewinnspiel: 2 Tickets für die Porträts-Ausstellung in Berlin",
    "veranstalter": "arte.tv",
@@ -16022,6 +16176,28 @@
    "aktualisiert": "2026-12-20"
   },
   {
+   "id": "4p-perlweiss-gewinnspiel",
+   "titel": "4P - PERLWEISS Gewinnspiel",
+   "veranstalter": "funke.fun",
+   "url": "https://www.funke.fun/gewinnspiele/4p/detail-16",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-02-05",
+   "kategorie": "Sonstiges",
+   "land": "nur DE",
+   "ch": "nein",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": 50,
+   "preis": "4P - PERLWEISS Gewinnspiel Anlass für dieses kostenlose Gewinnspiel bei 4P bietet das 50. Jubiläum von PERLWEISS. Dabei werden jetzt 5 dm-Gutscheine im Wert von jeweils 50 Euro inklusive PERLWEISS Produktpaket verlost. B",
+   "hinweis": null,
+   "gefunden": "2026-12-20",
+   "aktualisiert": "2026-12-20"
+  },
+  {
    "id": "greenlifestyle-die-gute-schokolade-gewinnspiel",
    "titel": "greenLIFESTYLE - Die gute Schokolade Gewinnspiel",
    "veranstalter": "green-lifestyle-magazin.de",
@@ -16167,7 +16343,7 @@
    "preis": null,
    "hinweis": "Mehrfachteilnahme erlaubt",
    "gefunden": "2026-12-05",
-   "aktualisiert": "2026-12-19",
+   "aktualisiert": "2026-12-20",
    "detail": "https://alle-wettbewerbe.ch/verlosung-globetrotter-reise/"
   },
   {
@@ -16580,7 +16756,7 @@
    "preis": "Adventskalender: mycasino 24 Tage lang exklusive Bonus-Überraschungen: Das ist der mycasino Adventskalender 202 6. Zum Adventskalender Teilnahmeschluss: 24.12.2026 adventskalender wettbewerbe bargeld partner wettbewerbe",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-19"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "hamburg-magazin-mangala-chai-gewinnspiel",
@@ -17150,7 +17326,7 @@
    "preis": "Amazon.de - Last-Minute-Angebote [werbung] Entdecken Sie jetzt aktuelle und befristete Angebote sowie Last-Minute-Geschenke mit Same-Day-Delivery bei Amazon.de! Modus: Einmalig",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
+   "aktualisiert": "2026-12-20"
   },
   {
    "id": "amazon-de-aktuelle-angebote-werbung",
@@ -17298,6 +17474,28 @@
    "preis": "Hardware-Helden.de - Gewinnspiel zum 3. Advent Zum dritten Advents läuft bei Hardware-Helden.de ein kostenloses Gewinnspiel. Wer dabei die gestellten Preisfragen beantwortet und das Gewinnformular ausfüllt und absendet, ",
    "hinweis": null,
    "gefunden": "2026-12-18",
+   "aktualisiert": "2026-12-20"
+  },
+  {
+   "id": "basic-thinking-iceq-gewinnspiel",
+   "titel": "BASIC thinking - IceQ Gewinnspiel",
+   "veranstalter": "basicthinking.de",
+   "url": "https://www.basicthinking.de/blog/2026/12/13/eiswuerfelformen-millionenidee-9-iceq/",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": null,
+   "kategorie": "Uhren & Schmuck",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": true,
+   "kosten": false,
+   "wert": null,
+   "preis": "BASIC thinking - IceQ Gewinnspiel In der SAT.1-Gründershow »Die Millionenidee mit Ralf Dümmel« wurden die Eiswürfelformen von IceQ vorgestellt. Bei BASIC thinking bietet dies Anlass für ein kostenloses Gewinnspiel, bei d",
+   "hinweis": null,
+   "gefunden": "2026-12-20",
    "aktualisiert": "2026-12-20"
   }
  ]
