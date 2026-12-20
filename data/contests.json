@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:31:01.108Z",
+ "updated": "2026-12-20T20:01:54.821Z",
  "stats": {
   "12gewinn.de": {
    "gefunden": 0,
@@ -7,18 +7,18 @@
   },
   "alle-wettbewerbe.ch": {
    "gefunden": 154,
-   "sek": 7
+   "sek": 6
   },
   "gewinnspiele-markt.de": {
    "gefunden": 77,
-   "sek": 13
+   "sek": 10
   },
   "alle-schweizer-wettbewerbe.ch": {
    "gefunden": 141,
-   "sek": 19
+   "sek": 21
   },
-  "neu": 9,
-  "total": 811,
+  "neu": 1,
+  "total": 812,
   "offenNeu": 0
  },
  "contests": [
@@ -3032,7 +3032,6 @@
    "titel": "buchSZENE - »Sommerfrische in Südtirol« Gewinnspiel",
    "veranstalter": "buchszene.de",
    "url": "https://buchszene.de/sommerfrische-in-suedtirol-buchtipp/",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-22",
@@ -3378,7 +3377,6 @@
    "titel": "BikeExchange - Instagram Gewinnspiel",
    "veranstalter": "instagram.com",
    "url": "https://www.instagram.com/p/DgvOelcorzB/",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-23",
@@ -13316,7 +13314,6 @@
    "titel": "Alternate - Newsletter Gewinnspiel",
    "veranstalter": "alternate.de",
    "url": "https://www.alternate.de/Newsletter",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-31",
@@ -13338,7 +13335,6 @@
    "titel": "COMTÉ - Kochbücher Gewinnspiel",
    "veranstalter": "comte.de",
    "url": "https://comte.de/comte-puzzle-2026/",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-31",
@@ -13351,6 +13347,28 @@
    "kosten": false,
    "wert": 3000,
    "preis": "COMTÉ - Kochbücher Gewinnspiel Wer bei COMTÉ das Puzzle in 60 Sekunden löst hat monatlich die Chance, eines von 3 Kochbüchern zu gewinnen. Am Ende des Jahres wird unter allen Teilnehmenden ein E-Mountainbike im Wert von ",
+   "hinweis": null,
+   "gefunden": "2026-12-20",
+   "aktualisiert": "2026-12-20"
+  },
+  {
+   "id": "gewinne-reka-feriendorf-gutscheine",
+   "titel": "Gewinne Reka-Feriendorf Gutscheine",
+   "veranstalter": "frechefreunde.ch",
+   "url": "https://frechefreunde.ch/reka-de/",
+   "detail": "https://www.alle-schweizer-wettbewerbe.ch/reka-feriendorf-gutscheine-gewinnen/",
+   "via": "https://www.alle-schweizer-wettbewerbe.ch/out/reka-feriendorf-gutschein-gewinnen",
+   "quelle": "alle-schweizer-wettbewerbe.ch",
+   "frist": "2026-12-31",
+   "kategorie": "Reisen",
+   "land": "CH",
+   "ch": "ok",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": 1000,
+   "preis": "Gewinne Reka-Feriendorf Gutscheine In welchem Reka-Feriendorf würdest du gerne Ferien mit deiner Familie verbringen? Mach mit bei der aktuellen Verlosung von Freche Freunde und gewinne 3 x einen Gutschein im Wert von jew",
    "hinweis": null,
    "gefunden": "2026-12-20",
    "aktualisiert": "2026-12-20"
@@ -14811,7 +14829,6 @@
    "titel": "Astrowoche - medisana Gewinnspiel",
    "veranstalter": "astrowoche.de",
    "url": "https://www.astrowoche.de/gewinnspiele/4x-medisana-warme-wohlfuhlpaket-gewinnen",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-14",
@@ -14983,7 +15000,6 @@
    "titel": "AOK Bremen/Bremerhaven - SV Werder Bremen Gewinnspiel",
    "veranstalter": "aok.de",
    "url": "https://www.aok.de/pk/bremen/gewinnspiel-werder-freiburg/",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-15",
@@ -15659,7 +15675,6 @@
    "titel": "COSMOPOLITAN - HONOR Gewinnspiel",
    "veranstalter": "cosmopolitan.de",
    "url": "https://www.cosmopolitan.de/gewinnspiele/gewinne-die-premium-smartwatch-honor-watch-6-pro",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-28",
@@ -16180,7 +16195,6 @@
    "titel": "4P - PERLWEISS Gewinnspiel",
    "veranstalter": "funke.fun",
    "url": "https://www.funke.fun/gewinnspiele/4p/detail-16",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-02-05",
@@ -17481,7 +17495,6 @@
    "titel": "BASIC thinking - IceQ Gewinnspiel",
    "veranstalter": "basicthinking.de",
    "url": "https://www.basicthinking.de/blog/2026/12/13/eiswuerfelformen-millionenidee-9-iceq/",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": null,
