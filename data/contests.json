@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-23T00:28:11.972Z",
+ "updated": "2026-12-23T11:27:32.007Z",
  "stats": {
   "12gewinn.de": {
    "gefunden": 0,
    "sek": 2
   },
   "alle-wettbewerbe.ch": {
-   "gefunden": 148,
+   "gefunden": 145,
    "sek": 7
   },
   "gewinnspiele-markt.de": {
    "gefunden": 80,
-   "sek": 13
+   "sek": 12
   },
   "alle-schweizer-wettbewerbe.ch": {
    "gefunden": 141,
-   "sek": 17
+   "sek": 18
   },
-  "neu": 1,
-  "total": 810,
+  "neu": 10,
+  "total": 820,
   "offenNeu": 0
  },
  "contests": [
@@ -8961,6 +8961,28 @@
    "aktualisiert": "2026-12-23"
   },
   {
+   "id": "beko-deutschland-instagram-gewinnspiel",
+   "titel": "Beko Deutschland - Instagram Gewinnspiel",
+   "veranstalter": "instagram.com",
+   "url": "https://www.instagram.com/p/DhDPFHoEvhQ/",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2026-12-24",
+   "kategorie": "Sonstiges",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "Beko Deutschland - Instagram Gewinnspiel Zum Weihnachtsfest veranstaltet der Haushaltsgeräte-Hersteller Beko Deutschland auf Instagram ein Gewinnspiel, bei dem eine Beko Waschmaschine B5WF69410W verlost wird. Für die Tei",
+   "hinweis": null,
+   "gefunden": "2026-12-23",
+   "aktualisiert": "2026-12-23"
+  },
+  {
    "id": "diebutter-smeg",
    "titel": "8 SMEG-Küchenmaschinen",
    "veranstalter": "DIE BUTTER",
@@ -9603,6 +9625,28 @@
    "preis": "Daily-Media.net - »RUNNER« Gewinnspiel Ab sofort gibt es »RUNNER« fürs Heimkino! Passend dazu läuft bei Daily-Media.net ein kostenloses Gewinnspiel, bei dem 2 Blu-rays »RUNNER« und ein Hoodie zum Film verlost werden. Zur",
    "hinweis": null,
    "gefunden": "2026-12-22",
+   "aktualisiert": "2026-12-23"
+  },
+  {
+   "id": "eurogamer-de-zelda-ocarina-of-time-gewinnspiel",
+   "titel": "Eurogamer.de - »Zelda: Ocarina of Time« Gewinnspiel",
+   "veranstalter": "eurogamer.de",
+   "url": "https://www.eurogamer.de/zelda-ocarina-of-time-remake-switch-2-gewinnspiel-1",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2026-12-26",
+   "kategorie": "Technik",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "Eurogamer.de - »Zelda: Ocarina of Time« Gewinnspiel Um das Spiel »Zelda: Ocarina of Time« für Nintendo Switch 2 dreht sich dieses kostenlose Gewinnspiel bei Eurogamer.de . Dabei kann man das Spiel »Zelda: Ocarina of Time",
+   "hinweis": null,
+   "gefunden": "2026-12-23",
    "aktualisiert": "2026-12-23"
   },
   {
@@ -13335,6 +13379,28 @@
    "aktualisiert": "2026-12-22"
   },
   {
+   "id": "glamour-samsung-galaxy-z-flip8-gewinnspiel",
+   "titel": "GLAMOUR - Samsung Galaxy Z Flip8 Gewinnspiel",
+   "veranstalter": "glamour.de",
+   "url": "https://www.glamour.de/artikel/adventskalender-2026-tuerchen-3",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-03",
+   "kategorie": "Technik",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": 1299,
+   "preis": "GLAMOUR - Samsung Galaxy Z Flip8 Gewinnspiel Um das Samsung Galaxy Z Flip8 dreht sich dieses kostenlose Gewinnspiel bei GLAMOUR . Dabei kann man ein Smartphone Samsung Galaxy Z Flip8 im Wert von etwa 1.299 Euro abstauben",
+   "hinweis": null,
+   "gefunden": "2026-12-23",
+   "aktualisiert": "2026-12-23"
+  },
+  {
    "id": "olight-gewinnspiel-reise-zum-hauptsitz-in-china-oder-2-000-us-dollar-b",
    "titel": "Olight Gewinnspiel: Reise zum Hauptsitz in China oder 2.000 US-Dollar Barpreis",
    "veranstalter": "de.olight.com",
@@ -13441,6 +13507,28 @@
    "hinweis": null,
    "gefunden": "2026-12-17",
    "aktualisiert": "2026-12-22"
+  },
+  {
+   "id": "autozeitung-tchibo-gewinnspiel-autozeitung-",
+   "titel": "Autozeitung - Tchibo Gewinnspiel",
+   "veranstalter": "autozeitung.de",
+   "url": "https://www.autozeitung.de/gewinnspiele/stay-cosy-stay-happy-mit-tchibo",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-04",
+   "kategorie": "Gutscheine",
+   "land": "nur DE",
+   "ch": "nein",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": 100,
+   "preis": "Autozeitung - Tchibo Gewinnspiel Für entspannte Stunden zu Hause sorgt die neue kuschelige Loungewear von Tchibo! Anlässlich der Vorstellung bei der Autozeitung gibt es auch ein kostenloses Gewinnspiel, bei dem ein Tchib",
+   "hinweis": null,
+   "gefunden": "2026-12-23",
+   "aktualisiert": "2026-12-23"
   },
   {
    "id": "adventskalender-moments",
@@ -13767,7 +13855,6 @@
    "titel": "DER HUND - Weihnachtsgewinnspiel Weenect",
    "veranstalter": "derhund.de",
    "url": "https://www.derhund.de/waunachtsverlosung-weenect/",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-06",
@@ -13891,6 +13978,28 @@
    "hinweis": null,
    "gefunden": "2026-12-10",
    "aktualisiert": "2026-12-14"
+  },
+  {
+   "id": "gq-magazin-floris-van-bommel-gewinnspiel",
+   "titel": "GQ-Magazin - Floris van Bommel Gewinnspiel",
+   "veranstalter": "gq-magazin.de",
+   "url": "https://www.gq-magazin.de/artikel/adventskalender-2026-tuerchen07",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-07",
+   "kategorie": "Sonstiges",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "GQ-Magazin - Floris van Bommel Gewinnspiel In Kooperation mit Floris van Bommel geht es bei diesem kostenlosen Gewinnspiel vom GQ-Magazin gerade um 2 Herren-Schuh-Duos in Braun mit Derbys in Velours und Sneakers von Flor",
+   "hinweis": null,
+   "gefunden": "2026-12-23",
+   "aktualisiert": "2026-12-23"
   },
   {
    "id": "5-nachte-im-familotel",
@@ -14294,6 +14403,28 @@
    "preis": "HAMBURG MAGAZIN - »Hui Buh, das Schlossgespenst« Gewinnspiel Anlässlich der 50. Jubiläumsfolge des Hörspiels »Hui Buh, das Schlossgespenst« geht es bei diesem kostenlosen Gewinnspiel beim HAMBURG MAGAZIN gerade um ein gr",
    "hinweis": null,
    "gefunden": "2026-12-22",
+   "aktualisiert": "2026-12-23"
+  },
+  {
+   "id": "couch-schoner-wohnen-kollektion-gewinnspiel",
+   "titel": "COUCH - SCHÖNER WOHNEN-Kollektion Gewinnspiel",
+   "veranstalter": "couchstyle.de",
+   "url": "https://www.couchstyle.de/gewinnspiele/win-tisch-stuhl-kombi-aus-der-schner-wohnen-kollektion-1306",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-11",
+   "kategorie": "Möbel & Wohnen",
+   "land": "nur DE",
+   "ch": "nein",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": 2000,
+   "preis": "COUCH - SCHÖNER WOHNEN-Kollektion Gewinnspiel Bei diesem kostenlosen Gewinnspiel vom Magazin COUCH haben Sie gerade die Chance, eine Tisch-Stuhl-Kombi aus der SCHÖNER WOHNEN-Kollektion im Wert von etwa 2.000 Euro zu gewi",
+   "hinweis": null,
+   "gefunden": "2026-12-23",
    "aktualisiert": "2026-12-23"
   },
   {
@@ -15020,6 +15151,28 @@
    "hinweis": null,
    "gefunden": "2026-12-12",
    "aktualisiert": "2026-12-12"
+  },
+  {
+   "id": "cosmopolitan-molinari-kaffees-gewinnspiel",
+   "titel": "COSMOPOLITAN - Molinari Kaffees Gewinnspiel",
+   "veranstalter": "cosmopolitan.de",
+   "url": "https://www.cosmopolitan.de/gewinnspiele/gewinne-italienische-molinari-kaffees-mit-zubehor",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-19",
+   "kategorie": "Lebensmittel",
+   "land": "nur DE",
+   "ch": "nein",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "COSMOPOLITAN - Molinari Kaffees Gewinnspiel KaffeeliebhaberInnen sollten einen Blick auf dieses kostenlose Gewinnspiel bei COSMOPOLITAN werfen! Dabei geht es nämlich um 2 Kaffee-Sets mit je einem Vorrat der Molinari Kaff",
+   "hinweis": null,
+   "gefunden": "2026-12-23",
+   "aktualisiert": "2026-12-23"
   },
   {
    "id": "ein-herz-fur-tiere-zwei-hundebetten-im-kreuzwortratsel-gewinnspiel-gew",
@@ -16471,6 +16624,28 @@
    "aktualisiert": "2026-12-06"
   },
   {
+   "id": "angelspezi-shimano-gewinnspiel-angelspezi-d",
+   "titel": "AngelSpezi - Shimano Gewinnspiel",
+   "veranstalter": "angelspezi.de",
+   "url": "https://angelspezi.de/gewinnspiele/gewinnspiel-4/",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-07-31",
+   "kategorie": "Sonstiges",
+   "land": "nur DE",
+   "ch": "nein",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": 145,
+   "preis": "AngelSpezi - Shimano Gewinnspiel Aktuell gibt es bei AngelSpezi ein kostenloses Gewinnspiel, bei dem man einen Shimano Surf Rucksack im Wert von etwa 145 Euro gewinnen kann. Wenn Sie an der Verlosung teilnehmen möchten, ",
+   "hinweis": null,
+   "gefunden": "2026-12-23",
+   "aktualisiert": "2026-12-23"
+  },
+  {
    "id": "verlosung-scott-bikes",
    "titel": "Verlosung: SCOTT Bikes",
    "veranstalter": "win.wingo.ch",
@@ -17445,6 +17620,50 @@
    "preis": "effect® - Instagram Gewinnspiel Auf der Instagram-Seite von effect® , einem Energy-Drink mit Koffein und Taurin, der wach macht und frisch schmeckt, läuft gerade ein kostenloses Gewinnspiel, bei dem ein iPhone 18 Pro Max",
    "hinweis": null,
    "gefunden": "2026-12-21",
+   "aktualisiert": "2026-12-23"
+  },
+  {
+   "id": "apfelpage-de-jackery-gewinnspiel",
+   "titel": "apfelpage.de - Jackery Gewinnspiel",
+   "veranstalter": "apfelpage.de",
+   "url": "https://www.apfelpage.de/news/gewinnspiel-zum-4-advent-jackery-solarvault-3-pro-und-erweiterungsakku-bp2500-gewinnen/",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": null,
+   "kategorie": "Uhren & Schmuck",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "apfelpage.de - Jackery Gewinnspiel Im Rahmen Adventsgewinnspiels veranstaltet das Technik-Portal apfelpage.de gemeinsam mit Jackery ein Gewinnspiel zum 4. Advent. Verlost werden wahlweise ein smarter Solarspeicher Jacker",
+   "hinweis": null,
+   "gefunden": "2026-12-23",
+   "aktualisiert": "2026-12-23"
+  },
+  {
+   "id": "hamburg-magazin-chris-cain-band-gewinnspiel",
+   "titel": "HAMBURG MAGAZIN - Chris Cain & Band Gewinnspiel",
+   "veranstalter": "hamburg-magazin.de",
+   "url": "https://www.hamburg-magazin.de/artikel/chris-cain-und-band-live-im-logo",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": null,
+   "kategorie": "Uhren & Schmuck",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "HAMBURG MAGAZIN - Chris Cain & Band Gewinnspiel Passend zum Konzert von Chris Cain & Band am 25. Februar 2027 im Logo in Hamburg läuft dieses kostenlose Gewinnspiel beim HAMBURG MAGAZIN , bei dem 2x 2 Tickets für Chris C",
+   "hinweis": null,
+   "gefunden": "2026-12-23",
    "aktualisiert": "2026-12-23"
   }
  ]
