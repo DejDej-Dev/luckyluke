@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-25T15:42:47.345Z",
+ "updated": "2026-12-25T21:18:58.980Z",
  "stats": {
-  "alle-wettbewerbe.ch": {
-   "gefunden": 0,
-   "sek": 2
-  },
-  "alle-schweizer-wettbewerbe.ch": {
-   "gefunden": 0,
-   "sek": 2
-  },
   "12gewinn.de": {
    "gefunden": 0,
    "sek": 2
   },
+  "alle-wettbewerbe.ch": {
+   "gefunden": 72,
+   "sek": 4
+  },
   "gewinnspiele-markt.de": {
    "gefunden": 75,
-   "sek": 11
+   "sek": 13
   },
-  "neu": 10,
+  "alle-schweizer-wettbewerbe.ch": {
+   "gefunden": 141,
+   "sek": 19
+  },
+  "neu": 0,
   "total": 795,
   "offenNeu": 0
  },
@@ -2461,7 +2461,7 @@
    "preis": "Adventskalender: ITS Coop Travel Bei der ITS Coop Travel Adventsverlosung gibt es diese Woche einen Reisegutschein für deine nächsten Ferien und ein Badeferien-Set zu gewinnen. Jeden Adventssonntag folgt eine weitere Ver",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-24"
+   "aktualisiert": "2026-12-25"
   },
   {
    "id": "mein-schiff-adventskalender-2026-taglich-gewinne-gewinnen",
@@ -8210,7 +8210,6 @@
    "titel": "BRUDI Berlin - Instagram Weihnachtsgewinnspiel",
    "veranstalter": "instagram.com",
    "url": "https://www.instagram.com/p/Dg-v7tvMN6e/",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-26",
@@ -11916,7 +11915,6 @@
    "titel": "Finkbeiner - Dietenbronner Gewinnspiel",
    "veranstalter": "finkbeiner.biz",
    "url": "https://finkbeiner.biz/dietenbronner-dez-26/",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-31",
@@ -12642,7 +12640,6 @@
    "titel": "essen & trinken - »Fleischpflanzerl-Misere« Gewinnspiel",
    "veranstalter": "essen-und-trinken.de",
    "url": "https://www.essen-und-trinken.de/gewinnspiele/mit-dtv-und-fleischpflanzerl-misere-gewinnen-14123712.html",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-05",
@@ -12960,7 +12957,6 @@
    "titel": "Eltern.de - Ravensburger Gewinnspiel",
    "veranstalter": "eltern.de",
    "url": "https://www.eltern.de/familie-urlaub/gewinnspiele/mit-ravensburger-gewinnen-14115410.html",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-06",
@@ -14130,7 +14126,6 @@
    "titel": "GLAMOUR - Braun Gewinnspiel",
    "veranstalter": "glamour.de",
    "url": "https://www.glamour.de/artikel/adventskalender-2026-tuerchen-16",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-16",
@@ -14173,7 +14168,6 @@
    "titel": "COSMOPOLITAN - Wacom Gewinnspiel",
    "veranstalter": "cosmopolitan.de",
    "url": "https://www.cosmopolitan.de/gewinnspiele/einfach-zeichnen-digital-und-ohne-grenzen",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-17",
@@ -14281,7 +14275,6 @@
    "titel": "Astrowoche - Febreze Gewinnspiel",
    "veranstalter": "astrowoche.de",
    "url": "https://www.astrowoche.de/gewinnspiele/weihnachtsstimmung-liegt-in-der-luft",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-18",
@@ -14303,7 +14296,6 @@
    "titel": "FREUNDIN - TEMPUR® Gewinnspiel",
    "veranstalter": "freundin.de",
    "url": "https://www.freundin.de/lifestyle/gewinnspiele/2x-1-tempurr-duo-decke-im-wert-von-max-549-eur",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-18",
@@ -15365,7 +15357,6 @@
    "titel": "AngelSpezi - Relaxstuhl Camou Gewinnspiel",
    "veranstalter": "angelspezi.de",
    "url": "https://angelspezi.de/gewinnspiele/gewinnspiel-1/",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-31",
@@ -15624,7 +15615,6 @@
    "titel": "futurezone - PERLWEISS Gewinnspiel",
    "veranstalter": "funke.fun",
    "url": "https://www.funke.fun/gewinnspiele/futurezone/detail-16",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-02-05",
