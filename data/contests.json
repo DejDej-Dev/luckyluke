@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-26T14:54:19.792Z",
+ "updated": "2026-12-26T20:07:16.044Z",
  "stats": {
   "12gewinn.de": {
    "gefunden": 0,
+   "sek": 1
+  },
+  "alle-wettbewerbe.ch": {
+   "gefunden": 70,
    "sek": 3
   },
   "alle-schweizer-wettbewerbe.ch": {
-   "gefunden": 0,
-   "sek": 7
+   "gefunden": 141,
+   "sek": 11
   },
   "gewinnspiele-markt.de": {
    "gefunden": 69,
    "sek": 12
   },
-  "alle-wettbewerbe.ch": {
-   "gefunden": 0,
-   "sek": 13
-  },
-  "neu": 10,
-  "total": 794,
+  "neu": 5,
+  "total": 799,
   "offenNeu": 0
  },
  "contests": [
@@ -8465,7 +8465,6 @@
    "titel": "Die Genussentdecker - Instagram Gewinnspiel",
    "veranstalter": "instagram.com",
    "url": "https://www.instagram.com/p/DhLRyGKIATx/",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-27",
@@ -9602,7 +9601,8 @@
    "preis": null,
    "hinweis": null,
    "gefunden": "2026-12-05",
-   "aktualisiert": "2026-12-06"
+   "aktualisiert": "2026-12-26",
+   "detail": "https://www.alle-schweizer-wettbewerbe.ch/gewinne-4-x-30-fantastische-preise/"
   },
   {
    "id": "raiffeisen-winterthur-dornroeschen",
@@ -10383,7 +10383,7 @@
    "preis": "Verlosung: Niesen-Brunch Bei diesem Jahreswettbewerb der BLS gibt's einen köstlichen Niesen-Brunch für zwei Personen auf der Schweizer Pyramide am Thunersee zu gewinnen. Gratis mitmachen & gewinnen Teilnahmeschluss: 31.1",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-06"
+   "aktualisiert": "2026-12-26"
   },
   {
    "id": "volkswagen-naturstrom-gewinnspiel-bis-zu-1-000-euro-stromkosten-gewinn",
@@ -11723,7 +11723,6 @@
    "titel": "alverde Kundenmagazin - Sudoku Gewinnspiel",
    "veranstalter": "dm.de",
    "url": "https://www.dm.de/unternehmen/alverde-magazin/gewinnspiele/sudoku-175348",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-31",
@@ -11745,7 +11744,6 @@
    "titel": "bau-welt.de - tado Gewinnspiel",
    "veranstalter": "bau-welt.de",
    "url": "https://www.bau-welt.de/gewinnspiele/gewinnspiel-tado-gutschein.html",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-31",
@@ -11767,7 +11765,6 @@
    "titel": "Gameswelt - »Fortnite Infinite« Gewinnspiel",
    "veranstalter": "gameswelt.de",
    "url": "https://www.gameswelt.de/fortnite/gewinnspiel/sichere-dir-eine-geforce-rtx-5080-im-fortnite-design-335724",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-31",
@@ -11780,6 +11777,28 @@
    "kosten": false,
    "wert": null,
    "preis": "Gameswelt - »Fortnite Infinite« Gewinnspiel Zur Vorstellung von »Fortnite Infinite« läuft bei Gameswelt ein kostenloses Gewinnspiel, bei dem eine GeForce RTX 5080 im Fortnite-Design verlost wird. Zur Teilnahme bitte die ",
+   "hinweis": null,
+   "gefunden": "2026-12-26",
+   "aktualisiert": "2026-12-26"
+  },
+  {
+   "id": "chf-1-000-bonusgeld",
+   "titel": "CHF 1'000.- Bonusgeld",
+   "veranstalter": "mycasino.ch",
+   "url": "https://www.mycasino.ch/lucky-draw?affid=nIDJFhOkrDov1NmKJUp4XWNd7ZgqdRLk",
+   "detail": "https://www.alle-schweizer-wettbewerbe.ch/chf-1000-bonusgeld-gewinnen/",
+   "via": "https://www.alle-schweizer-wettbewerbe.ch/out/monatlich-chf-1000-gewinnen",
+   "quelle": "alle-schweizer-wettbewerbe.ch",
+   "frist": "2026-12-31",
+   "kategorie": "Geld",
+   "land": "CH",
+   "ch": "ok",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": 1000,
+   "preis": "CHF 1'000.- Bonusgeld gewinnen Registriere dich jetzt und gewinne mit etwas Glück CHF 1'000.- Bonusgeld. Teilnahmeschluss ist der 31.12.2026 Alle Schweizer Wettbewerbe Zum Wettbewerb Als teilgenommen markieren",
    "hinweis": null,
    "gefunden": "2026-12-26",
    "aktualisiert": "2026-12-26"
@@ -12364,7 +12383,6 @@
    "titel": "COSMOPOLITAN - Tchibo Gewinnspiel",
    "veranstalter": "cosmopolitan.de",
    "url": "https://www.cosmopolitan.de/gewinnspiele/stay-cosy-stay-happy-mit-tchibo",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-04",
@@ -12853,7 +12871,6 @@
    "titel": "DER HUND - Weihnachtsgewinnspiel Hotel Magdalena",
    "veranstalter": "derhund.de",
    "url": "https://www.derhund.de/waunachtsverlosung-hotel-magdalena/",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-06",
@@ -12875,7 +12892,6 @@
    "titel": "Eltern.de - Aldiana Club Resorts Gewinnspiel",
    "veranstalter": "eltern.de",
    "url": "https://www.eltern.de/familie-urlaub/gewinnspiele/mit-aldiana-gewinnen-14121734.html",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-06",
@@ -13325,7 +13341,6 @@
    "titel": "55PLUS-magazin - »Freiluft-Welten. Das Insel-Abenteuer« Gewinnspiel",
    "veranstalter": "55plus-magazin.net",
    "url": "https://www.55plus-magazin.net/php/gewinnspiel_3x_freiluft_welten,13525,25869.html",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-10",
@@ -14258,7 +14273,6 @@
    "titel": "FREUNDIN - Mionetto Gewinnspiel",
    "veranstalter": "freundin.de",
    "url": "https://www.freundin.de/lifestyle/gewinnspiele/weihnachtsgenuss-mit-mionetto-gewinnen",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-18",
@@ -14974,7 +14988,6 @@
    "titel": "Astrowoche - HONOR Gewinnspiel",
    "veranstalter": "astrowoche.de",
    "url": "https://www.astrowoche.de/gewinnspiele/gewinne-die-premium-smartwatch-honor-watch-6-pro",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-28",
@@ -15873,6 +15886,28 @@
    "aktualisiert": "2026-12-08"
   },
   {
+   "id": "verlosung-stockli-ski-bekleidung",
+   "titel": "Verlosung: Stöckli Ski & Bekleidung",
+   "veranstalter": "stoeckli.ch",
+   "url": "https://www.stoeckli.ch/chde/winterwettbewerb",
+   "detail": "https://alle-wettbewerbe.ch/verlosung-stoeckli-ski-bekleidung/",
+   "via": "https://alle-wettbewerbe.ch/go/stoeckli-ski-und-bekleidungssets-gewinnen/",
+   "quelle": "alle-wettbewerbe.ch",
+   "frist": "2027-03-07",
+   "kategorie": "Mode & Brillen",
+   "land": "CH",
+   "ch": "ok",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "Verlosung: Stöckli Ski & Bekleidung Stöckli verlost aktuell drei komplette Stöckli-Skisets , bestehend aus einem Stöckli-Ski deiner Wahl inkl. Bindung und Platte. Perfekt abgestimmt auf deinen Fahrstil. Obendrauf gibt es",
+   "hinweis": null,
+   "gefunden": "2026-12-26",
+   "aktualisiert": "2026-12-26"
+  },
+  {
    "id": "preise-fur-uber-chf-10-000",
    "titel": "Preise für über CHF 10'000.-",
    "veranstalter": "contest.cewe.ch",
@@ -16173,6 +16208,28 @@
    "hinweis": "Ziel-Link nicht aufgelöst – über Verzeichnis öffnen",
    "gefunden": "2026-12-13",
    "aktualisiert": "2026-12-13"
+  },
+  {
+   "id": "win-for-life-los",
+   "titel": "Win for Life Los",
+   "veranstalter": null,
+   "url": "https://www.alle-schweizer-wettbewerbe.ch/win-for-life-los-gewinnen/",
+   "detail": "https://www.alle-schweizer-wettbewerbe.ch/win-for-life-los-gewinnen/",
+   "via": null,
+   "quelle": "alle-schweizer-wettbewerbe.ch",
+   "frist": "2027-12-31",
+   "kategorie": "Sonstiges",
+   "land": "CH",
+   "ch": "ok",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "Win for Life Los gewinnen Jeden Monat hast du die Chance, ein Win for Life Los zu gewinnen und dir damit die Aussicht auf einen Gewinn fürs Leben zu sichern. Die Teilnahme ist exklusiv bei Alle Schweizer Wettbewerbe mögl",
+   "hinweis": "Ziel-Link nicht aufgelöst – über Verzeichnis öffnen",
+   "gefunden": "2026-12-26",
+   "aktualisiert": "2026-12-26"
   },
   {
    "id": "adventskalender-uberblick-mit-neuen-features-gewinnen-leicht-gemacht",
@@ -17081,6 +17138,50 @@
    "preis": "Hardware-Helden.de - Gewinnspiel zum 4. Advent Zum vierten Advents läuft bei Hardware-Helden.de ein kostenloses Gewinnspiel. Wer dabei die gestellten Preisfragen beantwortet und das Gewinnformular ausfüllt und absendet, ",
    "hinweis": null,
    "gefunden": "2026-12-25",
+   "aktualisiert": "2026-12-26"
+  },
+  {
+   "id": "instagram-wettbewerbe",
+   "titel": "Instagram Wettbewerbe",
+   "veranstalter": null,
+   "url": "https://www.alle-schweizer-wettbewerbe.ch/instagram-wettbewerbe/",
+   "detail": "https://www.alle-schweizer-wettbewerbe.ch/instagram-wettbewerbe/",
+   "via": null,
+   "quelle": "alle-schweizer-wettbewerbe.ch",
+   "frist": null,
+   "kategorie": "Sonstiges",
+   "land": "CH",
+   "ch": "ok",
+   "taeglich": true,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "Instagram Wettbewerbe Täglich neue Verlosungen, attraktive Preise und jede Menge Gewinnchancen! Folge jetzt @aswettbewerbe auf Instagram, entdecke täglich neue Wettbewerbe und mach direkt mit. Sichere dir deine Chance au",
+   "hinweis": "Ziel-Link nicht aufgelöst – über Verzeichnis öffnen",
+   "gefunden": "2026-12-26",
+   "aktualisiert": "2026-12-26"
+  },
+  {
+   "id": "jetzt-noch-schnell-mitmachen",
+   "titel": "Jetzt noch schnell mitmachen",
+   "veranstalter": null,
+   "url": "https://www.alle-schweizer-wettbewerbe.ch/jetzt-noch-schnell-mitmachen/",
+   "detail": "https://www.alle-schweizer-wettbewerbe.ch/jetzt-noch-schnell-mitmachen/",
+   "via": null,
+   "quelle": "alle-schweizer-wettbewerbe.ch",
+   "frist": null,
+   "kategorie": "Sonstiges",
+   "land": "CH",
+   "ch": "ok",
+   "taeglich": true,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "Jetzt noch schnell mitmachen Verpasse keine Wettbewerbe mehr! Hier findest du eine praktische Übersicht aller Gewinnspiele, bei denen die Teilnahme nur noch für kurze Zeit möglich ist. Viele attraktive Preise warten noch",
+   "hinweis": "Ziel-Link nicht aufgelöst – über Verzeichnis öffnen",
+   "gefunden": "2026-12-26",
    "aktualisiert": "2026-12-26"
   }
  ]
