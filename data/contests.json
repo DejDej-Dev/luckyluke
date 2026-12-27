@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-27T15:18:51.867Z",
+ "updated": "2026-12-27T20:39:13.079Z",
  "stats": {
   "12gewinn.de": {
    "gefunden": 0,
-   "sek": 1
-  },
-  "alle-schweizer-wettbewerbe.ch": {
-   "gefunden": 33,
-   "sek": 4
+   "sek": 2
   },
   "alle-wettbewerbe.ch": {
    "gefunden": 63,
-   "sek": 6
+   "sek": 4
+  },
+  "alle-schweizer-wettbewerbe.ch": {
+   "gefunden": 33,
+   "sek": 5
   },
   "gewinnspiele-markt.de": {
    "gefunden": 75,
-   "sek": 11
+   "sek": 14
   },
-  "neu": 16,
+  "neu": 0,
   "total": 799,
   "offenNeu": 0
  },
@@ -11421,7 +11421,6 @@
    "titel": "BEBA Family - Family Club Gewinnspiel",
    "veranstalter": "bebafamily.de",
    "url": "https://www.bebafamily.de/club/gewinnspiel",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-31",
@@ -11465,7 +11464,6 @@
    "titel": "dalli - Instagram Gewinnspiel",
    "veranstalter": "instagram.com",
    "url": "https://www.instagram.com/p/Dgms_LRCMS-/",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-31",
@@ -11487,7 +11485,6 @@
    "titel": "Finkbeiner - Erdinger Gewinnspiel",
    "veranstalter": "finkbeiner.biz",
    "url": "https://finkbeiner.biz/erdinger-dez-26/",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-31",
@@ -12657,7 +12654,6 @@
    "titel": "DER HUND - Weihnachtsgewinnspiel Sebo",
    "veranstalter": "derhund.de",
    "url": "https://www.derhund.de/waunachtsverlosung-sebo/",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-06",
@@ -12679,7 +12675,6 @@
    "titel": "Eltern.de - Bruder Gewinnspiel",
    "veranstalter": "eltern.de",
    "url": "https://www.eltern.de/familie-urlaub/gewinnspiele/mit-bruder-spielwaren-gewinnen-14114984.html",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-06",
@@ -13150,7 +13145,6 @@
    "titel": "Bergwelten-Magazin - Salewa Gewinnspiel",
    "veranstalter": "bergwelten.com",
    "url": "https://www.bergwelten.com/a/gewinnspiel-sarner-salewa",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-10",
@@ -13403,7 +13397,6 @@
    "titel": "COSMOPOLITAN - tolino vision color Gewinnspiel",
    "veranstalter": "cosmopolitan.de",
    "url": "https://www.cosmopolitan.de/gewinnspiele/eine-weihnachtliche-leseauszeit-mit-deinem-tolino",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-12",
@@ -13679,7 +13672,6 @@
    "titel": "Autozeitung - medisana Gewinnspiel",
    "veranstalter": "autozeitung.de",
    "url": "https://www.autozeitung.de/gewinnspiele/4x-medisana-warme-wohlfuhlpaket-gewinnen",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-14",
@@ -15251,7 +15243,6 @@
    "titel": "falstaff Happy Life - Generali Gewinnspiel",
    "veranstalter": "falstaff.com",
    "url": "https://www.falstaff.com/happylife/news/gewinnspiel-rundum-gluecklich-rundum-gesund",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-31",
@@ -15531,7 +15522,6 @@
    "titel": "9monate.de - PERLWEISS Gewinnspiel",
    "veranstalter": "funke.fun",
    "url": "https://www.funke.fun/gewinnspiele/9monate/detail-17",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-02-05",
