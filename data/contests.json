@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:16:14.912Z",
+ "updated": "2026-12-30T16:03:37.793Z",
  "stats": {
   "12gewinn.de": {
    "gefunden": 0,
@@ -7,7 +7,7 @@
   },
   "alle-wettbewerbe.ch": {
    "gefunden": 61,
-   "sek": 4
+   "sek": 3
   },
   "alle-schweizer-wettbewerbe.ch": {
    "gefunden": 56,
@@ -17,8 +17,8 @@
    "gefunden": 80,
    "sek": 10
   },
-  "neu": 1,
-  "total": 509,
+  "neu": 10,
+  "total": 519,
   "offenNeu": 0
  },
  "contests": [
@@ -4341,6 +4341,28 @@
    "aktualisiert": "2026-12-30"
   },
   {
+   "id": "enkelkind-de-das-neinhorn-der-film-gewinnspiel",
+   "titel": "Enkelkind.de - »Das NEINhorn - Der Film« Gewinnspiel",
+   "veranstalter": "enkelkind.de",
+   "url": "https://www.enkelkind.de/neinhorn-gewinnspiel/",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2026-12-31",
+   "kategorie": "Sonstiges",
+   "land": "nur DE",
+   "ch": "nein",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "Enkelkind.de - »Das NEINhorn - Der Film« Gewinnspiel Anlässlich des Kinostarts von »Das NEINhorn - Der Film« am 1. Januar 2027 läuft dieses kostenlose Gewinnspiel bei Enkelkind.de . Dabei geht es um 2 Fanpakete zum Film ",
+   "hinweis": null,
+   "gefunden": "2026-12-30",
+   "aktualisiert": "2026-12-30"
+  },
+  {
    "id": "eatsmarter-weihnachts-gewinnspiel",
    "titel": "EatSmarter - Weihnachts-Gewinnspiel",
    "veranstalter": "eatsmarter.de",
@@ -7319,6 +7341,50 @@
    "aktualisiert": "2026-12-30"
   },
   {
+   "id": "bergwelten-magazin-glerups-gewinnspiel",
+   "titel": "Bergwelten-Magazin - Glerups Gewinnspiel",
+   "veranstalter": "bergwelten.com",
+   "url": "https://www.bergwelten.com/a/bergfest-glerups-boots-gewinnen",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-16",
+   "kategorie": "Sonstiges",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "Bergwelten-Magazin - Glerups Gewinnspiel Derzeit läuft beim Bergwelten-Magazin ein kostenloses Gewinnspiel in Kooperation mit Glerups, bei dem ein Paar Glerups Filzstiefel verlost wird. Zur Teilnahme bitte das Gewinnform",
+   "hinweis": null,
+   "gefunden": "2026-12-30",
+   "aktualisiert": "2026-12-30"
+  },
+  {
+   "id": "dm-drogeriemarkt-bad-heilbrunner-gewinnspiel",
+   "titel": "dm drogeriemarkt - Bad Heilbrunner Gewinnspiel",
+   "veranstalter": "dm.de",
+   "url": "https://www.dm.de/neu/gewinnspiele/badheilbrunner-3721398",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-16",
+   "kategorie": "Sonstiges",
+   "land": "nur DE",
+   "ch": "nein",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "dm drogeriemarkt - Bad Heilbrunner Gewinnspiel Passend zur Vorstellung der Tees von Bad Heilbrunner beim dm drogeriemarkt gibt es auch ein kostenloses Gewinnspiel. Dabei werden 3 Bad Heilbrunner Wohlfühl-Bundles mit Tees",
+   "hinweis": null,
+   "gefunden": "2026-12-30",
+   "aktualisiert": "2026-12-30"
+  },
+  {
    "id": "bell-solis-tischgrill",
    "titel": "Bell: 10 Solis Tischgrills",
    "veranstalter": "Bell Schweiz AG",
@@ -7510,6 +7576,28 @@
    "aktualisiert": "2026-12-30"
   },
   {
+   "id": "freundin-revell-gewinnspiel",
+   "titel": "FREUNDIN - Revell Gewinnspiel",
+   "veranstalter": "freundin.de",
+   "url": "https://www.freundin.de/lifestyle/gewinnspiele/magische-weihnachten-mit-harry-potter-revell",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-18",
+   "kategorie": "Sonstiges",
+   "land": "nur DE",
+   "ch": "nein",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "FREUNDIN - Revell Gewinnspiel Magische Weihnachten verspricht dieses kostenlose Gewinnspiel bei der FREUNDIN . Verlost wird ein Tiny Adventures Book Nooks von Revell . Zur Teilnahmefüllen Sie bitte das Gewinnformular aus",
+   "hinweis": null,
+   "gefunden": "2026-12-30",
+   "aktualisiert": "2026-12-30"
+  },
+  {
    "id": "logistik-heute-jahresgewinnspiel-google-pixel-10a-gewinnen",
    "titel": "LOGISTIK HEUTE Jahresgewinnspiel: Google Pixel 10a gewinnen",
    "veranstalter": "logistik-heute.de",
@@ -7615,6 +7703,28 @@
    "preis": "TV MOVIE - Molinari Kaffees Gewinnspiel KaffeeliebhaberInnen sollten einen Blick auf dieses kostenlose Gewinnspiel bei TV MOVIE werfen! Dabei geht es nämlich um 2 Kaffee-Sets mit je einem Vorrat der Molinari Kaffees mit ",
    "hinweis": null,
    "gefunden": "2026-12-28",
+   "aktualisiert": "2026-12-30"
+  },
+  {
+   "id": "gq-magazin-mcm-gewinnspiel",
+   "titel": "GQ-Magazin - MCM Gewinnspiel",
+   "veranstalter": "gq-magazin.de",
+   "url": "https://www.gq-magazin.de/artikel/adventskalender-2026-tuerchen19",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-19",
+   "kategorie": "Sonstiges",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": 1580,
+   "preis": "GQ-Magazin - MCM Gewinnspiel In Kooperation mit MCM geht es bei diesem kostenlosen Gewinnspiel vom GQ-Magazin gerade um einen Marcel Backpack im Wert von etwa 1.580 Euro. Dazu füllen Sie einfach das Gewinnformular aus un",
+   "hinweis": null,
+   "gefunden": "2026-12-30",
    "aktualisiert": "2026-12-30"
   },
   {
@@ -7831,6 +7941,28 @@
    "preis": "FREUNDIN - Therabody Gewinnspiel Um schöne Haut dreht sich dieses kostenlose Gewinnspiel bei der FREUNDIN . Dabei wird ein Anti-Aging-Bundle von Therabody , bestehend aus TheraFace Mask und Neck & Chest LED für eine durc",
    "hinweis": null,
    "gefunden": "2026-12-28",
+   "aktualisiert": "2026-12-30"
+  },
+  {
+   "id": "glamour-febreze-gewinnspiel",
+   "titel": "GLAMOUR - Febreze Gewinnspiel",
+   "veranstalter": "glamour.de",
+   "url": "https://www.glamour.de/artikel/adventskalender-2026-tuerchen-21",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-21",
+   "kategorie": "Sonstiges",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": 75,
+   "preis": "GLAMOUR - Febreze Gewinnspiel Um die limitierten Winterdüfte von Febreze dreht sich dieses kostenlose Gewinnspiel bei GLAMOUR . Dabei kann man eines von 5 Febreze Winterpaketen inklusive Wunschgutschein im Wert von 75 Eu",
+   "hinweis": null,
+   "gefunden": "2026-12-30",
    "aktualisiert": "2026-12-30"
   },
   {
@@ -8219,6 +8351,28 @@
    "preis": "effect® - Instagram Gewinnspiel effect® ist ein Energy-Drink mit Koffein und Taurin, der wach macht und frisch schmeckt. Auf dem Instagram-Kanal der Marke läuft ein kostenloses Gewinnspiel, bei dem eine PlayStation 5 Pro",
    "hinweis": null,
    "gefunden": "2026-12-28",
+   "aktualisiert": "2026-12-30"
+  },
+  {
+   "id": "astrowoche-donkey-kong-bananza-gewinnspiel",
+   "titel": "Astrowoche - »Donkey Kong Bananza« Gewinnspiel",
+   "veranstalter": "astrowoche.de",
+   "url": "https://www.astrowoche.de/gewinnspiele/donkey-kong-bananza-plus-pro-controller-gewinnen",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-25",
+   "kategorie": "Technik",
+   "land": "nur DE",
+   "ch": "nein",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": 159,
+   "preis": "Astrowoche - »Donkey Kong Bananza« Gewinnspiel Die Vorstellung des Videospiels »Donkey Kong Bananza« bietet Anlass für dieses kostenlose Gewinnspiel bei Astrowoche . Dabei wird das Spiel »Donkey Kong Bananza« für Nintend",
+   "hinweis": null,
+   "gefunden": "2026-12-30",
    "aktualisiert": "2026-12-30"
   },
   {
@@ -8891,6 +9045,28 @@
    "aktualisiert": "2026-12-29"
   },
   {
+   "id": "falstaff-happy-life-rondell-gewinnspiel",
+   "titel": "falstaff Happy Life - Rondell Gewinnspiel",
+   "veranstalter": "falstaff.com",
+   "url": "https://www.falstaff.com/happylife/news/gewinnspiel-dinner-mit-weitblick-ueber-wien",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-31",
+   "kategorie": "Lebensmittel",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": 150,
+   "preis": "falstaff Happy Life - Rondell Gewinnspiel Bei diesem kostenlosen Gewinnspiel von falstaff Happy Life kann man gerade ein Dinner im Rondell am Cobenzl in Wien im Wert von etwa 150 Euro für 2 Personen gewinen. Zur Teilnahm",
+   "hinweis": null,
+   "gefunden": "2026-12-30",
+   "aktualisiert": "2026-12-30"
+  },
+  {
    "id": "gewinnspiel-bei-schauvorbei-3-monsterkiste-von-schmidt-spiele",
    "titel": "Gewinnspiel bei schauvorbei: 3× Monsterkiste von Schmidt Spiele",
    "veranstalter": "schauvorbei.at",
@@ -9167,6 +9343,28 @@
    "preis": "9monate.de - PERLWEISS Gewinnspiel Anlass für dieses kostenlose Gewinnspiel bei 9monate.de bietet das 50. Jubiläum von PERLWEISS. Dabei werden jetzt 5 dm-Gutscheine im Wert von jeweils 50 Euro inklusive PERLWEISS Produkt",
    "hinweis": null,
    "gefunden": "2026-12-27",
+   "aktualisiert": "2026-12-30"
+  },
+  {
+   "id": "gofeminin-perlweiss-gewinnspiel",
+   "titel": "gofeminin - PERLWEISS Gewinnspiel",
+   "veranstalter": "funke.fun",
+   "url": "https://www.funke.fun/gewinnspiele/gofeminin/detail-19",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-02-05",
+   "kategorie": "Sonstiges",
+   "land": "nur DE",
+   "ch": "nein",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": 50,
+   "preis": "gofeminin - PERLWEISS Gewinnspiel Anlass für dieses kostenlose Gewinnspiel bei gofeminin bietet das 50. Jubiläum von PERLWEISS. Dabei werden jetzt 5 dm-Gutscheine im Wert von jeweils 50 Euro inklusive PERLWEISS Produktpa",
+   "hinweis": null,
+   "gefunden": "2026-12-30",
    "aktualisiert": "2026-12-30"
   },
   {
@@ -10896,6 +11094,28 @@
    "hinweis": null,
    "gefunden": "2026-12-29",
    "aktualisiert": "2026-12-29"
+  },
+  {
+   "id": "apfelpage-de-weihnachtsgewinnspiel",
+   "titel": "apfelpage.de - Weihnachtsgewinnspiel",
+   "veranstalter": "apfelpage.de",
+   "url": "https://www.apfelpage.de/news/gewinnspiel-zu-heilig-abend-displine-ipad-tischkonsole-im-wert-von-770-euro/",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": null,
+   "kategorie": "Uhren & Schmuck",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "apfelpage.de - Weihnachtsgewinnspiel Passend zum Heiligabend veranstaltet das Technik-Portal apfelpage.de gemeinsam mit Displine ein kostenloses Gewinnspiel, bei dem eine Sunset Tischkonsole für das iPad verlost wird. Fü",
+   "hinweis": null,
+   "gefunden": "2026-12-30",
+   "aktualisiert": "2026-12-30"
   }
  ]
 }
