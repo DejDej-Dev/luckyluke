@@ -1,580 +1,27 @@
 {
- "updated": "2026-12-30T22:04:24.615Z",
+ "updated": "2026-12-31T06:14:15.835Z",
  "stats": {
-  "12gewinn.de": {
-   "gefunden": 0,
-   "sek": 1
-  },
   "alle-wettbewerbe.ch": {
-   "gefunden": 61,
-   "sek": 3
+   "gefunden": 0,
+   "sek": 2
   },
   "alle-schweizer-wettbewerbe.ch": {
-   "gefunden": 56,
-   "sek": 6
+   "gefunden": 0,
+   "sek": 2
+  },
+  "12gewinn.de": {
+   "gefunden": 0,
+   "sek": 2
   },
   "gewinnspiele-markt.de": {
-   "gefunden": 80,
-   "sek": 10
+   "gefunden": 75,
+   "sek": 11
   },
-  "neu": 9,
-  "total": 528,
+  "neu": 6,
+  "total": 508,
   "offenNeu": 0
  },
  "contests": [
-  {
-   "id": "auszeit-im-romantik-hotel-baren",
-   "titel": "Auszeit im Romantik Hotel Bären",
-   "veranstalter": "shoppingguide.ch",
-   "url": "https://shoppingguide.ch/competitions/hotel-krone-speicher-copy-copy/",
-   "detail": "https://www.alle-schweizer-wettbewerbe.ch/gewinne-auszeit-im-romantik-hotel-baeren/",
-   "via": "https://www.alle-schweizer-wettbewerbe.ch/out/romantik-auszeit-im-baeren-gewinnen",
-   "quelle": "alle-schweizer-wettbewerbe.ch",
-   "frist": "2026-12-27",
-   "kategorie": "Reisen",
-   "land": "CH",
-   "ch": "ok",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": null,
-   "preis": "Auszeit im Romantik Hotel Bären gewinnen Beim aktuellen Gewinnspiel von shoppingguide.ch wird eine romantische Auszeit im Hotel Bären Dürrenroth mit zwei Nächten für zwei Personen in der Romantik-Suite, plus einem 3-Gang",
-   "hinweis": null,
-   "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-27"
-  },
-  {
-   "id": "welt-adventskalender-adventsratsel-mit-flusskreuzfahrt-gewinnen",
-   "titel": "Welt Adventskalender: Adventsrätsel mit Flusskreuzfahrt gewinnen",
-   "veranstalter": "welt.de",
-   "url": "https://www.welt.de/weltplus/gewinnspiele/article6afd7aeffc384ca056385e02/welt-am-sonntag-adventsraetsel-2026-die-gewinne-am-1-advent.html",
-   "detail": "https://www.12gewinn.de/gewinnspiel/68854-welt-adventskalender-adventsratsel-mit-flusskreuzfahrt-gewinnen",
-   "via": null,
-   "quelle": "12gewinn.de",
-   "frist": "2026-12-27",
-   "kategorie": "Reisen",
-   "land": "nur DE",
-   "ch": "nein",
-   "taeglich": true,
-   "captcha": null,
-   "newsletter": true,
-   "kosten": false,
-   "wert": 40000,
-   "preis": "1x 6-tägige Flusskreuzfahrt für 2 Personen mit nicko cruises auf der RHEIN SYMPHONIE… – Veranstalter: Welt – bis 27.12.2026. Welt Adventskalender: Adventsrätsel mit Flusskreuzfahrt | 12Gewinn Direkt zum Inhalt Menü ☰ Neu",
-   "hinweis": null,
-   "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-13"
-  },
-  {
-   "id": "f-a-z-selection-verlost-3-nachte-im-ikos-kissamos-auf-kreta",
-   "titel": "F.A.Z. Selection verlost 3 Nächte im Ikos Kissamos auf Kreta",
-   "veranstalter": "selection.faz.net",
-   "url": "https://selection.faz.net/abonnenten/gewinnspiele/ikos-kissamos/",
-   "detail": "https://www.12gewinn.de/gewinnspiel/70472-f-a-z-selection-verlost-3-nachte-im-ikos-kissamos-auf-kreta",
-   "via": null,
-   "quelle": "12gewinn.de",
-   "frist": "2026-12-27",
-   "kategorie": "Auto",
-   "land": "DE",
-   "ch": "unklar",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": true,
-   "kosten": true,
-   "wert": 117062,
-   "preis": "1x 3 Übernachtungen für 2 Personen im 5-Sterne-All-Inclusive-Resort Ikos Kissamos auf Kreta… – Veranstalter: F.A.Z. Selection – bis 27.12.2026. F.A.Z. Selection verlost 3 Nächte im Ikos Kissamos auf… | 12Gewinn Direkt zu",
-   "hinweis": null,
-   "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-06"
-  },
-  {
-   "id": "tui-magic-life-adventskalender-clubreise-und-merchandise-pakete-gewinn",
-   "titel": "TUI MAGIC LIFE Adventskalender: Clubreise und Merchandise-Pakete gewinnen",
-   "veranstalter": "magiclife.com",
-   "url": "https://www.magiclife.com/de/de/gewinnspiele/advent/",
-   "detail": "https://www.12gewinn.de/gewinnspiel/70462-tui-magic-life-adventskalender-clubreise-und-merchandise-pakete-gewinnen",
-   "via": null,
-   "quelle": "12gewinn.de",
-   "frist": "2026-12-27",
-   "kategorie": "Reisen",
-   "land": "nur DE",
-   "ch": "nein",
-   "taeglich": true,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": 1084,
-   "preis": "1x Merchandise-Paket „Sunshine Essentials“ mit faltbarer Strandtasche, Kofferanhänger, Koffergurt… – Veranstalter: TUI MAGIC LIFE – bis 27.12.2026. TUI MAGIC LIFE Adventskalender: Clubreise und… | 12Gewinn Direkt zum Inh",
-   "hinweis": null,
-   "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-06"
-  },
-  {
-   "id": "bild-der-frau-freixenet-gewinnspiel",
-   "titel": "Bild der Frau - Freixenet Gewinnspiel",
-   "veranstalter": "funke.fun",
-   "url": "https://www.funke.fun/gewinnspiele/bildderfrau/detail-16",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-27",
-   "kategorie": "Sonstiges",
-   "land": "nur DE",
-   "ch": "nein",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": 250,
-   "preis": "Bild der Frau - Freixenet Gewinnspiel Einen genussvoll prickelnden Advent verspricht dieses kostenlose Gewinnspiel bei Bild der Frau . Dabei wird ein Freixenet Genusspaket mit Ferm Living Stischleuchte im Gesamtwert von ",
-   "hinweis": null,
-   "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-07"
-  },
-  {
-   "id": "o2-priority-gewinnspiel-weisse-weihnacht-apple-paket-fahrrad-ps5",
-   "titel": "O2 Priority Gewinnspiel Weiße Weihnacht: Apple-Paket, Fahrrad, PS5",
-   "veranstalter": "o2online.de",
-   "url": "https://www.o2online.de/priority/vorteile/weisse-weihnacht-2026",
-   "detail": "https://www.12gewinn.de/gewinnspiel/70503-o2-adventskalender",
-   "via": null,
-   "quelle": "12gewinn.de",
-   "frist": "2026-12-27",
-   "kategorie": "Velo & E-Bike",
-   "land": "DE",
-   "ch": "unklar",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": true,
-   "kosten": true,
-   "wert": 12400,
-   "preis": "2x Apple-Paket: iPhone 18 Pro (Silber, 256 GB), Apple Watch Series 12 5G (Lichtgold, 64 GB… – Veranstalter: O2 – bis 27.12.2026. O2 Priority Gewinnspiel Weiße Weihnacht: Apple-Paket… | 12Gewinn Direkt zum Inhalt Menü ☰ N",
-   "hinweis": null,
-   "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-06"
-  },
-  {
-   "id": "kidslife-magazin-bluey-s-happy-snaps-gewinnspiel",
-   "titel": "Kidslife-Magazin - »Bluey´s Happy Snaps« Gewinnspiel",
-   "veranstalter": "kidslife-magazin.de",
-   "url": "https://kidslife-magazin.de/allgemein/gewinnspiel-fuer-bluey-fans/",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-27",
-   "kategorie": "Technik",
-   "land": "DE",
-   "ch": "unklar",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": null,
-   "preis": "Kidslife-Magazin - »Bluey´s Happy Snaps« Gewinnspiel Um das neue Videospiel »Bluey´s Happy Snaps« geht es bei diesem kostenlosen Gewinnspiel beim Kidslife-Magazin . Verlost wird dabei ein großes Bluey-Fan-Paket inklusive",
-   "hinweis": null,
-   "gefunden": "2026-12-08",
-   "aktualisiert": "2026-12-10"
-  },
-  {
-   "id": "rossmann-gewinnspiel-ps5-slim-mit-gta-6-gewinnen",
-   "titel": "Rossmann-Gewinnspiel: PS5 Slim mit GTA 6 gewinnen",
-   "veranstalter": "brick-tracker.de",
-   "url": "https://www.brick-tracker.de/blog/news/rossmann-gewinnspiel-ps5-gta-6-lego-weihnachten-2026/",
-   "detail": "https://www.12gewinn.de/gewinnspiel/70732-rossmann-gewinnspiel-ps5-slim-mit-gta-6-gewinnen",
-   "via": null,
-   "quelle": "12gewinn.de",
-   "frist": "2026-12-27",
-   "kategorie": "Technik",
-   "land": "nur DE",
-   "ch": "nein",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": true,
-   "kosten": false,
-   "wert": 900,
-   "preis": "1x PlayStation 5 Slim inklusive Spiel GTA 6 sowie je 1× LA RIVE Dama Rossa 90 ml und LA RIVE… – Veranstalter: Rossmann – bis 27.12.2026. Rossmann-Gewinnspiel: PS5 Slim mit GTA 6 gewinnen | 12Gewinn Direkt zum Inhalt Menü",
-   "hinweis": null,
-   "gefunden": "2026-12-08",
-   "aktualisiert": "2026-12-08"
-  },
-  {
-   "id": "kanow-muhle-instagram-adventskalender-2026-leinol-pakete-und-weihnacht",
-   "titel": "Kanow-Mühle Instagram-Adventskalender 2026: Leinöl-Pakete und Weihnachtsschlitten gewinnen",
-   "veranstalter": "kanow-muehle.de",
-   "url": "https://www.kanow-muehle.de/instagram-adventskalender-2026/",
-   "detail": "https://www.12gewinn.de/gewinnspiel/70832-kanow-muhle-spreewald-adventskalender",
-   "via": null,
-   "quelle": "12gewinn.de",
-   "frist": "2026-12-27",
-   "kategorie": "Lebensmittel",
-   "land": "nur DE",
-   "ch": "nein",
-   "taeglich": true,
-   "captcha": null,
-   "newsletter": true,
-   "kosten": false,
-   "wert": 75,
-   "preis": "1x 250 ml Leinöl plus 250 g Leinsamen-Mehl mit geschätztem Wert von 13,00€ · 1x Lein-Power-Riegel… – Veranstalter: Kanow-Mühle Spreewald – bis 27.12.2026. Kanow-Mühle Instagram-Adventskalender 2026: Leinöl-Pakete… | 12Ge",
-   "hinweis": null,
-   "gefunden": "2026-12-09",
-   "aktualisiert": "2026-12-09"
-  },
-  {
-   "id": "dm-drogeriemarkt-alverde-gewinnspiel",
-   "titel": "dm drogeriemarkt - alverde Gewinnspiel",
-   "veranstalter": "dm.de",
-   "url": "https://www.dm.de/glueckskind/gewinnspiele-und-produkttests/glueckskind-gewinnspiel-alverde-naturkosmetik-2971052",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-27",
-   "kategorie": "Baby & Kinder",
-   "land": "nur DE",
-   "ch": "nein",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": null,
-   "preis": "dm drogeriemarkt - alverde Gewinnspiel Bei dm drogeriemarkt werden in Kooperation mit alverde Naturkosmetik aktuell 100 alverde Pflegepakete verlost. Zur Teilnahme an diesem kostenlosen Gewinnspiel bitte einloggen oder r",
-   "hinweis": null,
-   "gefunden": "2026-12-11",
-   "aktualisiert": "2026-12-16"
-  },
-  {
-   "id": "dm-drogeriemarkt-babylove-gewinnspiel",
-   "titel": "dm drogeriemarkt - babylove Gewinnspiel",
-   "veranstalter": "dm.de",
-   "url": "https://www.dm.de/glueckskind/gewinnspiele-und-produkttests/glueckskind-gewinnspiel-babylove-bollerwagen-546758",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-27",
-   "kategorie": "Sonstiges",
-   "land": "nur DE",
-   "ch": "nein",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": null,
-   "preis": "dm drogeriemarkt - babylove Gewinnspiel Zusammen mit babylove wird bei diesem aktuellen Gewinnspiel beim dm drogeriemarkt jetzt monatlich ein FUXTEC Premium Bollerwagen inklusive Monatsvorrat babylove Premium Windeln ver",
-   "hinweis": null,
-   "gefunden": "2026-12-13",
-   "aktualisiert": "2026-12-17"
-  },
-  {
-   "id": "dm-drogeriemarkt-original-kinderhotels-europa-gewinnspiel",
-   "titel": "dm drogeriemarkt - ORIGINAL Kinderhotels Europa Gewinnspiel",
-   "veranstalter": "dm.de",
-   "url": "https://www.dm.de/glueckskind/gewinnspiele-und-produkttests/glueckskind-gewinnspiel-babylove-1889054",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-27",
-   "kategorie": "Baby & Kinder",
-   "land": "nur DE",
-   "ch": "nein",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": null,
-   "preis": "dm drogeriemarkt - ORIGINAL Kinderhotels Europa Gewinnspiel In Kooperation mit den ORIGINAL Kinderhotels Europa geht es bei diesem kostenlosen Gewinnspiel vom dm drogeriemarkt monatlich um einen Familienaufenthalt in ein",
-   "hinweis": null,
-   "gefunden": "2026-12-13",
-   "aktualisiert": "2026-12-17"
-  },
-  {
-   "id": "dm-drogeriemarkt-hipp-gewinnspiel",
-   "titel": "dm drogeriemarkt - HiPP Gewinnspiel",
-   "veranstalter": "dm.de",
-   "url": "https://www.dm.de/glueckskind/gewinnspiele-und-produkttests/glueckskind-gewinnspiel-hipp-2971096",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-27",
-   "kategorie": "Sonstiges",
-   "land": "nur DE",
-   "ch": "nein",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": null,
-   "preis": "dm drogeriemarkt - HiPP Gewinnspiel In Kooperation mit HiPP geht es bei diesem kostenlosen Gewinnspiel vom dm drogeriemarkt monatlich um 20 HiPP Produktpakete und einen Stokke Tripp Trapp Hochstuhl . Zur Teilnahme an die",
-   "hinweis": null,
-   "gefunden": "2026-12-15",
-   "aktualisiert": "2026-12-18"
-  },
-  {
-   "id": "dm-drogeriemarkt-grunspecht-gewinnspiel",
-   "titel": "dm drogeriemarkt - GRÜNSPECHT Gewinnspiel",
-   "veranstalter": "dm.de",
-   "url": "https://www.dm.de/glueckskind/gewinnspiele-und-produkttests/glueckskind-gewinnspiel-gruenspecht-2971118",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-27",
-   "kategorie": "Sonstiges",
-   "land": "nur DE",
-   "ch": "nein",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": null,
-   "preis": "dm drogeriemarkt - GRÜNSPECHT Gewinnspiel Beim dm drogeriemarkt läuft in Kooperation mit GRÜNSPECHT Naturprodukte ein kostenloses Gewinnspiel, bei dem jetzt 20 Wärme-Kuschelhasen verlost werden. Bitte loggen Sie sich als",
-   "hinweis": null,
-   "gefunden": "2026-12-16",
-   "aktualisiert": "2026-12-19"
-  },
-  {
-   "id": "dm-drogeriemarkt-pampers-gewinnspiel",
-   "titel": "dm drogeriemarkt - Pampers Gewinnspiel",
-   "veranstalter": "dm.de",
-   "url": "https://www.dm.de/glueckskind/gewinnspiele-und-produkttests/glueckskind-gewinnspiel-pampers-familienbox-164524",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-27",
-   "kategorie": "Sonstiges",
-   "land": "nur DE",
-   "ch": "nein",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": null,
-   "preis": "dm drogeriemarkt - Pampers Gewinnspiel In Kooperation mit Pampers werden bei diesem kostenlosen Gewinnspiel beim dm drogeriemarkt jetzt monatlich 50 Familienboxen mit praktischen Helfern, die den turbulenten Alltag leich",
-   "hinweis": null,
-   "gefunden": "2026-12-16",
-   "aktualisiert": "2026-12-21"
-  },
-  {
-   "id": "dm-drogeriemarkt-freche-freunde-kids-gewinnspiel",
-   "titel": "dm drogeriemarkt - Freche Freunde Kids Gewinnspiel",
-   "veranstalter": "dm.de",
-   "url": "https://www.dm.de/glueckskind/gewinnspiele-und-produkttests/glueckskind-gewinnspiel-freche-freunde-3461032",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-27",
-   "kategorie": "Sonstiges",
-   "land": "nur DE",
-   "ch": "nein",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": null,
-   "preis": "dm drogeriemarkt - Freche Freunde Kids Gewinnspiel Derzeit läuft beim dm drogeriemarkt ein kostenloses Gewinnspiel mit Freche Freunde Kids, bei dem 20 coocazoo Sporttaschen mit Freche Freunde Kids Snacks verlost werden. ",
-   "hinweis": null,
-   "gefunden": "2026-12-17",
-   "aktualisiert": "2026-12-22"
-  },
-  {
-   "id": "geniesserinnen-de-lee-gewinnspiel",
-   "titel": "geniesserinnen.de - LEE Gewinnspiel",
-   "veranstalter": "geniesserinnen.de",
-   "url": "https://www.geniesserinnen.de/das-leben-besteht-aus-duft-momenten/",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-27",
-   "kategorie": "Sonstiges",
-   "land": "DE",
-   "ch": "unklar",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": null,
-   "preis": "geniesserinnen.de - LEE Gewinnspiel Um die neuen Düfte von LEE dreht sich dieses kostenlose Gewinnspiel bei geniesserinnen.de , bei dem jetzt je ein Duft MORNING ROSE und VANILLA DUSK von LEE verlost werden. Zur Teilnahm",
-   "hinweis": null,
-   "gefunden": "2026-12-18",
-   "aktualisiert": "2026-12-23"
-  },
-  {
-   "id": "dm-drogeriemarkt-fruchtbar-gewinnspiel",
-   "titel": "dm drogeriemarkt - FruchtBar Gewinnspiel",
-   "veranstalter": "dm.de",
-   "url": "https://www.dm.de/glueckskind/gewinnspiele-und-produkttests/glueckskind-gewinnspiel-fruchtbar-2971074",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-27",
-   "kategorie": "Baby & Kinder",
-   "land": "nur DE",
-   "ch": "nein",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": null,
-   "preis": "dm drogeriemarkt - FruchtBar Gewinnspiel Bei dm drogeriemarkt werden aktuell die Snacks von FruchtBar vorgestellt. Passend dazu gibt es auch ein kostenloses Gewinnspiel, bei dem monatlich 20 FruchtBar Produktpakete und e",
-   "hinweis": null,
-   "gefunden": "2026-12-19",
-   "aktualisiert": "2026-12-24"
-  },
-  {
-   "id": "aida-ihf-handball-weltmeisterschaft-gewinnspiel",
-   "titel": "AIDA - IHF Handball Weltmeisterschaft Gewinnspiel",
-   "veranstalter": "aida.de",
-   "url": "https://aida.de/buchung/aktionen/gewinnspiele/handball-wm",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-27",
-   "kategorie": "Erlebnis",
-   "land": "DE",
-   "ch": "unklar",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": null,
-   "preis": "AIDA - IHF Handball Weltmeisterschaft Gewinnspiel Aktuell läuft bei AIDA ein kostenloses Gewinnspiel, bei dem je 4 VIP-Tickets und je 4 Tickets der Kategorie 1 pro Austragungsort (München, Stuttgart, Kiel, Magdeburg, Han",
-   "hinweis": null,
-   "gefunden": "2026-12-21",
-   "aktualisiert": "2026-12-26"
-  },
-  {
-   "id": "campervans-ravensburger-gewinnspiel",
-   "titel": "CamperVans - Ravensburger Gewinnspiel",
-   "veranstalter": "campervans.de",
-   "url": "https://www.campervans.de/vanlife/gewinnspiel-bulli-als-3d-puzzle/",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-27",
-   "kategorie": "Auto",
-   "land": "DE",
-   "ch": "unklar",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": null,
-   "preis": "CamperVans - Ravensburger Gewinnspiel In Kooperation mit Ravensburger läuft dieses kostenlose Gewinnspiel bei CamperVans . Wenn Sie das Gewinnformular ausfüllen und absenden haben Sie die Chance, ein VW T1 3D-Puzzle zu g",
-   "hinweis": null,
-   "gefunden": "2026-12-21",
-   "aktualisiert": "2026-12-26"
-  },
-  {
-   "id": "genussmaenner-de-lee-gewinnspiel",
-   "titel": "genussmaenner.de - LEE Gewinnspiel",
-   "veranstalter": "genussmaenner.de",
-   "url": "https://genussmaenner.de/aid=92984.phtml",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-27",
-   "kategorie": "Sonstiges",
-   "land": "DE",
-   "ch": "unklar",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": null,
-   "preis": "genussmaenner.de - LEE Gewinnspiel In Kooperation mit LEE geht es bei diesem kostenlosen Gewinnspiel von genussmaenner.de gerade um einen Herrenduft LEE 1889 URBAN BLACK . Zur Teilnahme bitte das Gewinnformular ausfüllen",
-   "hinweis": null,
-   "gefunden": "2026-12-22",
-   "aktualisiert": "2026-12-27"
-  },
-  {
-   "id": "muller-patchology-gewinnspiel",
-   "titel": "MÜLLER - Patchology Gewinnspiel",
-   "veranstalter": "mueller.de",
-   "url": "https://www.mueller.de/aktuelles/gewinnspiele/patchology-gewinnspiel/",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-27",
-   "kategorie": "Sonstiges",
-   "land": "DE",
-   "ch": "unklar",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": 130,
-   "preis": "MÜLLER - Patchology Gewinnspiel Passend zur Vorstellung der Masken von Patchology können Sie bei diesem kostenlosen Gewinnspiel vom Drogeriefilialisten MÜLLER eines von 10 Patchology Maskensets im Wert von jeweils etwa 1",
-   "hinweis": null,
-   "gefunden": "2026-12-24",
-   "aktualisiert": "2026-12-27"
-  },
-  {
-   "id": "familos-disney-weihnachtsgewinnspiel",
-   "titel": "familös - Disney Weihnachtsgewinnspiel",
-   "veranstalter": "dietestfamilie.de",
-   "url": "https://dietestfamilie.de/adventsgewinnspiel-disney-pixar-und-marvel-fanpaket-im-wert-von-rund-140-euro-gewinnen/",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-27",
-   "kategorie": "Sonstiges",
-   "land": "nur DE",
-   "ch": "nein",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": 140,
-   "preis": "familös - Disney Weihnachtsgewinnspiel Passend zum Weihnachtsfest geht es bei diesem kostenlosen Gewinnspiel von familös in Kooperation mit Disney um ein großes Disney-Paket im Gesamtwert von etwa 140 Euro. Bitte mit Nam",
-   "hinweis": null,
-   "gefunden": "2026-12-24",
-   "aktualisiert": "2026-12-27"
-  },
-  {
-   "id": "wochenspiegel-saarland-the-reflexx-gewinnspiel",
-   "titel": "Wochenspiegel Saarland - The REFLEXX Gewinnspiel",
-   "veranstalter": "wochenspiegelonline.de",
-   "url": "https://www.wochenspiegelonline.de/gewinnspiele/the-reflexx-zurueck-in-die-zukunft-der-80er",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-27",
-   "kategorie": "Sonstiges",
-   "land": "nur DE",
-   "ch": "nein",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": null,
-   "preis": "Wochenspiegel Saarland - The REFLEXX Gewinnspiel Am 26. Februar 2027 kommen The REFLEXX nach Saarbrücken. Wer live dabei sein möchte, sollte einen Blick auf dieses kostenlose Gewinnspiel beim Wochenspiegel Saarland werfe",
-   "hinweis": null,
-   "gefunden": "2026-12-26",
-   "aktualisiert": "2026-12-27"
-  },
-  {
-   "id": "die-genussentdecker-instagram-gewinnspiel",
-   "titel": "Die Genussentdecker - Instagram Gewinnspiel",
-   "veranstalter": "instagram.com",
-   "url": "https://www.instagram.com/p/DhLRyGKIATx/",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-27",
-   "kategorie": "Möbel & Wohnen",
-   "land": "nur DE",
-   "ch": "nein",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": 1700,
-   "preis": "Die Genussentdecker - Instagram Gewinnspiel Zum Abschluss der Adventsgewinnspiele verlosen die Genussentdecker (Rila) gemeinsam mit dem Grillhersteller MOESTA BBQ auf Instagram ein Grill- und Genuss-Paket . Der Gewinn um",
-   "hinweis": null,
-   "gefunden": "2026-12-26",
-   "aktualisiert": "2026-12-27"
-  },
-  {
-   "id": "rewe-produkttest-ja-milchbrotchen",
-   "titel": "REWE - Produkttest ja! Milchbrötchen",
-   "veranstalter": "produkttests.rewe.de",
-   "url": "https://produkttests.rewe.de/test/ja/milchbroetchen",
-   "via": null,
-   "quelle": "gewinnspiele-markt.de",
-   "frist": "2026-12-27",
-   "kategorie": "Sonstiges",
-   "land": "nur DE",
-   "ch": "nein",
-   "taeglich": false,
-   "captcha": null,
-   "newsletter": false,
-   "kosten": false,
-   "wert": null,
-   "preis": "REWE - Produkttest ja! Milchbrötchen Derzeit werden bei REWE wieder Produkttesterinnen gesucht! Dafür stehen jetzt 10.000 ja! Milchbrötchen zum Testen zur Verfügung. Wer auch testen möchte, loggt sich mit seinem REWE Kon",
-   "hinweis": null,
-   "gefunden": "2026-12-27",
-   "aktualisiert": "2026-12-27"
-  },
   {
    "id": "hitchecker-de-mordach-blutiger-schnee-gewinnspiel",
    "titel": "hitchecker.de - »Mordach - Blutiger Schnee« Gewinnspiel",
@@ -3012,7 +2459,7 @@
    "preis": "1x 1 AIDA-Reisegutschein über 5.000 € für eine Karibikreise inkl. Flug, einlösbar für alle… – Veranstalter: AIDA – bis 31.12.2026. AIDA Gewinnspiel: 5.000-Euro-Reisegutschein für die… | 12Gewinn Direkt zum Inhalt Menü ☰ ",
    "hinweis": null,
    "gefunden": "2026-12-07",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "city-dog-adventskalender-2026-reinigungsgerat-und-hundefutter-pakete-g",
@@ -4084,7 +3531,7 @@
    "preis": "alverde Kundenmagazin - Sudoku Gewinnspiel Im aktuellen alverde Kundenmagazin finden Sie wieder das Sudoku-Rätsel. Mit der richtigen Lösung können Sie eines von 12 Zahnpflege-Sets gewinnen. Zur Teilnahme loggen Sie sich ",
    "hinweis": null,
    "gefunden": "2026-12-26",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "bau-welt-de-tado-gewinnspiel",
@@ -4105,7 +3552,7 @@
    "preis": "bau-welt.de - tado Gewinnspiel Zur Vorstellung der smarten Thermostate von tado bei bau-welt.de läuft auch ein kostenloses Gewinnspiel. Dabei geht es gerade um einen Gutschein für den Webshop von tado.com im Wert von 200",
    "hinweis": null,
    "gefunden": "2026-12-26",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "gameswelt-fortnite-infinite-gewinnspiel",
@@ -4126,7 +3573,7 @@
    "preis": "Gameswelt - »Fortnite Infinite« Gewinnspiel Zur Vorstellung von »Fortnite Infinite« läuft bei Gameswelt ein kostenloses Gewinnspiel, bei dem eine GeForce RTX 5080 im Fortnite-Design verlost wird. Zur Teilnahme bitte die ",
    "hinweis": null,
    "gefunden": "2026-12-26",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "chf-1-000-bonusgeld",
@@ -4169,7 +3616,7 @@
    "preis": "BEBA Family - Family Club Gewinnspiel Wer sich als Neumitglied für den kostenlosen BEBA Family Club registriert, nimmt so auch an diesem kostenlosen Gewinnspiel von BEBA Family teil. Dabei geht es monatlich um 2 Tripp Tr",
    "hinweis": null,
    "gefunden": "2026-12-27",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "gewinnspiel-christ-gutschein",
@@ -4212,7 +3659,7 @@
    "preis": "dalli - Instagram Gewinnspiel Auf der Instagram-Seite von dalli läuft aktuell ein kostenloses Gewinnspiel! Dabei werden ein Saug- und Wischroboter mit dalli-Produktpaket als Hauptgewinn und 4 dalli-Produktpakete verlost.",
    "hinweis": null,
    "gefunden": "2026-12-27",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "finkbeiner-erdinger-gewinnspiel",
@@ -4233,7 +3680,7 @@
    "preis": "Finkbeiner - Erdinger Gewinnspiel Finkbeiner ist ein Getränke-Fachmarkt aus Ulm, der im Umkreis von ca. 150 km sowohl Filialen als auch einen Lieferservice für Privathaushalte, Büros und Vereine betreibt. Aktuell läuft h",
    "hinweis": null,
    "gefunden": "2026-12-27",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "finkbeiner-coca-cola-gewinnspiel",
@@ -4254,7 +3701,7 @@
    "preis": "Finkbeiner - Coca-Cola Gewinnspiel In Kooperation mit Coca-Cola läuft bei Finkbeiner aktuell ein kostenloses Gewinnspiel, bei dem 30 Coca-Cola X-Mas Pyjamas verlost werden. Zur Teilnahme bitte das Gewinnformular ausfülle",
    "hinweis": null,
    "gefunden": "2026-12-28",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "gorilla-deutschland-dezember-gewinnspiel",
@@ -4275,7 +3722,7 @@
    "preis": "GORILLA Deutschland - Dezember Gewinnspiel Bei GORILLA Deutschland läuft ein kostenloses Gewinnspiel, bei dem ein Homeboy-Outfit inklusive Inpeddo Fingerboard, GORILLA Wasserflasche und Blue Tomato Online-Shop-Gutschein ",
    "hinweis": null,
    "gefunden": "2026-12-29",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "alpenschnaps-alpengluck-gewinnspiel",
@@ -4296,7 +3743,7 @@
    "preis": "Alpenschnaps - Alpenglück Gewinnspiel Beim kostenlosen Alpenglück Gewinnspiel von Alpenschnaps werden monatlich 10 Hütten-Packerl mit zwei Filzhüten, einem Serviertablett, sechs Mini-Maßkrügen, einem Alpenschnaps-Geschen",
    "hinweis": null,
    "gefunden": "2026-12-29",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "blaupunkt-einbaugerate-instagram-gewinnspiel",
@@ -4317,7 +3764,7 @@
    "preis": "Blaupunkt Einbaugeräte - Instagram Gewinnspiel Zum Finale der Adventsgewinnspiele verlost Blaupunkt Einbaugeräte auf Instagram eine freistehende Kühl- und Gefrierkombination im Dark-Steel-Look . Für die Teilnahme müssen ",
    "hinweis": null,
    "gefunden": "2026-12-29",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "genussmaenner-de-delidia-gewinnspiel",
@@ -4338,7 +3785,7 @@
    "preis": "genussmaenner.de - Delidia Gewinnspiel Passend zur Vorstellung des Balsamico Deliziosissimo von Delidia läuft dieses kostenlose Gewinnspiel bei genussmaenner.de , bei dem eine Flasche Balsamico Deliziosissimo - 7 Jahre g",
    "hinweis": null,
    "gefunden": "2026-12-29",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "enkelkind-de-das-neinhorn-der-film-gewinnspiel",
@@ -4359,14 +3806,13 @@
    "preis": "Enkelkind.de - »Das NEINhorn - Der Film« Gewinnspiel Anlässlich des Kinostarts von »Das NEINhorn - Der Film« am 1. Januar 2027 läuft dieses kostenlose Gewinnspiel bei Enkelkind.de . Dabei geht es um 2 Fanpakete zum Film ",
    "hinweis": null,
    "gefunden": "2026-12-30",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "event-magazin-blue-lights-die-komplette-erste-staffel-gewinnspiel",
    "titel": "Event-Magazin - »Blue Lights - Die komplette erste Staffel« Gewinnspiel",
    "veranstalter": "promi-eventfotos.de",
    "url": "https://promi-eventfotos.de/2026/12/blue-lights-die-komplette-erste-staffel-voe-18-12-2026/",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-31",
@@ -4381,14 +3827,13 @@
    "preis": "Event-Magazin - »Blue Lights - Die komplette erste Staffel« Gewinnspiel Anlässlich des Heimkinostarts der kompletten ersten Staffel »Blue Lights« läuft beim Event-Magazin ein kostenloses Gewinnspiel. Verlost werden 2 DVD",
    "hinweis": null,
    "gefunden": "2026-12-30",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "event-magazin-der-high-protein-hype-gewinnspiel",
    "titel": "Event-Magazin - »Der High-Protein-Hype« Gewinnspiel",
    "veranstalter": "promi-eventfotos.de",
    "url": "https://promi-eventfotos.de/2026/12/der-high-protein-hype-erscheinungstermin-17-12-2026/",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2026-12-31",
@@ -4403,7 +3848,7 @@
    "preis": "Event-Magazin - »Der High-Protein-Hype« Gewinnspiel Passend zur Vorstellung des Buches »Der High-Protein-Hype« von Jan R. Thora und Andre Schmidt beim Event-Magazin gibt es auch ein kostenloses Gewinnspiel, bei dem jetzt",
    "hinweis": null,
    "gefunden": "2026-12-30",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "eatsmarter-weihnachts-gewinnspiel",
@@ -4510,7 +3955,7 @@
    "preis": "10x 2 Tickets für die Ausstellung „Die Impressionisten. Monet, Morisot, Renoir und ihr Netzwerk“ im…. Veranstalter: ARTE, bis 01.01.2027. ARTE-Gewinnspiel: Tickets für die… | 12Gewinn Direkt zum Inhalt Menü ☰ Neue Gewinn",
    "hinweis": null,
    "gefunden": "2026-12-13",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "arte-verlost-tickets-fur-ausstellung-das-vermachtnis-amazoniens",
@@ -4617,14 +4062,13 @@
    "preis": "film-rezensionen.de - »Carrie - Des Satans jüngste Tochter« Gewinnspiel Der Kinostart des Horrorfilms »Carrie - Des Satans jüngste Tochter« am 5. Januar 2027 bietet Anlass für dieses kostenlose Gewinnspiel bei film-rezen",
    "hinweis": null,
    "gefunden": "2026-12-29",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "beyondpixels-de-yu-gi-oh-trading-card-game-gewinnspiel",
    "titel": "BeyondPixels.de - Yu-Gi-Oh! TRADING CARD GAME Gewinnspiel",
    "veranstalter": "beyondpixels.de",
    "url": "https://www.beyondpixels.de/xmas-gewinnspiel-wir-verlosen-ein-grosses-yu-gi-oh-paket/",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-01",
@@ -4639,7 +4083,7 @@
    "preis": "BeyondPixels.de - Yu-Gi-Oh! TRADING CARD GAME Gewinnspiel In Kooperation mit KONAMI geht es bei diesem kostenlosen Gewinnspiel von BeyondPixels.de gerade um ein großes Yu-Gi-Oh! TRADING CARD GAME Paket . Zur Teilnahme bi",
    "hinweis": null,
    "gefunden": "2026-12-30",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "mucke-und-mehr-mick-flannery-gewinnspiel",
@@ -4667,7 +4111,6 @@
    "titel": "Moviebreak.de - »Dutton Ranch - Staffel 1« Gewinnspiel",
    "veranstalter": "moviebreak.de",
    "url": "https://www.moviebreak.de/gewinnspiele/die-yellowstone-saga-geht-weiter-gewinnt-dutton-ranch-staffel-1-auf-dvd-und-blu-ray",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-02",
@@ -4682,7 +4125,73 @@
    "preis": "Moviebreak.de - »Dutton Ranch - Staffel 1« Gewinnspiel Die erste Staffel »Dutton Ranch« gibt es jetzt auch fürs Heimkino! Dies bietet Anlass für dieses kostenlose Gewinnspiel bei Moviebreak.de , bei dem eine DVD-Box und ",
    "hinweis": null,
    "gefunden": "2026-12-30",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
+  },
+  {
+   "id": "moviebreak-de-disney-gewinnspiel",
+   "titel": "Moviebreak.de - Disney Gewinnspiel",
+   "veranstalter": "moviebreak.de",
+   "url": "https://www.moviebreak.de/gewinnspiele/grosses-weihnachtsgewinnspiel-gewinnt-fantastische-geschenke-von-disney-pixar-und-marvel",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-02",
+   "kategorie": "Baby & Kinder",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "Moviebreak.de - Disney Gewinnspiel Auch bei Moviebreak.de läuft zusammen mit Disney ein großes Weihnachtsgewinnspiel. Dabei werden neben einem LEGO-Set auch ein Pixar Paket und ein Marvel-Paket verlost. Als registrierter",
+   "hinweis": null,
+   "gefunden": "2026-12-31",
+   "aktualisiert": "2026-12-31"
+  },
+  {
+   "id": "moviebreak-de-avengers-doomsday-gewinnspiel",
+   "titel": "Moviebreak.de - »Avengers: Doomsday« Gewinnspiel",
+   "veranstalter": "moviebreak.de",
+   "url": "https://www.moviebreak.de/gewinnspiele/das-multiversum-steht-vor-dem-untergang-gewinnt-zwei-exklusive-fanpakete-zu-avengers-doomsday",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-02",
+   "kategorie": "Sonstiges",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "Moviebreak.de - »Avengers: Doomsday« Gewinnspiel Der aktuelle Kinofilm »Avengers: Doomsday« bietet Anlass für dieses kostenlose Gewinnspiel bei Moviebreak.de , bei dem 2 Fanpakete zu »Avengers: Doomsday« verlost werden. ",
+   "hinweis": null,
+   "gefunden": "2026-12-31",
+   "aktualisiert": "2026-12-31"
+  },
+  {
+   "id": "moviebreak-de-papayas-grosse-reise-gewinnspiel",
+   "titel": "Moviebreak.de - »Papayas große Reise« Gewinnspiel",
+   "veranstalter": "moviebreak.de",
+   "url": "https://www.moviebreak.de/gewinnspiele/eine-kunterbunte-entdeckungsreise-gewinnt-zwei-tolle-buecher-zum-kinostart-von-papayas-grosse-reise",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-02",
+   "kategorie": "Reisen",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "Moviebreak.de - »Papayas große Reise« Gewinnspiel Der aktuelle Kinofilm »Papayas große Reise« bietet Anlass für dieses kostenlose Gewinnspiel bei Moviebreak.de , Dabei geht es um die Bücher »Kunst: Zeichne wie die Natur.",
+   "hinweis": null,
+   "gefunden": "2026-12-31",
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "ich-liebe-kase-le-rustique-gewinnspiel",
@@ -4915,7 +4424,7 @@
    "preis": "HAMBURG MAGAZIN - »Das Dorf im Moor« Gewinnspiel Passend zur Vorstellung des Buches »Das Dorf im Moor« von Vanessa Boldt läuft dieses kostenlose Gewinnspiel beim HAMBURG MAGAZIN , bei dem 3 Bücher »Das Dorf im Moor« verl",
    "hinweis": null,
    "gefunden": "2026-12-28",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "film-rezensionen-de-disney-gewinnspiel",
@@ -4936,7 +4445,7 @@
    "preis": "film-rezensionen.de - Disney Gewinnspiel Zusammen mit Disney läuft bei film-rezensionen.de gerade ein kostenloses Weihnachtsgewinnspiel. Dabei werden ein eine Disney Vaiana - Bewegliche Modepuppe von Mattel, ein Disney u",
    "hinweis": null,
    "gefunden": "2026-12-29",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "olight-gewinnspiel-reise-zum-hauptsitz-in-china-oder-2-000-us-dollar-b",
@@ -5128,7 +4637,7 @@
    "preis": "COSMOPOLITAN - Tchibo Gewinnspiel Für entspannte Stunden zu Hause sorgt die neue kuschelige Loungewear von Tchibo! Anlässlich der Vorstellung bei COSMOPOLITAN gibt es auch ein kostenloses Gewinnspiel, bei dem ein Tchibo ",
    "hinweis": null,
    "gefunden": "2026-12-26",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "adventskalender-moments",
@@ -5616,7 +5125,7 @@
    "preis": "DER HUND - Weihnachtsgewinnspiel Hotel Magdalena Ins Zillertal entführt uns dieses kostenlose Weihnachtsgewinnspiel vom Magazin DER HUND . Verlost wird nämlich ein Aufenthalt im Wellnesshotel Magdalena in Tirol für 2 Per",
    "hinweis": null,
    "gefunden": "2026-12-26",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "eltern-de-aldiana-club-resorts-gewinnspiel",
@@ -5637,7 +5146,7 @@
    "preis": "Eltern.de - Aldiana Club Resorts Gewinnspiel Zur Vorstellung der Aldiana Club Resorts läuft dieses kostenlose Gewinnspiel bei Eltern.de . Dabei wird ein Aldiana Merchandise-Paket verlost. Die Teilnahme setzt die Anmeldun",
    "hinweis": null,
    "gefunden": "2026-12-26",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "gq-magazin-samsung-gewinnspiel",
@@ -5679,7 +5188,7 @@
    "preis": "DER HUND - Weihnachtsgewinnspiel Sebo Auch die Marke Happy Sebo beteiligt sich beim Weihnachtsgewinnspiel vom Magazin DER HUND . Verlost wird hierbei ein SEBO BALANCE A1 GREY . Zur Teilnahme am Weihnachtsgewinnspiel bitt",
    "hinweis": null,
    "gefunden": "2026-12-27",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "eltern-de-bruder-gewinnspiel",
@@ -5700,7 +5209,7 @@
    "preis": "Eltern.de - Bruder Gewinnspiel Zur Vorstellung der Landwirtschaftsfahrzeuge von Bruder bei Eltern.de läuft auch ein kostenloses Gewinnspiel, bei dem ein Bruder Landwirtschafts-Set verlost wird. Die Teilnahme setzt die An",
    "hinweis": null,
    "gefunden": "2026-12-27",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "coop-pronto-gutscheine",
@@ -5745,6 +5254,28 @@
    "hinweis": null,
    "gefunden": "2026-12-29",
    "aktualisiert": "2026-12-29"
+  },
+  {
+   "id": "moviebreak-de-mutiny-gewinnspiel",
+   "titel": "Moviebreak.de - »Mutiny« Gewinnspiel",
+   "veranstalter": "moviebreak.de",
+   "url": "https://www.moviebreak.de/gewinnspiele/keine-gnade-auf-hoher-see-gewinnt-den-actionthriller-mutiny-mit-jason-statham-auf-blu-ray",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-06",
+   "kategorie": "Sonstiges",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "Moviebreak.de - »Mutiny« Gewinnspiel Der Heimkinostart von »Mutiny« bietet Anlass für dieses kostenlose Gewinnspiel bei Moviebreak.de , Dabei geht es um 2 Blu-rays »Mutiny« . Als registrierter User bitte einloggen und de",
+   "hinweis": null,
+   "gefunden": "2026-12-31",
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "gastro-news-adventkalender-afternoon-tea-fur-zwei-gewinnen",
@@ -5894,7 +5425,7 @@
    "preis": "FÜR SIE - »Die Venus von Paris« Gewinnspiel Zum Kinostart der Romanze »Die Venus von Paris« läuft dieses kostenlose Gewinnspiel bei der FÜR SIE . Dabei werden 5x 2 Kinotickets für »Die Venus von Paris« und 6 Raumdüfte vo",
    "hinweis": null,
    "gefunden": "2026-12-29",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "gewinnspiel-beauty-set",
@@ -6048,6 +5579,28 @@
    "aktualisiert": "2026-12-29"
   },
   {
+   "id": "munchner-wochenanzeiger-minguett-quartett-gewinnspiel",
+   "titel": "Münchner Wochenanzeiger - Minguett Quartett Gewinnspiel",
+   "veranstalter": "wochenanzeiger.de",
+   "url": "https://www.wochenanzeiger.de/neujahrskonzert-mit-dem-minguett-quartett/cnt-id-ps-f1674728-54cf-4ba4-af63-1d54d5d0c989",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-08",
+   "kategorie": "Erlebnis",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "Münchner Wochenanzeiger - Minguett Quartett Gewinnspiel Passend zum Neujahrskonzert mit dem Minguett Quartett am 15. Januar 2027 im Kulturzentrum Taufkirchen läuft beim Münchner Wochenanzeiger jetzt ein kostenloses Gewin",
+   "hinweis": null,
+   "gefunden": "2026-12-31",
+   "aktualisiert": "2026-12-31"
+  },
+  {
    "id": "hitchecker-de-wapo-berlin-gewinnspiel",
    "titel": "hitchecker.de - »WaPo Berlin« Gewinnspiel",
    "veranstalter": "hitchecker.de",
@@ -6094,7 +5647,6 @@
    "titel": "geniesserinnen.de - »Du darfst gelassen älter werden« Gewinnspiel",
    "veranstalter": "geniesserinnen.de",
    "url": "https://www.geniesserinnen.de/du-darfst-gelassen-aelter-werden/",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-09",
@@ -6109,7 +5661,7 @@
    "preis": "geniesserinnen.de - »Du darfst gelassen älter werden« Gewinnspiel Passend zur Vorstellung des Buches »Du darfst gelassen älter werden« von Ichiro Kishimi geht es bei diesem kostenlosen Gewinnspiel bei geniesserinnen.de g",
    "hinweis": null,
    "gefunden": "2026-12-30",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "gofeminin-wonka-gewinnspiel",
@@ -6302,7 +5854,7 @@
    "preis": "55PLUS-magazin - »Freiluft-Welten. Das Insel-Abenteuer« Gewinnspiel Zur Vorstellung des Gesellschaftsspiels »Freiluft-Welten. Das Insel-Abenteuer« von Denkriesen läuft dieses kostenlose Gewinnspiel beim 55PLUS-magazin , ",
    "hinweis": null,
    "gefunden": "2026-12-26",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "bergwelten-magazin-salewa-gewinnspiel",
@@ -6323,7 +5875,7 @@
    "preis": "Bergwelten-Magazin - Salewa Gewinnspiel In Kooperation mit Salewa läuft beim Bergwelten-Magazin gerade ein kostenloses Gewinnspiel. Dabei wird eine Fanes Sarner Light Hybrid Jacke von Salewa im Wert von 260 Euro verlost.",
    "hinweis": null,
    "gefunden": "2026-12-27",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "glamour-schwarzkopf-taft-gewinnspiel",
@@ -6344,7 +5896,7 @@
    "preis": "GLAMOUR - Schwarzkopf taft Gewinnspiel Bei diesem kostenlosen Gewinnspiel von GLAMOUR geht es aktuell um 5 Schwarzkopf taft GOOD HAIR Wohlfühlpakete inklusive Sporttasche mit Flaschenhalter, Trinkflasche, Pilates-Socken ",
    "hinweis": null,
    "gefunden": "2026-12-28",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "tvdirekt-wonka-gewinnspiel",
@@ -6598,7 +6150,29 @@
    "preis": "GLAMOUR - Tchibo Gewinnspiel KaffeeliebhaberInnen aufgepasst! Bei diesem diesem kostenlosen Gewinnspiel von GLAMOUR geht es gerade um ein Kaffeezubereitungsset von Tchibo mit Lapressa Siebträgermaschine, Mühle, Knock Box",
    "hinweis": null,
    "gefunden": "2026-12-28",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
+  },
+  {
+   "id": "moritz-tura-fasching-gewinnspiel",
+   "titel": "MORITZ - TURA-Fasching Gewinnspiel",
+   "veranstalter": "www2.moritz.de",
+   "url": "https://www2.moritz.de/verlosungen/?participateLottery=2367",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-11",
+   "kategorie": "Uhren & Schmuck",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "MORITZ - TURA-Fasching Gewinnspiel Zum 1. TURA-Fasching mit der Rockband Xtreme am 16. Januar 2027 in Untermünkheim läuft dieses kostenlose Gewinnspiel beim Stadtmagazin MORITZ . Verlost werden dabei 3x 2 Tickets für den",
+   "hinweis": null,
+   "gefunden": "2026-12-31",
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "autozeitung-tolino-vision-color-gewinnspiel",
@@ -6682,7 +6256,7 @@
    "preis": "COSMOPOLITAN - tolino vision color Gewinnspiel Passend zur Vorstellung des eReaders tolino vision color läuft dieses kostenlose Gewinnspiel bei COSMOPOLITAN . Verlost wird ein tolino vision color inklusive Eingabestift i",
    "hinweis": null,
    "gefunden": "2026-12-27",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "geniesserinnen-de-winterasche-gewinnspiel",
@@ -6703,7 +6277,7 @@
    "preis": "geniesserinnen.de - »Winterasche« Gewinnspiel Passend zur Vorstellung des Kriminalromans »Winterasche« von Sundström Mikkelsen geht es bei diesem kostenlosen Gewinnspiel bei geniesserinnen.de gerade um ein Buch »Winteras",
    "hinweis": null,
    "gefunden": "2026-12-29",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "athesia-medien-gewinnspiel-romantic-suite-im-sudtiroler-hotel-gewinnen",
@@ -7021,7 +6595,7 @@
    "preis": "Autozeitung - medisana Gewinnspiel Warme Wohlfühlmomente an kalten Tagen verspricht dieses kostenlose Gewinnspiel bei der Autozeitung ! Verlost werden nämlich 4 medisana Wärme-Wohlfühlpakete mit Fußwärmer und Heizkissen.",
    "hinweis": null,
    "gefunden": "2026-12-27",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "bergzeit-magazin-arc-teryx-gewinnspiel",
@@ -7042,7 +6616,7 @@
    "preis": "Bergzeit Magazin - Arc´teryx Gewinnspiel In Kooperation mit Arc´teryx läuft dieses kostenlose Gewinnspiel bei Bergzeit Magazin . Dabei haben Sie jetzt die Chance, eine Arc´teryx Freeride-Jacke als Damen- oder Herrenmodel",
    "hinweis": null,
    "gefunden": "2026-12-28",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "gewinne-art-on-ice-tickets",
@@ -7277,7 +6851,7 @@
    "preis": "GLAMOUR - Anastasia Beverly Hill Gewinnspiel Um 5 Beauty-Gewinnpakete von Anastasia Beverly Hills im Wert von jeweils etwa 124 Euro geht es bei diesem kostenlosen Gewinnspiel von GLAMOUR . Zur Teilnahme einfach das Gewin",
    "hinweis": null,
    "gefunden": "2026-12-29",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "gq-magazin-jacob-jensen-gewinnspiel",
@@ -7298,7 +6872,7 @@
    "preis": "GQ-Magazin - Jacob Jensen Gewinnspiel Bei einem aktuellen Gewinnspiel vom GQ-Magazin geht es gerade um eine Uhr Aekvator 1006 von Jacob Jensen im Wert von etwa 995 Euro. Dazu füllen Sie einfach das Gewinnformular aus und",
    "hinweis": null,
    "gefunden": "2026-12-29",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "cityguide-rhein-neckar-whitechapel-gewinnspiel",
@@ -7319,7 +6893,7 @@
    "preis": "Cityguide Rhein-Neckar - Whitechapel Gewinnspiel Zum Konzert von Whitechapel am 23. Januar 2027 in Frankfurt am Main läuft dieses kostenlose Gewinnspiel beim Cityguide Rhein-Neckar . Dabei werden 2x 2 Tickets für Whitech",
    "hinweis": null,
    "gefunden": "2026-12-29",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "auszeit-in-saas-fee",
@@ -7348,7 +6922,6 @@
    "titel": "Cityguide Rhein-Neckar - Catch Your Breath Gewinnspiel",
    "veranstalter": "cityguide-rhein-neckar.de",
    "url": "https://cityguide-rhein-neckar.de/catch-your-breath/",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-15",
@@ -7363,14 +6936,13 @@
    "preis": "Cityguide Rhein-Neckar - Catch Your Breath Gewinnspiel Wer Catch Your Breath live erleben möchte, sollte einen Blick auf dieses kostenlose Gewinnspiel beim Cityguide Rhein-Neckar werfen. Dabei geht es nämlich um 2x 2 Tic",
    "hinweis": null,
    "gefunden": "2026-12-30",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "cityguide-rhein-neckar-mick-flannery-gewinnspiel",
    "titel": "Cityguide Rhein-Neckar - Mick Flannery Gewinnspiel",
    "veranstalter": "cityguide-rhein-neckar.de",
    "url": "https://cityguide-rhein-neckar.de/mick-flannery-kommt-im-februar-2027-nach-frankfurt-2/",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-15",
@@ -7385,7 +6957,7 @@
    "preis": "Cityguide Rhein-Neckar - Mick Flannery Gewinnspiel Mick Flannery geht im Februar 2027 auf Europa-Tour! Passend dazu kann man beim Cityguide Rhein-Neckar an einem kostenlosen Gewinnspiel teilnehmen. Verlost werden dabei e",
    "hinweis": null,
    "gefunden": "2026-12-30",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "cosmopolitan-weihnachtsgewinnspiel-disney-geschenkpaket-im-wert-von-35",
@@ -7491,7 +7063,7 @@
    "preis": "Autozeitung - Disney Gewinnspiel In die Welt von Disney, Pixar, Marvel & Star Wars entführt uns dieses kostenlose Gewinnspiel bei der Autozeitung . Dabei geht es um ein großes Disney Weihnachtspaket im Gesamtwert von etw",
    "hinweis": null,
    "gefunden": "2026-12-29",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "bergwelten-magazin-glerups-gewinnspiel",
@@ -7512,7 +7084,7 @@
    "preis": "Bergwelten-Magazin - Glerups Gewinnspiel Derzeit läuft beim Bergwelten-Magazin ein kostenloses Gewinnspiel in Kooperation mit Glerups, bei dem ein Paar Glerups Filzstiefel verlost wird. Zur Teilnahme bitte das Gewinnform",
    "hinweis": null,
    "gefunden": "2026-12-30",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "dm-drogeriemarkt-bad-heilbrunner-gewinnspiel",
@@ -7533,7 +7105,7 @@
    "preis": "dm drogeriemarkt - Bad Heilbrunner Gewinnspiel Passend zur Vorstellung der Tees von Bad Heilbrunner beim dm drogeriemarkt gibt es auch ein kostenloses Gewinnspiel. Dabei werden 3 Bad Heilbrunner Wohlfühl-Bundles mit Tees",
    "hinweis": null,
    "gefunden": "2026-12-30",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "bell-solis-tischgrill",
@@ -7724,7 +7296,7 @@
    "preis": "FREUNDIN - Mionetto Gewinnspiel In Kooperation mit Mionetto geht es bei diesem kostenlosen Gewinnspiel bei der FREUNDIN jetzt um 2 Mionetto Genusspakete inklusive Gutschein von Codello im Wert von 100 Euro . Dazu füllen ",
    "hinweis": null,
    "gefunden": "2026-12-26",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "freundin-revell-gewinnspiel",
@@ -7745,7 +7317,7 @@
    "preis": "FREUNDIN - Revell Gewinnspiel Magische Weihnachten verspricht dieses kostenlose Gewinnspiel bei der FREUNDIN . Verlost wird ein Tiny Adventures Book Nooks von Revell . Zur Teilnahmefüllen Sie bitte das Gewinnformular aus",
    "hinweis": null,
    "gefunden": "2026-12-30",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "logistik-heute-jahresgewinnspiel-google-pixel-10a-gewinnen",
@@ -7874,7 +7446,7 @@
    "preis": "GQ-Magazin - MCM Gewinnspiel In Kooperation mit MCM geht es bei diesem kostenlosen Gewinnspiel vom GQ-Magazin gerade um einen Marcel Backpack im Wert von etwa 1.580 Euro. Dazu füllen Sie einfach das Gewinnformular aus un",
    "hinweis": null,
    "gefunden": "2026-12-30",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "ein-herz-fur-tiere-zwei-hundebetten-im-kreuzwortratsel-gewinnspiel-gew",
@@ -7918,7 +7490,7 @@
    "preis": "1x 1× Meaco Airdryer Arete Two 12L (Luftentfeuchter mit Wäschetrocknungsmodus und HEPA-H13-Filter…. Veranstalter: Autozeitung, bis 20.01.2027. Autozeitung verlost Meaco Airdryer Arete Two 12L | 12Gewinn Direkt zum Inhalt",
    "hinweis": null,
    "gefunden": "2026-12-12",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "lecker-gewinnspiel-meaco-airdryer-arete-two-12l-gewinnen",
@@ -8004,7 +7576,7 @@
    "preis": "Armbanduhren Magazin - Jacob Jensen Aekvator 1006 Gewinnspiel Das Armbanduhren Magazin ist eine Zeitschrift, die regelmäßig über mechanische Uhren, Uhrentechnik und Neuheiten aus der Uhrenwelt berichtet. Aktuell läuft hi",
    "hinweis": null,
    "gefunden": "2026-12-28",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "autozeitung-verlost-sandisk-creator-phone-ssd-mit-1-tb-gewinnen",
@@ -8090,7 +7662,7 @@
    "preis": "FREUNDIN - Therabody Gewinnspiel Um schöne Haut dreht sich dieses kostenlose Gewinnspiel bei der FREUNDIN . Dabei wird ein Anti-Aging-Bundle von Therabody , bestehend aus TheraFace Mask und Neck & Chest LED für eine durc",
    "hinweis": null,
    "gefunden": "2026-12-28",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "glamour-febreze-gewinnspiel",
@@ -8111,7 +7683,7 @@
    "preis": "GLAMOUR - Febreze Gewinnspiel Um die limitierten Winterdüfte von Febreze dreht sich dieses kostenlose Gewinnspiel bei GLAMOUR . Dabei kann man eines von 5 Febreze Winterpaketen inklusive Wunschgutschein im Wert von 75 Eu",
    "hinweis": null,
    "gefunden": "2026-12-30",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "autozeitung-verlost-geschirrset-von-villeroy-boch-mit-ferrero",
@@ -8368,7 +7940,7 @@
    "preis": "hitchecker.de - Serien der Woche Gewinnspiel Um die Serien der Woche im TV und bei den Streaming-Diensten dreht sich dieses kostenlose Gewinnspiel bei hitchecker.de . Dabei wird eine DVD »Die Stadt, die es nicht gibt« au",
    "hinweis": null,
    "gefunden": "2026-12-28",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "homeplaza-verlost-apple-airpods-pro-3-in-ear-kopfhorer",
@@ -8499,7 +8071,7 @@
    "preis": "effect® - Instagram Gewinnspiel effect® ist ein Energy-Drink mit Koffein und Taurin, der wach macht und frisch schmeckt. Auf dem Instagram-Kanal der Marke läuft ein kostenloses Gewinnspiel, bei dem eine PlayStation 5 Pro",
    "hinweis": null,
    "gefunden": "2026-12-28",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "astrowoche-donkey-kong-bananza-gewinnspiel",
@@ -8520,7 +8092,7 @@
    "preis": "Astrowoche - »Donkey Kong Bananza« Gewinnspiel Die Vorstellung des Videospiels »Donkey Kong Bananza« bietet Anlass für dieses kostenlose Gewinnspiel bei Astrowoche . Dabei wird das Spiel »Donkey Kong Bananza« für Nintend",
    "hinweis": null,
    "gefunden": "2026-12-30",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "horzu-adventskalender-2026",
@@ -8650,7 +8222,7 @@
    "preis": "Astrowoche - HONOR Gewinnspiel Anlässlich der Vorstellung der Premium-Smartwatch HONOR Watch 6 Pro bei Astrowoche gibt es auch ein kostenloses Gewinnspiel. Dabei wird die HONOR Watch 6 Pro im Wert von etwa 250 Euro verlo",
    "hinweis": null,
    "gefunden": "2026-12-26",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "hitchecker-de-friesland-gewinnspiel",
@@ -8671,7 +8243,7 @@
    "preis": "hitchecker.de - »Friesland« Gewinnspiel Um den neuen Film der Reihe »Friesland« dreht sich dieses kostenlose Gewinnspiel bei hitchecker.de . Verlost wird eine DVD »Friesland« mit den Folgen \"Der letzte Häuptling\" und \"Fr",
    "hinweis": null,
    "gefunden": "2026-12-29",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "arte-gewinnspiel-2-tickets-fur-die-portrats-ausstellung-in-berlin",
@@ -8714,14 +8286,13 @@
    "preis": "hitchecker.de - »Emily In Paris« Gewinnspiel Aktuelle News zur TV-Serie »Emily In Paris« beim Streaming-Dienst Netflix finden Sie gerade bei hitchecker.de . Passend dazu läuft ein kostenloses Gewinnspiel, bei dem ein Rom",
    "hinweis": null,
    "gefunden": "2026-12-29",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "hitchecker-de-ms-x-gewinnspiel",
    "titel": "hitchecker.de - »Ms. X« Gewinnspiel",
    "veranstalter": "hitchecker.de",
    "url": "https://www.hitchecker.de/tv-film/neuigkeiten/ms-x-serienstart-bei-prosieben-fun.html",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-29",
@@ -8736,7 +8307,7 @@
    "preis": "hitchecker.de - »Ms. X« Gewinnspiel Anlässlich des Starts der Serie »Ms. X« bei ProSieben Fun finden Sie gerade bei hitchecker.de ein kostenloses Gewinnspiel, bei dem ein Reiseführer »Neuseeland: Reisen mit Insider-Tipps",
    "hinweis": null,
    "gefunden": "2026-12-30",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "spar-jori-malwettbewerb-naschbox-fur-kinder-gewinnen",
@@ -8765,7 +8336,6 @@
    "titel": "hitchecker.de - »Ein Ort, der sich Zuhause nennt« Gewinnspiel",
    "veranstalter": "hitchecker.de",
    "url": "https://www.hitchecker.de/tv-film/neuigkeiten/ein-ort-der-sich-zuhause-nennt.html",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-30",
@@ -8780,7 +8350,7 @@
    "preis": "hitchecker.de - »Ein Ort, der sich Zuhause nennt« Gewinnspiel Zum Zweiteiler »Ein Ort, der sich Zuhause nennt«, der Weihnachten im Ersten lief, läuft dieses kostenlose Gewinnspiel bei hitchecker.de . Verlost wird dabei e",
    "hinweis": null,
    "gefunden": "2026-12-30",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "dem-rewe-reisen-seetel-ahlbeck",
@@ -9124,7 +8694,7 @@
    "preis": "falstaff Happy Life - Generali Gewinnspiel Zusammen mit der Generali kann man bei diesem kostenlosen Gewinnspiel von falstaff Happy Life gerade eines von 2 \"Rundum gesund Wohlfühl\"-Packages gewinnen kann. Zur Teilnahme a",
    "hinweis": null,
    "gefunden": "2026-12-27",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "eatsmarter-gefu-gewinnspiel",
@@ -9145,7 +8715,7 @@
    "preis": "EatSmarter - GEFU Gewinnspiel Um fermentiertes Gemüse dreht sich dieses kostenlose Gewinnspiel bei EatSmarter . Dabei werden 5 NATIVO Fermentier-Sets von GEFU verlost. Bitte einfach die gestellte Preisfrage beantworten. ",
    "hinweis": null,
    "gefunden": "2026-12-29",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "verlosung-staubsauger",
@@ -9254,7 +8824,7 @@
    "preis": "falstaff Happy Life - Rondell Gewinnspiel Bei diesem kostenlosen Gewinnspiel von falstaff Happy Life kann man gerade ein Dinner im Rondell am Cobenzl in Wien im Wert von etwa 150 Euro für 2 Personen gewinen. Zur Teilnahm",
    "hinweis": null,
    "gefunden": "2026-12-30",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "gewinnspiel-bei-schauvorbei-3-monsterkiste-von-schmidt-spiele",
@@ -9533,7 +9103,7 @@
    "preis": "9monate.de - PERLWEISS Gewinnspiel Anlass für dieses kostenlose Gewinnspiel bei 9monate.de bietet das 50. Jubiläum von PERLWEISS. Dabei werden jetzt 5 dm-Gutscheine im Wert von jeweils 50 Euro inklusive PERLWEISS Produkt",
    "hinweis": null,
    "gefunden": "2026-12-27",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "gofeminin-perlweiss-gewinnspiel",
@@ -9554,7 +9124,7 @@
    "preis": "gofeminin - PERLWEISS Gewinnspiel Anlass für dieses kostenlose Gewinnspiel bei gofeminin bietet das 50. Jubiläum von PERLWEISS. Dabei werden jetzt 5 dm-Gutscheine im Wert von jeweils 50 Euro inklusive PERLWEISS Produktpa",
    "hinweis": null,
    "gefunden": "2026-12-30",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "greenlifestyle-die-gute-schokolade-gewinnspiel",
@@ -11218,7 +10788,7 @@
    "preis": "AngelSpezi - Shimano Rute Gewinnspiel AnglerInnen aufgepasst! Bei AngelSpezi gibt es wieder ein kostenloses Gewinnspiel, bei dem eine Shimano Aero X2 Pellet Waggler Rute im Wert von etwa 70 Euro verlost wird. Wenn Sie an",
    "hinweis": null,
    "gefunden": "2026-12-28",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "boklunder-prinzessin-lillifee-entdecke-die-zauberkraft-gewinnspiel",
@@ -11239,7 +10809,7 @@
    "preis": "Böklunder - »Prinzessin Lillifee - Entdecke die Zauberkraft« Gewinnspiel Böklunder ist bekannt für seine Würstchen im Glas. Aktuell läuft hier ein kostenloses Gewinnspiel zum Kinostart des Films »Prinzessin Lillifee - En",
    "hinweis": null,
    "gefunden": "2026-12-28",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "hamburg-magazin-makey-friends-gewinnspiel",
@@ -11260,7 +10830,7 @@
    "preis": "HAMBURG MAGAZIN - »Makey & Friends« Gewinnspiel Passend zur Vorstellung der 2. Ausgabe des Heftes »Makey & Friends« läuft dieses kostenlose Gewinnspiel beim HAMBURG MAGAZIN , bei dem 3 Hefte »Makey & Friends« verlost wer",
    "hinweis": null,
    "gefunden": "2026-12-29",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   },
   {
    "id": "glockner-von-notre-dame-tickets",
@@ -11303,7 +10873,7 @@
    "preis": "apfelpage.de - Weihnachtsgewinnspiel Passend zum Heiligabend veranstaltet das Technik-Portal apfelpage.de gemeinsam mit Displine ein kostenloses Gewinnspiel, bei dem eine Sunset Tischkonsole für das iPad verlost wird. Fü",
    "hinweis": null,
    "gefunden": "2026-12-30",
-   "aktualisiert": "2026-12-30"
+   "aktualisiert": "2026-12-31"
   }
  ]
 }
