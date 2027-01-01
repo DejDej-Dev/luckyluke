@@ -1,24 +1,24 @@
 {
- "updated": "2027-01-01T01:23:38.982Z",
+ "updated": "2027-01-01T12:45:59.656Z",
  "stats": {
-  "alle-wettbewerbe.ch": {
-   "gefunden": 0,
-   "sek": 2
-  },
-  "alle-schweizer-wettbewerbe.ch": {
-   "gefunden": 0,
-   "sek": 2
-  },
   "12gewinn.de": {
    "gefunden": 0,
    "sek": 2
   },
+  "alle-wettbewerbe.ch": {
+   "gefunden": 42,
+   "sek": 3
+  },
+  "alle-schweizer-wettbewerbe.ch": {
+   "gefunden": 37,
+   "sek": 5
+  },
   "gewinnspiele-markt.de": {
    "gefunden": 75,
-   "sek": 11
+   "sek": 10
   },
-  "neu": 13,
-  "total": 518,
+  "neu": 18,
+  "total": 536,
   "offenNeu": 0
  },
  "contests": [
@@ -4165,7 +4165,7 @@
    "preis": "Wettbewerb: Zermatt-Weekend Bei der Verlosung von Cher-Mignon gibt es ein unvergessliches Wochenende in Zermatt zu gewinnen. Gratis mitmachen & gewinnen Teilnahmeschluss: 03.01.2027 reisen",
    "hinweis": null,
    "gefunden": "2026-12-27",
-   "aktualisiert": "2026-12-31"
+   "aktualisiert": "2027-01-01"
   },
   {
    "id": "hamburg-magazin-das-dorf-im-moor-gewinnspiel",
@@ -4214,7 +4214,6 @@
    "titel": "REWE - Produkttest ja! Mini Mozzarella",
    "veranstalter": "produkttests.rewe.de",
    "url": "https://produkttests.rewe.de/test/ja/minimozzarella",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-03",
@@ -4227,6 +4226,50 @@
    "kosten": false,
    "wert": null,
    "preis": "REWE - Produkttest ja! Mini Mozzarella Derzeit werden bei REWE wieder Produkttesterinnen gesucht! Dafür stehen jetzt 10.000 ja! Mini Mozzarella zum Testen zur Verfügung. Wer auch testen möchte, loggt sich mit seinem REWE",
+   "hinweis": null,
+   "gefunden": "2027-01-01",
+   "aktualisiert": "2027-01-01"
+  },
+  {
+   "id": "man-s-world-tickets",
+   "titel": "Man’s World Tickets",
+   "veranstalter": "stilpalast.ch",
+   "url": "https://www.stilpalast.ch/mans-world-zuerich-2027/",
+   "detail": "https://www.alle-schweizer-wettbewerbe.ch/gewinne-mans-world-tickets-2027/",
+   "via": "https://www.alle-schweizer-wettbewerbe.ch/out/mans-world-zuerich-202-tickets-gewinnen",
+   "quelle": "alle-schweizer-wettbewerbe.ch",
+   "frist": "2027-01-03",
+   "kategorie": "Erlebnis",
+   "land": "CH",
+   "ch": "ok",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "Endet bald ';\" onkeydown=\"if(event.key==='Enter'||event.key===' '){event.preventDefault();event.stopPropagation();this.click();}\"> Man’s World Tickets gewinnen Stilpalast verlost aktuell Tickets für einen erlebnisreichen",
+   "hinweis": null,
+   "gefunden": "2027-01-01",
+   "aktualisiert": "2027-01-01"
+  },
+  {
+   "id": "climaqua-instagram-gewinnspiel",
+   "titel": "CLIMAQUA - Instagram Gewinnspiel",
+   "veranstalter": "instagram.com",
+   "url": "https://www.instagram.com/p/Dha_z2_ISHY/",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-03",
+   "kategorie": "Technik",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "CLIMAQUA - Instagram Gewinnspiel Der Hersteller CLIMAQUA verlost auf Instagram 2 Wasserwände VIO L aus echtem Naturschiefer (116 cm hoch) in der jeweils genannten Wunschfarbe Anthrazit oder Rusty. Für die Teilnahme müsse",
    "hinweis": null,
    "gefunden": "2027-01-01",
    "aktualisiert": "2027-01-01"
@@ -4428,7 +4471,6 @@
    "titel": "RCRmagazin - »Carrie - Des Satans jüngste Tochter« Gewinnspiel",
    "veranstalter": "rcrmagazin.de",
    "url": "https://www.rcrmagazin.de/2026/12/17/carrie-des-satans-juengste-tochter-ist-zurueck-kinogutscheine-gewinnen/",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-04",
@@ -4450,7 +4492,6 @@
    "titel": "TV MOVIE - Tchibo Gewinnspiel",
    "veranstalter": "tvmovie.de",
    "url": "https://www.tvmovie.de/gewinnspiele/stay-cosy-stay-happy-mit-tchibo",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-04",
@@ -4463,6 +4504,28 @@
    "kosten": false,
    "wert": 100,
    "preis": "TV MOVIE - Tchibo Gewinnspiel Für entspannte Stunden zu Hause sorgt die neue kuschelige Loungewear von Tchibo! Anlässlich der Vorstellung bei TV MOVIE gibt es auch ein kostenloses Gewinnspiel, bei dem ein Tchibo Gutschei",
+   "hinweis": null,
+   "gefunden": "2027-01-01",
+   "aktualisiert": "2027-01-01"
+  },
+  {
+   "id": "beyondpixels-de-ezviz-gewinnspiel",
+   "titel": "BeyondPixels.de - EZVIZ Gewinnspiel",
+   "veranstalter": "beyondpixels.de",
+   "url": "https://www.beyondpixels.de/xmas-gewinnspiel-wir-verlosen-drei-smarte-kameras-von-ezviz/",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-04",
+   "kategorie": "Sonstiges",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "BeyondPixels.de - EZVIZ Gewinnspiel Um die smarten Überwachungskameras von EZVIZ dreht sich dieses kostenlose Weihnachtsgewinnspiel von BeyondPixels.de . Dabei geht es um eine EZVIZ C6N G1 4K Innenkamera , eine EZVIZ C8c",
    "hinweis": null,
    "gefunden": "2027-01-01",
    "aktualisiert": "2027-01-01"
@@ -5168,7 +5231,7 @@
    "preis": "Verlosung: Stirnlampe Gewinne mit Transa und DAS WANDERN 6x eine Petzl Stirnlampe im Wert von je CHF 85.-. Jetzt mitmachen & gewinnen Teilnahmeschluss: 07.01.2027 sport",
    "hinweis": null,
    "gefunden": "2026-12-08",
-   "aktualisiert": "2026-12-31"
+   "aktualisiert": "2027-01-01"
   },
   {
    "id": "myc-media-verlost-beim-xxl-adventskalender-ein-gaming-system",
@@ -5296,7 +5359,7 @@
    "preis": "Gewinnspiel: Beauty-Set Sonrisa feiert das 10-jährige Bestehen und du kannst gewinnen! Es wird ein exklusives G low-Set von Drunk Elephant im Wert von rund CHF 450.- mit der Peptidcreme Protini, dem exfolierenden Framboo",
    "hinweis": null,
    "gefunden": "2026-12-29",
-   "aktualisiert": "2026-12-31"
+   "aktualisiert": "2027-01-01"
   },
   {
    "id": "new-york-sprachreise",
@@ -5343,6 +5406,28 @@
    "aktualisiert": "2027-01-01"
   },
   {
+   "id": "grazia-die-venus-von-paris-gewinnspiel",
+   "titel": "GRAZIA - »Die Venus von Paris« Gewinnspiel",
+   "veranstalter": "grazia-magazin.de",
+   "url": "https://www.grazia-magazin.de/gewinne/die-venus-von-paris-5-x-2-kinogutscheine-und-6-x-und-den-raumduft-von-i-want-you-naked-zu-gewinnen-62521.html",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-07",
+   "kategorie": "Sonstiges",
+   "land": "nur DE",
+   "ch": "nein",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "GRAZIA - »Die Venus von Paris« Gewinnspiel Am 7. Januar 2027 startet »Die Venus von Paris« in den Kinos. Bei GRAZIA bietet dies Anlass für ein kostenloses Gewinnspiel, bei dem gerade 5x 2 Kinotickets für »Die Venus von P",
+   "hinweis": null,
+   "gefunden": "2027-01-01",
+   "aktualisiert": "2027-01-01"
+  },
+  {
    "id": "5-nachte-im-familotel",
    "titel": "5 Nächte im Familotel",
    "veranstalter": "fritzundfraenzi.ch",
@@ -5362,7 +5447,7 @@
    "preis": "5 Nächte im Familotel gewinnen Das ElternMagazin Fritz+Fränzi verlost aktuell fünf Nächte für deine ganze Familie im Familotel Feldberger Hof. Das All-Inklusive-Programm «Premium» ist im Preis inbegriffen. ✓ Zum gratis W",
    "hinweis": null,
    "gefunden": "2026-12-08",
-   "aktualisiert": "2026-12-31"
+   "aktualisiert": "2027-01-01"
   },
   {
    "id": "hitchecker-de-serien-der-woche-zum-streamen-gewinnspiel",
@@ -5475,7 +5560,6 @@
    "titel": "Samt&Seidel KG - Instagram Gewinnspiel",
    "veranstalter": "instagram.com",
    "url": "https://www.instagram.com/p/DgziKD4oag4/",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-08",
@@ -6239,7 +6323,6 @@
    "titel": "GQ-Magazin - superum® Gewinnspiel",
    "veranstalter": "gq-magazin.de",
    "url": "https://www.gq-magazin.de/artikel/adventskalender-2026-tuerchen12",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-12",
@@ -6615,7 +6698,7 @@
    "preis": "';\" onkeydown=\"if(event.key==='Enter'||event.key===' '){event.preventDefault();event.stopPropagation();this.click();}\"> Gewinne Art on Ice Tickets Art on Ice ist ein Show-Erlebnis der Extraklasse mit Eiskunstlauf auf höc",
    "hinweis": null,
    "gefunden": "2026-12-29",
-   "aktualisiert": "2026-12-29"
+   "aktualisiert": "2027-01-01"
   },
   {
    "id": "eltern-de-moose-toys-gewinnspiel",
@@ -6660,6 +6743,28 @@
    "aktualisiert": "2027-01-01"
   },
   {
+   "id": "daddyhero-de-die-wikingerprinzessin-volle-fahrt-voraus-gewinnspiel",
+   "titel": "DADDYHERO.de - »Die Wikingerprinzessin - Volle Fahrt voraus!« Gewinnspiel",
+   "veranstalter": "daddyhero.de",
+   "url": "https://www.daddyhero.de/die-wikingerprinzessin-gewinnspiel-2027/",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-14",
+   "kategorie": "Erlebnis",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "DADDYHERO.de - »Die Wikingerprinzessin - Volle Fahrt voraus!« Gewinnspiel Ab 14. Januar 2027 läuft »Die Wikingerprinzessin - Volle Fahrt voraus!« im Kino! Bei DADDYHERO.d e gibt es passend dazu ein kostenloses Gewinnspie",
+   "hinweis": null,
+   "gefunden": "2027-01-01",
+   "aktualisiert": "2027-01-01"
+  },
+  {
    "id": "muller-lifestyle-gewinnspiel",
    "titel": "MÜLLER - Lifestyle Gewinnspiel",
    "veranstalter": "mueller.de",
@@ -6700,7 +6805,7 @@
    "preis": "Wettbewerb: Auszeit im Südtirol Drei Übernachtungen mit deiner Familie im einzigartigen La Maiena Meran Resort in Südtirol : Dieser grossartige Gewinn erwartet dich beim Müller Kreuzworträtsel. Tipp: Das Rätsel ist als P",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-31"
+   "aktualisiert": "2027-01-01"
   },
   {
    "id": "checkforpet-santa-dog-santa-cat-gewinnspiel-100-gutscheine-gewinnen",
@@ -6979,6 +7084,50 @@
    "aktualisiert": "2027-01-01"
   },
   {
+   "id": "gewinnspiel-wellnessferien",
+   "titel": "Gewinnspiel: Wellnessferien",
+   "veranstalter": "50plus.ch",
+   "url": "https://www.50plus.ch/spiele/gewinnspiel.html",
+   "detail": "https://alle-wettbewerbe.ch/gewinnspiel-wellnessferien/",
+   "via": "https://alle-wettbewerbe.ch/go/wellnessferien-in-der-elbtalaue-gewinnen/",
+   "quelle": "alle-wettbewerbe.ch",
+   "frist": "2027-01-15",
+   "kategorie": "Reisen",
+   "land": "CH",
+   "ch": "ok",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "Gewinnspiel: Wellnessferien Beim aktuellen Gewinnspiel von 50PLUS gibt es vier Übernachtungen im Doppelzimmer inklusive Frühstück für 2 Personen im Parkhotel Hitzacker in der deutschen Elbtalaue zu gewinnen. Der Aufentha",
+   "hinweis": null,
+   "gefunden": "2027-01-01",
+   "aktualisiert": "2027-01-01"
+  },
+  {
+   "id": "astrowoche-pick-gewinnspiel",
+   "titel": "Astrowoche - PICK Gewinnspiel",
+   "veranstalter": "astrowoche.de",
+   "url": "https://www.astrowoche.de/gewinnspiele/mit-pick-genussvolle-adventsmomente-gewinnen",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-15",
+   "kategorie": "Lebensmittel",
+   "land": "nur DE",
+   "ch": "nein",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": 83,
+   "preis": "Astrowoche - PICK Gewinnspiel Um genussvolle Adventsmomente geht es bei diesem kostenlosen Gewinnspiel bei der Astrowoche . In Kooperation mit PICK werden dabei 4 PICK Genuss-Sets im Wert von jeweils etwa 83 Euro verlost",
+   "hinweis": null,
+   "gefunden": "2027-01-01",
+   "aktualisiert": "2027-01-01"
+  },
+  {
    "id": "cosmopolitan-weihnachtsgewinnspiel-disney-geschenkpaket-im-wert-von-35",
    "titel": "Cosmopolitan Weihnachtsgewinnspiel: Disney-Geschenkpaket im Wert von 354 €",
    "veranstalter": "cosmopolitan.de",
@@ -7127,6 +7276,28 @@
    "aktualisiert": "2027-01-01"
   },
   {
+   "id": "gq-magazin-hisense-gewinnspiel",
+   "titel": "GQ-Magazin - Hisense Gewinnspiel",
+   "veranstalter": "gq-magazin.de",
+   "url": "https://www.gq-magazin.de/artikel/adventskalender-2026-tuerchen16",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-16",
+   "kategorie": "Sonstiges",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": 999,
+   "preis": "GQ-Magazin - Hisense Gewinnspiel In Kooperation mit Hisense geht es bei diesem kostenlosen Gewinnspiel vom GQ-Magazin gerade um einen mobilen Beamer Hisense P1 im Wert von etwa 999 Euro. Dazu füllen Sie einfach das Gewin",
+   "hinweis": null,
+   "gefunden": "2027-01-01",
+   "aktualisiert": "2027-01-01"
+  },
+  {
    "id": "bell-solis-tischgrill",
    "titel": "Bell: 10 Solis Tischgrills",
    "veranstalter": "Bell Schweiz AG",
@@ -7144,7 +7315,7 @@
    "preis": null,
    "hinweis": null,
    "gefunden": "2026-12-05",
-   "aktualisiert": "2026-12-31",
+   "aktualisiert": "2027-01-01",
    "detail": "https://alle-wettbewerbe.ch/gewinnspiel-tischgrill/"
   },
   {
@@ -7194,7 +7365,6 @@
    "titel": "LECKER.de - Wacom Gewinnspiel",
    "veranstalter": "lecker.de",
    "url": "https://www.lecker.de/gewinnspiele/einfach-zeichnen-digital-und-ohne-grenzen",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-17",
@@ -7386,7 +7556,6 @@
    "titel": "LECKER.de - Febreze Gewinnspiel",
    "veranstalter": "lecker.de",
    "url": "https://www.lecker.de/gewinnspiele/weihnachtsstimmung-liegt-in-der-luft",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-18",
@@ -7399,6 +7568,28 @@
    "kosten": false,
    "wert": null,
    "preis": "LECKER.de - Febreze Gewinnspiel Bei LECKER.de werden aktuell die Winterdüfte von Febreze vorgestellt. Passend dazu gibt es auch ein kostenloses Gewinnspiel, bei dem man eines von 5 winterlichen Febreze Produktpaketen gew",
+   "hinweis": null,
+   "gefunden": "2027-01-01",
+   "aktualisiert": "2027-01-01"
+  },
+  {
+   "id": "autozeitung-febreze-gewinnspiel",
+   "titel": "Autozeitung - Febreze Gewinnspiel",
+   "veranstalter": "autozeitung.de",
+   "url": "https://www.autozeitung.de/gewinnspiele/weihnachtsstimmung-liegt-in-der-luft",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-18",
+   "kategorie": "Sonstiges",
+   "land": "nur DE",
+   "ch": "nein",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "Autozeitung - Febreze Gewinnspiel Bei der Autozeitung werden aktuell die Winterdüfte von Febreze vorgestellt. Passend dazu gibt es auch ein kostenloses Gewinnspiel, bei dem man eines von 5 winterlichen Febreze Produktpak",
    "hinweis": null,
    "gefunden": "2027-01-01",
    "aktualisiert": "2027-01-01"
@@ -8183,7 +8374,6 @@
    "titel": "mucke und mehr - »One Night Only« Gewinnspiel",
    "veranstalter": "mucke-und-mehr.de",
    "url": "https://www.mucke-und-mehr.de/film/film-stories/one-night-only-2026/",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-01-26",
@@ -8349,6 +8539,28 @@
    "preis": "hitchecker.de - »Friesland« Gewinnspiel Um den neuen Film der Reihe »Friesland« dreht sich dieses kostenlose Gewinnspiel bei hitchecker.de . Verlost wird eine DVD »Friesland« mit den Folgen \"Der letzte Häuptling\" und \"Fr",
    "hinweis": null,
    "gefunden": "2026-12-29",
+   "aktualisiert": "2027-01-01"
+  },
+  {
+   "id": "freundin-fur-danke-ist-es-nie-zu-spat-gewinnspiel",
+   "titel": "FREUNDIN - »Für DANKE ist es nie zu spät« Gewinnspiel",
+   "veranstalter": "freundin.de",
+   "url": "https://www.freundin.de/lifestyle/gewinnspiele/spiegel-bestseller-als-taschenbuch",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-28",
+   "kategorie": "Sonstiges",
+   "land": "nur DE",
+   "ch": "nein",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "FREUNDIN - »Für DANKE ist es nie zu spät« Gewinnspiel Bei einem kostenlosen Gewinnspiel bei der FREUNDIN haben Sie passend zur Vorstellung des Spiegel Bestsellers »Für DANKE ist es nie zu spät« von Tanja Köhler die Chanc",
+   "hinweis": null,
+   "gefunden": "2027-01-01",
    "aktualisiert": "2027-01-01"
   },
   {
@@ -8519,7 +8731,7 @@
    "preis": "Gewinnspiel: Tee-Geschenkbox TWININGS Verlost 100x eine Wellbeing Geschenkbox mit Tees der vier Sorten Immune Support, Glow, Balance und Sweet Dreams. Zum Gewinnspiel Teilnahmeschluss: 31.01.2027 essen trinken",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-31"
+   "aktualisiert": "2027-01-01"
   },
   {
    "id": "sbb-gutschein",
@@ -8843,7 +9055,7 @@
    "preis": "Verlosung: Staubsauger Der Frühjahrsputz kann kommen: Die Landi verlost momentan einen Rosalie Prima Vista Staubsauger . Jetzt mitmachen & gewinnen Teilnahmeschluss: 31.01.2027 haushalt wohnen",
    "hinweis": null,
    "gefunden": "2026-12-29",
-   "aktualisiert": "2026-12-29"
+   "aktualisiert": "2027-01-01"
   },
   {
    "id": "lenzerheide-aufenthalt",
@@ -8933,6 +9145,116 @@
    "aktualisiert": "2027-01-01"
   },
   {
+   "id": "apple-gutscheine",
+   "titel": "Apple Gutscheine",
+   "veranstalter": "rotpunkt-apotheken.ch",
+   "url": "https://www.rotpunkt-apotheken.ch/wettbewerb",
+   "detail": "https://www.alle-schweizer-wettbewerbe.ch/gewinne-3-apple-gutscheine/",
+   "via": "https://www.alle-schweizer-wettbewerbe.ch/out/rotpunkt-apotheken-wettbewerb",
+   "quelle": "alle-schweizer-wettbewerbe.ch",
+   "frist": "2027-01-31",
+   "kategorie": "Technik",
+   "land": "CH",
+   "ch": "ok",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": 1000,
+   "preis": "Apple Gutscheine gewinnen Insgesamt 3 Gutscheine von Apple im Wert von jeweils CHF 1'000.- verlosen die Rotpunkt Apotheken in diesem Monat. Welches Apple Wunschprodukt würdest du dir damit kaufen? Ein neues iPhone, oder ",
+   "hinweis": null,
+   "gefunden": "2027-01-01",
+   "aktualisiert": "2027-01-01"
+  },
+  {
+   "id": "neujahrskalender-st-gallen-bodensee",
+   "titel": "Neujahrskalender St.Gallen-Bodensee",
+   "veranstalter": "st.gallen-bodensee.ch",
+   "url": "https://st.gallen-bodensee.ch/de/neujahrskalender.html",
+   "detail": "https://www.alle-schweizer-wettbewerbe.ch/neujahrskalender-st-gallen-bodensee/",
+   "via": "https://www.alle-schweizer-wettbewerbe.ch/out/stgallen-bodensee-neujahrskalender-2027",
+   "quelle": "alle-schweizer-wettbewerbe.ch",
+   "frist": "2027-01-31",
+   "kategorie": "Geld",
+   "land": "CH",
+   "ch": "ok",
+   "taeglich": true,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": 4500,
+   "preis": "Täglich Neujahrskalender St.Gallen-Bodensee Vom 1. bis zum 31. Januar wartet beim Neujahrskalender von St.Gallen-Bodensee Tourismus täglich ein neuer Gewinn auf dich. Insgesamt werden Preise im Wert von über CHF 4'500.- ",
+   "hinweis": null,
+   "gefunden": "2027-01-01",
+   "aktualisiert": "2027-01-01"
+  },
+  {
+   "id": "guttjaar-kalender-taglich",
+   "titel": "Guttjaar-Kalender – täglich",
+   "veranstalter": "fribourg.ch",
+   "url": "https://fribourg.ch/de/kalender/",
+   "detail": "https://www.alle-schweizer-wettbewerbe.ch/guttjaar-kalender-2027/",
+   "via": "https://www.alle-schweizer-wettbewerbe.ch/out/fribourg-gutjahrkalender-2027",
+   "quelle": "alle-schweizer-wettbewerbe.ch",
+   "frist": "2027-01-31",
+   "kategorie": "Sonstiges",
+   "land": "CH",
+   "ch": "ok",
+   "taeglich": true,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "Täglich Guttjaar-Kalender – täglich gewinnen Jetzt beim Guttjaar-Kalender 2027 vom Freiburger Tourismusverband täglich teilnehmen und tolle Preise gewinnen . Verlost werden unter anderem Skipässe, Restaurantbesuche, Akti",
+   "hinweis": null,
+   "gefunden": "2027-01-01",
+   "aktualisiert": "2027-01-01"
+  },
+  {
+   "id": "bau-welt-de-gutscheinbuch-de-freizeitblock-gewinnspiel",
+   "titel": "bau-welt.de - Gutscheinbuch.de Freizeitblock Gewinnspiel",
+   "veranstalter": "bau-welt.de",
+   "url": "https://www.bau-welt.de/gewinnspiele/gewinnspiel-gutscheinbuch.html",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": "2027-01-31",
+   "kategorie": "Sonstiges",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "bau-welt.de - Gutscheinbuch.de Freizeitblock Gewinnspiel Zur Vorstellung des Gutscheinbuch.de Freizeitblock bei bau-welt.de läuft auch ein kostenloses Gewinnspiel. Dabei geht es gerade um 3 Gutscheinbuch.de Freizeitblöck",
+   "hinweis": null,
+   "gefunden": "2027-01-01",
+   "aktualisiert": "2027-01-01"
+  },
+  {
+   "id": "flasche-franzosischer-rotwein",
+   "titel": "Flasche französischer Rotwein",
+   "veranstalter": "coop.ch",
+   "url": "https://www.coop.ch/de/weine/spezialitaeten/subskriptionen/rhone/subskription-rhone-wettbewerb.html",
+   "detail": "https://www.alle-schweizer-wettbewerbe.ch/gewinne-flasche-franzoesischer-rotwein/",
+   "via": "https://www.alle-schweizer-wettbewerbe.ch/out/flasche-franzoesischer-rotwein-gewinnen",
+   "quelle": "alle-schweizer-wettbewerbe.ch",
+   "frist": "2027-01-31",
+   "kategorie": "Lebensmittel",
+   "land": "CH",
+   "ch": "ok",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "Flasche französischer Rotwein gewinnen Beantworte beim Coop Wettbewerb eine Frage zum Thema Traubensorte der nördlichen Rhône und gewinne mit wenig Glück eine Flasche Châteauneuf-du-Pape AOP Cuvée Imperiale, Raymond Usse",
+   "hinweis": null,
+   "gefunden": "2027-01-01",
+   "aktualisiert": "2027-01-01"
+  },
+  {
    "id": "gewinnspiel-bei-schauvorbei-3-monsterkiste-von-schmidt-spiele",
    "titel": "Gewinnspiel bei schauvorbei: 3× Monsterkiste von Schmidt Spiele",
    "veranstalter": "schauvorbei.at",
@@ -8974,7 +9296,7 @@
    "preis": "Wettbewerb: Küchenmaschine Backstar verlost von November bis Februar jeden Monat eine Kenwood Cooking Chef Küchenmaschine. Zum Wettbewerb Teilnahmeschluss: 01.02.2027 haushalt wohnen",
    "hinweis": null,
    "gefunden": "2026-12-06",
-   "aktualisiert": "2026-12-06"
+   "aktualisiert": "2027-01-01"
   },
   {
    "id": "reiseplaza-gewinnspiel-apple-iphone-16-gewinnen",
@@ -9019,6 +9341,28 @@
    "hinweis": null,
    "gefunden": "2026-12-12",
    "aktualisiert": "2026-12-12"
+  },
+  {
+   "id": "gewinnspiel-motorrad-zubehor",
+   "titel": "Gewinnspiel: Motorrad & Zubehör",
+   "veranstalter": "de.surveymonkey.com",
+   "url": "https://de.surveymonkey.com/r/toeffawards2027",
+   "detail": "https://alle-wettbewerbe.ch/gewinnspiel-motorrad-zubehoer/",
+   "via": "https://alle-wettbewerbe.ch/go/brandneues-motorrad-nach-wahl-gewinnen/",
+   "quelle": "alle-wettbewerbe.ch",
+   "frist": "2027-02-03",
+   "kategorie": "Auto",
+   "land": "CH",
+   "ch": "ok",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "Gewinnspiel: Motorrad & Zubehör Wähle bei den Töff Awards 2027 deinen Gewinn selbst aus: Die Ducati Monster Dark , die Triumph Speed Twin 900 , die BMW F 900 R , die Yamaha R7 und die Kawasaki KLE 650 SE stehen zur Wahl.",
+   "hinweis": null,
+   "gefunden": "2027-01-01",
+   "aktualisiert": "2027-01-01"
   },
   {
    "id": "homeplaza-gewinnspiel-apple-macbook-air-m5-gewinnen",
@@ -9237,7 +9581,6 @@
    "titel": "HÖRZU - PERLWEISS Gewinnspiel",
    "veranstalter": "funke.fun",
    "url": "https://www.funke.fun/gewinnspiele/hoerzu/detail-17",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": "2027-02-05",
@@ -9464,7 +9807,7 @@
    "preis": null,
    "hinweis": "Mehrfachteilnahme erlaubt",
    "gefunden": "2026-12-05",
-   "aktualisiert": "2026-12-31",
+   "aktualisiert": "2027-01-01",
    "detail": "https://alle-wettbewerbe.ch/verlosung-globetrotter-reise/"
   },
   {
@@ -9617,7 +9960,7 @@
    "preis": "Verlosung: Stöckli Ski & Bekleidung Stöckli verlost aktuell drei komplette Stöckli-Skisets , bestehend aus einem Stöckli-Ski deiner Wahl inkl. Bindung und Platte. Perfekt abgestimmt auf deinen Fahrstil. Obendrauf gibt es",
    "hinweis": null,
    "gefunden": "2026-12-26",
-   "aktualisiert": "2026-12-26"
+   "aktualisiert": "2027-01-01"
   },
   {
    "id": "langlauf-ferien",
@@ -9985,6 +10328,28 @@
    "hinweis": "Ziel-Link nicht aufgelöst – über Verzeichnis öffnen",
    "gefunden": "2026-12-26",
    "aktualisiert": "2026-12-26"
+  },
+  {
+   "id": "reisegutschein",
+   "titel": "Reisegutschein",
+   "veranstalter": "itscoop.ch",
+   "url": "https://www.itscoop.ch/service/gewinnspiel",
+   "detail": "https://alle-wettbewerbe.ch/wettbewerb-reisegutschein/",
+   "via": "https://alle-wettbewerbe.ch/go/chf-200-reisegutschein-von-its-coop-travel-gewinnen/",
+   "quelle": "alle-wettbewerbe.ch",
+   "frist": "2027-12-31",
+   "kategorie": "Reisen",
+   "land": "CH",
+   "ch": "ok",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": 200,
+   "preis": "Wettbewerb: Reisegutschein Bei ITS Coop Travel wird monatlich ein CHF 200.- Reisegutschein verlost. Beantworte die monatlich wechselnde Quizfrage und sichere dir einen Zustupf an deine nächsten Ferien. Jetzt mitmachen & ",
+   "hinweis": null,
+   "gefunden": "2027-01-01",
+   "aktualisiert": "2027-01-01"
   },
   {
    "id": "adventskalender-uberblick-mit-neuen-features-gewinnen-leicht-gemacht",
@@ -11071,7 +11436,6 @@
    "titel": "HAMBURG MAGAZIN - Dear Noah Gewinnspiel",
    "veranstalter": "hamburg-magazin.de",
    "url": "https://www.hamburg-magazin.de/artikel/dein-baby-tagebuch-vom-startup-dear-noah-aus-hamburg",
-   "detail": null,
    "via": null,
    "quelle": "gewinnspiele-markt.de",
    "frist": null,
@@ -11084,6 +11448,28 @@
    "kosten": false,
    "wert": null,
    "preis": "HAMBURG MAGAZIN - Dear Noah Gewinnspiel Passend zur Vorstellung des digitalen Baby-Tagebuches von Dear Noah beim HAMBURG MAGAZIN gibt es auch ein kostenloses Gewinnspiel. Dabei werden 2 Gutscheine für einen digitalen Jah",
+   "hinweis": null,
+   "gefunden": "2027-01-01",
+   "aktualisiert": "2027-01-01"
+  },
+  {
+   "id": "apfelpage-de-weihnachtsgewinnspiel-nuki",
+   "titel": "apfelpage.de - Weihnachtsgewinnspiel Nuki",
+   "veranstalter": "apfelpage.de",
+   "url": "https://www.apfelpage.de/news/gewinnspiel-zum-2-weihnachtsfeiertag-nuki-smart-lock-pro-keypad-2-nfc/",
+   "detail": null,
+   "via": null,
+   "quelle": "gewinnspiele-markt.de",
+   "frist": null,
+   "kategorie": "Uhren & Schmuck",
+   "land": "DE",
+   "ch": "unklar",
+   "taeglich": false,
+   "captcha": null,
+   "newsletter": false,
+   "kosten": false,
+   "wert": null,
+   "preis": "apfelpage.de - Weihnachtsgewinnspiel Nuki Der 2. Weihnachtsfeiertag bietet Anlass für dieses kostenlose Gewinnspiel beim Technik-Portal apfelpage.de . Dabei kann man ein Nuki Smart Lock Pro (5. Gen) inklusive Keypad 2 NF",
    "hinweis": null,
    "gefunden": "2027-01-01",
    "aktualisiert": "2027-01-01"
